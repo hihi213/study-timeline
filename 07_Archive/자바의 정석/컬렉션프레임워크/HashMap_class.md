@@ -2,6 +2,6 @@
 - 추가,삭제,검색,접근성이 모두 유리
 - 검색이 최고성능
 [Properties_class](Properties_class.md)
-[LinkedHashMap_class](LinkedHashMap_class.md)
+[LinkedHashMap_class](TreeMap_class.md)
 
 #map

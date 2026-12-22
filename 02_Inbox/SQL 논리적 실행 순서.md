@@ -185,5 +185,5 @@ ORDER BY order_year DESC, order_month DESC, team_name ASC
 
 ## **함께 보기**
 
-- [JOIN...ON vs WHERE 차이](JOIN...ON%20vs%20WHERE%20차이.md)
+- [JOIN...ON vs WHERE 차이](../20_%EC%A7%80%EC%8B%9D/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4/JOIN...ON%20vs%20WHERE%20%E1%84%8E%E1%85%A1%E1%84%8B%E1%85%B5.md)
 - [JPQL](JPQL.md)

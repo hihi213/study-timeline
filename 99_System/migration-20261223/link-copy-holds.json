@@ -1,0 +1,30 @@
+[
+  {
+    "files": [
+      "06_Output/무제.md",
+      "06_Output/무제 1.md"
+    ],
+    "reasons": [
+      "configuration reference: .obsidian/workspace.json",
+      "empty files need separate review"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/무제.md",
+      "02_Inbox/무제 1.md"
+    ],
+    "reasons": [
+      "configuration reference: .obsidian/workspace.json"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/컴퓨터 시스템(32비트,64비트)을 구분하는 기준 1.md",
+      "02_Inbox/컴퓨터 시스템(32비트,64비트)을 구분하는 기준.md"
+    ],
+    "reasons": [
+      "outgoing targets do not converge"
+    ]
+  }
+]

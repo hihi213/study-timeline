@@ -1,0 +1,12 @@
+{
+  "files": 892,
+  "markdown": 719,
+  "exact_groups": 122,
+  "context_equal_groups": 122,
+  "similar_name_pairs": 176,
+  "link_states": {
+    "missing": 410,
+    "resolved": 641,
+    "external": 99
+  }
+}

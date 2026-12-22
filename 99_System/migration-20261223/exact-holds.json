@@ -1,0 +1,290 @@
+[
+  {
+    "files": [
+      "02_Inbox/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+      "05_Sources/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/{S} 김영한 응용1.md",
+      "05_Sources/{S} 김영한 응용1.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/{S} 학교_리눅스시스템(신호진).md",
+      "05_Sources/{S} 학교_리눅스시스템(신호진).md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/{S} 학교_알고리즘(신호진)_정리본.md",
+      "05_Sources/{S} 학교_알고리즘(신호진)_정리본.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/{S}웹 개발자가 봐야할 단 한장의 지도_널널한개발자+ai.md",
+      "05_Sources/{S}웹 개발자가 봐야할 단 한장의 지도_널널한개발자+ai.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/졸프_환경설정을 하며.md",
+      "05_Sources/졸프_환경설정을 하며.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/{S} 학교_보안DB.md",
+      "05_Sources/{S} 학교_보안DB.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/{S} 학교_데이터베이스(고혁진).md",
+      "05_Sources/{S} 학교_데이터베이스(고혁진).md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+      "05_Sources/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/임베디드 값타입과 ENUM의 차이 1.md",
+      "02_Inbox/임베디드 값타입과 ENUM의 차이.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/assertThat(actual).isEqualTo(expected)란 1.md",
+      "02_Inbox/assertThat(actual).isEqualTo(expected)란.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/야매로 이해한 주인의 개념 1.md",
+      "02_Inbox/야매로 이해한 주인의 개념.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/무제 1.md",
+      "02_Inbox/무제.md"
+    ],
+    "reasons": [
+      "configuration reference: .obsidian/workspace.json"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/SSAFY 에세이 작성 이렇게 해보세요!.md",
+      "02_Inbox/[Seed] SSAFY 에세이 작성 이렇게 해보세요!.md"
+    ],
+    "reasons": [
+      "configuration reference: .obsidian/workspace.json"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/노트쓰는법_정리한 노트에 대한 이 내용을 왜 중요하다고 생각했는지 내 생각을 제목으로 설정한다 1.md",
+      "02_Inbox/노트쓰는법_정리한 노트에 대한 이 내용을 왜 중요하다고 생각했는지 내 생각을 제목으로 설정한다.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/입력검증 1.md",
+      "02_Inbox/입력검증.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/JPA 쓰기,테스트시 =트랜잭션 필수 1.md",
+      "02_Inbox/JPA 쓰기,테스트시 =트랜잭션 필수.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/객체를 생성할때 생성시점을 메서드화해서 생성시점을 단일화 하자 1.md",
+      "02_Inbox/객체를 생성할때 생성시점을 메서드화해서 생성시점을 단일화 하자.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/JPA와 PostgreSQL의 역할 분담 1.md",
+      "02_Inbox/JPA와 PostgreSQL의 역할 분담.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/동적쿼리개발 1.md",
+      "02_Inbox/동적쿼리개발.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/향상된 for문(for-each)루프 1.md",
+      "02_Inbox/향상된 for문(for-each)루프.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/DB테이블의 index 1.md",
+      "02_Inbox/DB테이블의 index.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/[Seed] 함수와 메서드의 차이.md",
+      "02_Inbox/함수와 메서드의 차이.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/스프링빈생명주기와 유효성검증 1.md",
+      "02_Inbox/스프링빈생명주기와 유효성검증.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/매서드에 배열로 받되 몇개 받을지 지정안해도 되는 문법_가변인자 1.md",
+      "02_Inbox/매서드에 배열로 받되 몇개 받을지 지정안해도 되는 문법_가변인자.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/학교_중간_알고리즘_문제정리 1.md",
+      "02_Inbox/학교_중간_알고리즘_문제정리.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/데이터베이스 기말 시험한장본 1.md",
+      "02_Inbox/데이터베이스 기말 시험한장본.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/(체화 ㄱ)제네릭의 역할 (JAVA).md",
+      "02_Inbox/[Seed] (체화 ㄱ)제네릭의 역할 (JAVA).md"
+    ],
+    "reasons": [
+      "configuration reference: .obsidian/workspace.json"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/김영한 활용1에서의 흐름 1.md",
+      "02_Inbox/김영한 활용1에서의 흐름.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/@Inheritance(strategy = …) 1.md",
+      "02_Inbox/@Inheritance(strategy = …).md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/람다정리 1.md",
+      "02_Inbox/람다정리.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  },
+  {
+    "files": [
+      "02_Inbox/빌드와 실행하는 방법들 1.md",
+      "02_Inbox/빌드와 실행하는 방법들.md"
+    ],
+    "reasons": [
+      "unresolved outgoing reference"
+    ]
+  }
+]

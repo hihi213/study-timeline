@@ -1,0 +1,1586 @@
+[
+  {
+    "a": "read_me.md",
+    "b": "99_System/read_me.md",
+    "bytes_a": 17622,
+    "bytes_b": 10329,
+    "similarity": 0.029,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "05_Sources/{S} 인프런_코딩테스트allinone.md",
+    "b": "02_Inbox/{S} 인프런_코딩테스트allinone.md",
+    "bytes_a": 16953,
+    "bytes_b": 17111,
+    "similarity": 0.977,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "05_Sources/정처기 기출+핵심요약 정리본.md",
+    "b": "02_Inbox/정처기 기출+핵심요약 정리본.md",
+    "bytes_a": 19365,
+    "bytes_b": 19360,
+    "similarity": 0.029,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제.md",
+    "b": "06_Output/무제 2.md",
+    "bytes_a": 0,
+    "bytes_b": 21679,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제.md",
+    "b": "프롬프트 작성기/무제 4.md",
+    "bytes_a": 0,
+    "bytes_b": 19128,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제.md",
+    "b": "프롬프트 작성기/무제 5.md",
+    "bytes_a": 0,
+    "bytes_b": 8309,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제.md",
+    "b": "프롬프트 작성기/무제 2.md",
+    "bytes_a": 0,
+    "bytes_b": 7091,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제.md",
+    "b": "프롬프트 작성기/무제 3.md",
+    "bytes_a": 0,
+    "bytes_b": 5396,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제.md",
+    "b": "02_Inbox/무제 4.md",
+    "bytes_a": 0,
+    "bytes_b": 5198,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제.md",
+    "b": "02_Inbox/무제.md",
+    "bytes_a": 0,
+    "bytes_b": 1156,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제.md",
+    "b": "02_Inbox/무제 1.md",
+    "bytes_a": 0,
+    "bytes_b": 1156,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제.md",
+    "b": "02_Inbox/무제 10.md",
+    "bytes_a": 0,
+    "bytes_b": 8476,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제.md",
+    "b": "02_Inbox/무제 8.md",
+    "bytes_a": 0,
+    "bytes_b": 7598,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제.md",
+    "b": "02_Inbox/무제 9.md",
+    "bytes_a": 0,
+    "bytes_b": 17317,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제.md",
+    "b": "02_Inbox/무제 2.md",
+    "bytes_a": 0,
+    "bytes_b": 855,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제.md",
+    "b": "02_Inbox/무제 7.md",
+    "bytes_a": 0,
+    "bytes_b": 790,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 1.md",
+    "b": "06_Output/무제 2.md",
+    "bytes_a": 0,
+    "bytes_b": 21679,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 1.md",
+    "b": "프롬프트 작성기/무제 4.md",
+    "bytes_a": 0,
+    "bytes_b": 19128,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 1.md",
+    "b": "프롬프트 작성기/무제 5.md",
+    "bytes_a": 0,
+    "bytes_b": 8309,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 1.md",
+    "b": "프롬프트 작성기/무제 2.md",
+    "bytes_a": 0,
+    "bytes_b": 7091,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 1.md",
+    "b": "프롬프트 작성기/무제 3.md",
+    "bytes_a": 0,
+    "bytes_b": 5396,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 1.md",
+    "b": "02_Inbox/무제 4.md",
+    "bytes_a": 0,
+    "bytes_b": 5198,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 1.md",
+    "b": "02_Inbox/무제.md",
+    "bytes_a": 0,
+    "bytes_b": 1156,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 1.md",
+    "b": "02_Inbox/무제 1.md",
+    "bytes_a": 0,
+    "bytes_b": 1156,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 1.md",
+    "b": "02_Inbox/무제 10.md",
+    "bytes_a": 0,
+    "bytes_b": 8476,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 1.md",
+    "b": "02_Inbox/무제 8.md",
+    "bytes_a": 0,
+    "bytes_b": 7598,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 1.md",
+    "b": "02_Inbox/무제 9.md",
+    "bytes_a": 0,
+    "bytes_b": 17317,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 1.md",
+    "b": "02_Inbox/무제 2.md",
+    "bytes_a": 0,
+    "bytes_b": 855,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 1.md",
+    "b": "02_Inbox/무제 7.md",
+    "bytes_a": 0,
+    "bytes_b": 790,
+    "similarity": 0.0,
+    "a_in_b": true,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 2.md",
+    "b": "프롬프트 작성기/무제 4.md",
+    "bytes_a": 21679,
+    "bytes_b": 19128,
+    "similarity": 0.016,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 2.md",
+    "b": "프롬프트 작성기/무제 5.md",
+    "bytes_a": 21679,
+    "bytes_b": 8309,
+    "similarity": 0.03,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 2.md",
+    "b": "프롬프트 작성기/무제 2.md",
+    "bytes_a": 21679,
+    "bytes_b": 7091,
+    "similarity": 0.028,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 2.md",
+    "b": "프롬프트 작성기/무제 3.md",
+    "bytes_a": 21679,
+    "bytes_b": 5396,
+    "similarity": 0.04,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 2.md",
+    "b": "02_Inbox/무제 4.md",
+    "bytes_a": 21679,
+    "bytes_b": 5198,
+    "similarity": 0.015,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 2.md",
+    "b": "02_Inbox/무제.md",
+    "bytes_a": 21679,
+    "bytes_b": 1156,
+    "similarity": 0.014,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 2.md",
+    "b": "02_Inbox/무제 1.md",
+    "bytes_a": 21679,
+    "bytes_b": 1156,
+    "similarity": 0.014,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 2.md",
+    "b": "02_Inbox/무제 10.md",
+    "bytes_a": 21679,
+    "bytes_b": 8476,
+    "similarity": 0.015,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 2.md",
+    "b": "02_Inbox/무제 8.md",
+    "bytes_a": 21679,
+    "bytes_b": 7598,
+    "similarity": 0.027,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 2.md",
+    "b": "02_Inbox/무제 9.md",
+    "bytes_a": 21679,
+    "bytes_b": 17317,
+    "similarity": 0.025,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 2.md",
+    "b": "02_Inbox/무제 2.md",
+    "bytes_a": 21679,
+    "bytes_b": 855,
+    "similarity": 0.01,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 2.md",
+    "b": "02_Inbox/무제 7.md",
+    "bytes_a": 21679,
+    "bytes_b": 790,
+    "similarity": 0.012,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "06_Output/무제 2.md",
+    "b": "06_Output/싸피지원서정리(정리하고 삭제 예정/무제.md",
+    "bytes_a": 21679,
+    "bytes_b": 0,
+    "similarity": 0.0,
+    "a_in_b": false,
+    "b_in_a": true
+  },
+  {
+    "a": "프롬프트 작성기/무제 4.md",
+    "b": "프롬프트 작성기/무제 5.md",
+    "bytes_a": 19128,
+    "bytes_b": 8309,
+    "similarity": 0.026,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 4.md",
+    "b": "프롬프트 작성기/무제 2.md",
+    "bytes_a": 19128,
+    "bytes_b": 7091,
+    "similarity": 0.016,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 4.md",
+    "b": "프롬프트 작성기/무제 3.md",
+    "bytes_a": 19128,
+    "bytes_b": 5396,
+    "similarity": 0.035,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 4.md",
+    "b": "02_Inbox/무제 4.md",
+    "bytes_a": 19128,
+    "bytes_b": 5198,
+    "similarity": 0.019,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 4.md",
+    "b": "02_Inbox/무제.md",
+    "bytes_a": 19128,
+    "bytes_b": 1156,
+    "similarity": 0.019,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 4.md",
+    "b": "02_Inbox/무제 1.md",
+    "bytes_a": 19128,
+    "bytes_b": 1156,
+    "similarity": 0.019,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 4.md",
+    "b": "02_Inbox/무제 10.md",
+    "bytes_a": 19128,
+    "bytes_b": 8476,
+    "similarity": 0.042,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 4.md",
+    "b": "02_Inbox/무제 8.md",
+    "bytes_a": 19128,
+    "bytes_b": 7598,
+    "similarity": 0.037,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 4.md",
+    "b": "02_Inbox/무제 9.md",
+    "bytes_a": 19128,
+    "bytes_b": 17317,
+    "similarity": 0.031,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 4.md",
+    "b": "02_Inbox/무제 2.md",
+    "bytes_a": 19128,
+    "bytes_b": 855,
+    "similarity": 0.016,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 4.md",
+    "b": "02_Inbox/무제 7.md",
+    "bytes_a": 19128,
+    "bytes_b": 790,
+    "similarity": 0.011,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 4.md",
+    "b": "06_Output/싸피지원서정리(정리하고 삭제 예정/무제.md",
+    "bytes_a": 19128,
+    "bytes_b": 0,
+    "similarity": 0.0,
+    "a_in_b": false,
+    "b_in_a": true
+  },
+  {
+    "a": "프롬프트 작성기/무제 5.md",
+    "b": "프롬프트 작성기/무제 2.md",
+    "bytes_a": 8309,
+    "bytes_b": 7091,
+    "similarity": 0.049,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 5.md",
+    "b": "프롬프트 작성기/무제 3.md",
+    "bytes_a": 8309,
+    "bytes_b": 5396,
+    "similarity": 0.122,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 5.md",
+    "b": "02_Inbox/무제 4.md",
+    "bytes_a": 8309,
+    "bytes_b": 5198,
+    "similarity": 0.036,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 5.md",
+    "b": "02_Inbox/무제.md",
+    "bytes_a": 8309,
+    "bytes_b": 1156,
+    "similarity": 0.03,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 5.md",
+    "b": "02_Inbox/무제 1.md",
+    "bytes_a": 8309,
+    "bytes_b": 1156,
+    "similarity": 0.03,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 5.md",
+    "b": "02_Inbox/무제 10.md",
+    "bytes_a": 8309,
+    "bytes_b": 8476,
+    "similarity": 0.051,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 5.md",
+    "b": "02_Inbox/무제 8.md",
+    "bytes_a": 8309,
+    "bytes_b": 7598,
+    "similarity": 0.037,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 5.md",
+    "b": "02_Inbox/무제 9.md",
+    "bytes_a": 8309,
+    "bytes_b": 17317,
+    "similarity": 0.031,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 5.md",
+    "b": "02_Inbox/무제 2.md",
+    "bytes_a": 8309,
+    "bytes_b": 855,
+    "similarity": 0.023,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 5.md",
+    "b": "02_Inbox/무제 7.md",
+    "bytes_a": 8309,
+    "bytes_b": 790,
+    "similarity": 0.031,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 5.md",
+    "b": "06_Output/싸피지원서정리(정리하고 삭제 예정/무제.md",
+    "bytes_a": 8309,
+    "bytes_b": 0,
+    "similarity": 0.0,
+    "a_in_b": false,
+    "b_in_a": true
+  },
+  {
+    "a": "프롬프트 작성기/무제 2.md",
+    "b": "프롬프트 작성기/무제 3.md",
+    "bytes_a": 7091,
+    "bytes_b": 5396,
+    "similarity": 0.063,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 2.md",
+    "b": "02_Inbox/무제 4.md",
+    "bytes_a": 7091,
+    "bytes_b": 5198,
+    "similarity": 0.04,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 2.md",
+    "b": "02_Inbox/무제.md",
+    "bytes_a": 7091,
+    "bytes_b": 1156,
+    "similarity": 0.023,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 2.md",
+    "b": "02_Inbox/무제 1.md",
+    "bytes_a": 7091,
+    "bytes_b": 1156,
+    "similarity": 0.023,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 2.md",
+    "b": "02_Inbox/무제 10.md",
+    "bytes_a": 7091,
+    "bytes_b": 8476,
+    "similarity": 0.036,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 2.md",
+    "b": "02_Inbox/무제 8.md",
+    "bytes_a": 7091,
+    "bytes_b": 7598,
+    "similarity": 0.03,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 2.md",
+    "b": "02_Inbox/무제 9.md",
+    "bytes_a": 7091,
+    "bytes_b": 17317,
+    "similarity": 0.024,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 2.md",
+    "b": "02_Inbox/무제 2.md",
+    "bytes_a": 7091,
+    "bytes_b": 855,
+    "similarity": 0.025,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 2.md",
+    "b": "02_Inbox/무제 7.md",
+    "bytes_a": 7091,
+    "bytes_b": 790,
+    "similarity": 0.011,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 2.md",
+    "b": "06_Output/싸피지원서정리(정리하고 삭제 예정/무제.md",
+    "bytes_a": 7091,
+    "bytes_b": 0,
+    "similarity": 0.0,
+    "a_in_b": false,
+    "b_in_a": true
+  },
+  {
+    "a": "프롬프트 작성기/무제 3.md",
+    "b": "02_Inbox/무제 4.md",
+    "bytes_a": 5396,
+    "bytes_b": 5198,
+    "similarity": 0.055,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 3.md",
+    "b": "02_Inbox/무제.md",
+    "bytes_a": 5396,
+    "bytes_b": 1156,
+    "similarity": 0.04,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 3.md",
+    "b": "02_Inbox/무제 1.md",
+    "bytes_a": 5396,
+    "bytes_b": 1156,
+    "similarity": 0.04,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 3.md",
+    "b": "02_Inbox/무제 10.md",
+    "bytes_a": 5396,
+    "bytes_b": 8476,
+    "similarity": 0.076,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 3.md",
+    "b": "02_Inbox/무제 8.md",
+    "bytes_a": 5396,
+    "bytes_b": 7598,
+    "similarity": 0.055,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 3.md",
+    "b": "02_Inbox/무제 9.md",
+    "bytes_a": 5396,
+    "bytes_b": 17317,
+    "similarity": 0.045,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 3.md",
+    "b": "02_Inbox/무제 2.md",
+    "bytes_a": 5396,
+    "bytes_b": 855,
+    "similarity": 0.041,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 3.md",
+    "b": "02_Inbox/무제 7.md",
+    "bytes_a": 5396,
+    "bytes_b": 790,
+    "similarity": 0.036,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/무제 3.md",
+    "b": "06_Output/싸피지원서정리(정리하고 삭제 예정/무제.md",
+    "bytes_a": 5396,
+    "bytes_b": 0,
+    "similarity": 0.0,
+    "a_in_b": false,
+    "b_in_a": true
+  },
+  {
+    "a": "02_Inbox/무제 4.md",
+    "b": "02_Inbox/무제.md",
+    "bytes_a": 5198,
+    "bytes_b": 1156,
+    "similarity": 0.04,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 4.md",
+    "b": "02_Inbox/무제 1.md",
+    "bytes_a": 5198,
+    "bytes_b": 1156,
+    "similarity": 0.04,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 4.md",
+    "b": "02_Inbox/무제 10.md",
+    "bytes_a": 5198,
+    "bytes_b": 8476,
+    "similarity": 0.063,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 4.md",
+    "b": "02_Inbox/무제 8.md",
+    "bytes_a": 5198,
+    "bytes_b": 7598,
+    "similarity": 0.047,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 4.md",
+    "b": "02_Inbox/무제 9.md",
+    "bytes_a": 5198,
+    "bytes_b": 17317,
+    "similarity": 0.029,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 4.md",
+    "b": "02_Inbox/무제 2.md",
+    "bytes_a": 5198,
+    "bytes_b": 855,
+    "similarity": 0.04,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 4.md",
+    "b": "02_Inbox/무제 7.md",
+    "bytes_a": 5198,
+    "bytes_b": 790,
+    "similarity": 0.036,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 4.md",
+    "b": "06_Output/싸피지원서정리(정리하고 삭제 예정/무제.md",
+    "bytes_a": 5198,
+    "bytes_b": 0,
+    "similarity": 0.0,
+    "a_in_b": false,
+    "b_in_a": true
+  },
+  {
+    "a": "02_Inbox/무제.md",
+    "b": "02_Inbox/무제 10.md",
+    "bytes_a": 1156,
+    "bytes_b": 8476,
+    "similarity": 0.043,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제.md",
+    "b": "02_Inbox/무제 8.md",
+    "bytes_a": 1156,
+    "bytes_b": 7598,
+    "similarity": 0.039,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제.md",
+    "b": "02_Inbox/무제 9.md",
+    "bytes_a": 1156,
+    "bytes_b": 17317,
+    "similarity": 0.03,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제.md",
+    "b": "02_Inbox/무제 2.md",
+    "bytes_a": 1156,
+    "bytes_b": 855,
+    "similarity": 0.082,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제.md",
+    "b": "02_Inbox/무제 7.md",
+    "bytes_a": 1156,
+    "bytes_b": 790,
+    "similarity": 0.111,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제.md",
+    "b": "06_Output/싸피지원서정리(정리하고 삭제 예정/무제.md",
+    "bytes_a": 1156,
+    "bytes_b": 0,
+    "similarity": 0.0,
+    "a_in_b": false,
+    "b_in_a": true
+  },
+  {
+    "a": "02_Inbox/무제 1.md",
+    "b": "02_Inbox/무제 10.md",
+    "bytes_a": 1156,
+    "bytes_b": 8476,
+    "similarity": 0.043,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 1.md",
+    "b": "02_Inbox/무제 8.md",
+    "bytes_a": 1156,
+    "bytes_b": 7598,
+    "similarity": 0.039,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 1.md",
+    "b": "02_Inbox/무제 9.md",
+    "bytes_a": 1156,
+    "bytes_b": 17317,
+    "similarity": 0.03,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 1.md",
+    "b": "02_Inbox/무제 2.md",
+    "bytes_a": 1156,
+    "bytes_b": 855,
+    "similarity": 0.082,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 1.md",
+    "b": "02_Inbox/무제 7.md",
+    "bytes_a": 1156,
+    "bytes_b": 790,
+    "similarity": 0.111,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 1.md",
+    "b": "06_Output/싸피지원서정리(정리하고 삭제 예정/무제.md",
+    "bytes_a": 1156,
+    "bytes_b": 0,
+    "similarity": 0.0,
+    "a_in_b": false,
+    "b_in_a": true
+  },
+  {
+    "a": "02_Inbox/무제 10.md",
+    "b": "02_Inbox/무제 8.md",
+    "bytes_a": 8476,
+    "bytes_b": 7598,
+    "similarity": 0.065,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 10.md",
+    "b": "02_Inbox/무제 9.md",
+    "bytes_a": 8476,
+    "bytes_b": 17317,
+    "similarity": 0.041,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 10.md",
+    "b": "02_Inbox/무제 2.md",
+    "bytes_a": 8476,
+    "bytes_b": 855,
+    "similarity": 0.034,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 10.md",
+    "b": "02_Inbox/무제 7.md",
+    "bytes_a": 8476,
+    "bytes_b": 790,
+    "similarity": 0.034,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 10.md",
+    "b": "06_Output/싸피지원서정리(정리하고 삭제 예정/무제.md",
+    "bytes_a": 8476,
+    "bytes_b": 0,
+    "similarity": 0.0,
+    "a_in_b": false,
+    "b_in_a": true
+  },
+  {
+    "a": "02_Inbox/무제 8.md",
+    "b": "02_Inbox/무제 9.md",
+    "bytes_a": 7598,
+    "bytes_b": 17317,
+    "similarity": 0.65,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 8.md",
+    "b": "02_Inbox/무제 2.md",
+    "bytes_a": 7598,
+    "bytes_b": 855,
+    "similarity": 0.035,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 8.md",
+    "b": "02_Inbox/무제 7.md",
+    "bytes_a": 7598,
+    "bytes_b": 790,
+    "similarity": 0.041,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 8.md",
+    "b": "06_Output/싸피지원서정리(정리하고 삭제 예정/무제.md",
+    "bytes_a": 7598,
+    "bytes_b": 0,
+    "similarity": 0.0,
+    "a_in_b": false,
+    "b_in_a": true
+  },
+  {
+    "a": "02_Inbox/무제 9.md",
+    "b": "02_Inbox/무제 2.md",
+    "bytes_a": 17317,
+    "bytes_b": 855,
+    "similarity": 0.021,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 9.md",
+    "b": "02_Inbox/무제 7.md",
+    "bytes_a": 17317,
+    "bytes_b": 790,
+    "similarity": 0.021,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 9.md",
+    "b": "06_Output/싸피지원서정리(정리하고 삭제 예정/무제.md",
+    "bytes_a": 17317,
+    "bytes_b": 0,
+    "similarity": 0.0,
+    "a_in_b": false,
+    "b_in_a": true
+  },
+  {
+    "a": "02_Inbox/무제 2.md",
+    "b": "02_Inbox/무제 7.md",
+    "bytes_a": 855,
+    "bytes_b": 790,
+    "similarity": 0.148,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/무제 2.md",
+    "b": "06_Output/싸피지원서정리(정리하고 삭제 예정/무제.md",
+    "bytes_a": 855,
+    "bytes_b": 0,
+    "similarity": 0.0,
+    "a_in_b": false,
+    "b_in_a": true
+  },
+  {
+    "a": "02_Inbox/무제 7.md",
+    "b": "06_Output/싸피지원서정리(정리하고 삭제 예정/무제.md",
+    "bytes_a": 790,
+    "bytes_b": 0,
+    "similarity": 0.0,
+    "a_in_b": false,
+    "b_in_a": true
+  },
+  {
+    "a": "06_Output/수원대 아이디어톤 제출용.md",
+    "b": "02_Inbox/수원대 아이디어톤 제출용.md",
+    "bytes_a": 19920,
+    "bytes_b": 8712,
+    "similarity": 0.047,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "프롬프트 작성기/dormmate ai 프롬프트.md",
+    "b": "99_System/images/2025_6/dormmate ai 프롬프트.md",
+    "bytes_a": 9300,
+    "bytes_b": 9299,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": true
+  },
+  {
+    "a": "02_Inbox/Oracle(PL,SQL) 변수 선언 부분에 사용할 수 있는 변수의 종류 1.md",
+    "b": "02_Inbox/Oracle(PL,SQL) 변수 선언 부분에 사용할 수 있는 변수의 종류.md",
+    "bytes_a": 6155,
+    "bytes_b": 6153,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/JPA cascade ,orphanRemoval 1.md",
+    "b": "02_Inbox/JPA cascade ,orphanRemoval.md",
+    "bytes_a": 8292,
+    "bytes_b": 8254,
+    "similarity": 0.996,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다.md",
+    "b": "02_Inbox/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다 1.md",
+    "bytes_a": 7727,
+    "bytes_b": 7733,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/JPA EntityManager 치트시트 1.md",
+    "b": "02_Inbox/JPA EntityManager 치트시트.md",
+    "bytes_a": 17881,
+    "bytes_b": 17871,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/파이썬 코딩용 문법정리.md",
+    "b": "02_Inbox/파이썬 코딩용 문법정리 1.md",
+    "bytes_a": 43284,
+    "bytes_b": 43294,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/DB보안 기말 정제.md",
+    "b": "02_Inbox/DB보안 기말 정제 1.md",
+    "bytes_a": 28538,
+    "bytes_b": 28544,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/코딩테스트 유용한 패턴 1.md",
+    "b": "02_Inbox/코딩테스트 유용한 패턴.md",
+    "bytes_a": 916,
+    "bytes_b": 914,
+    "similarity": 0.998,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/RestAPi.md",
+    "b": "02_Inbox/RestAPi 1.md",
+    "bytes_a": 260,
+    "bytes_b": 264,
+    "similarity": 0.988,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/자료구조의 Key와 JCA key의 차이.md",
+    "b": "02_Inbox/자료구조의 Key와 JCA key의 차이 1.md",
+    "bytes_a": 3725,
+    "bytes_b": 3729,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/ORACLE의 제약, 프로시저, 함수, 뷰, 인덱스, 암호화, 트리거 총정리 1.md",
+    "b": "02_Inbox/ORACLE의 제약, 프로시저, 함수, 뷰, 인덱스, 암호화, 트리거 총정리.md",
+    "bytes_a": 24996,
+    "bytes_b": 24990,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/jsx, 자바스크립트객체, DOM, 가상DOM를 구별해보자 그리고 전체동작흐름.md",
+    "b": "02_Inbox/jsx, 자바스크립트객체, DOM, 가상DOM를 구별해보자 그리고 전체동작흐름 1.md",
+    "bytes_a": 3301,
+    "bytes_b": 3305,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/다대다매핑구현(JoinTable).md",
+    "b": "02_Inbox/다대다매핑구현(JoinTable) 1.md",
+    "bytes_a": 2589,
+    "bytes_b": 2599,
+    "similarity": 0.996,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/주입받을 멤버변수선언 1.md",
+    "b": "02_Inbox/주입받을 멤버변수선언.md",
+    "bytes_a": 4997,
+    "bytes_b": 4981,
+    "similarity": 0.997,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/메모리는 스스로 할당 해제가 되는공간, 할당해제를 개발자가 하는공간 이렇게 나누어진것 1.md",
+    "b": "02_Inbox/메모리는 스스로 할당 해제가 되는공간, 할당해제를 개발자가 하는공간 이렇게 나누어진것.md",
+    "bytes_a": 194,
+    "bytes_b": 198,
+    "similarity": 0.986,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/인증 1.md",
+    "b": "02_Inbox/인증.md",
+    "bytes_a": 16267,
+    "bytes_b": 16249,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/JPA 연관관계 기초.md",
+    "b": "02_Inbox/JPA 연관관계 기초 1.md",
+    "bytes_a": 16171,
+    "bytes_b": 16191,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/어노테이션 총정리(GPT) 1.md",
+    "b": "02_Inbox/어노테이션 총정리(GPT).md",
+    "bytes_a": 39019,
+    "bytes_b": 39013,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/핸들러매핑.md",
+    "b": "02_Inbox/핸들러매핑 1.md",
+    "bytes_a": 2189,
+    "bytes_b": 2193,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/Stream 정리 1.md",
+    "b": "02_Inbox/Stream 정리.md",
+    "bytes_a": 23212,
+    "bytes_b": 23206,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/JPA 연관관계 실무 가이드 (성능, 안티패턴, 운영 팁) 1.md",
+    "b": "02_Inbox/JPA 연관관계 실무 가이드 (성능, 안티패턴, 운영 팁).md",
+    "bytes_a": 6658,
+    "bytes_b": 6638,
+    "similarity": 0.998,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/정규식 1.md",
+    "b": "02_Inbox/정규식.md",
+    "bytes_a": 5775,
+    "bytes_b": 5769,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/JoinTable이 생성하는 연결테이블이 엔티티가 아닌이유 1.md",
+    "b": "02_Inbox/JoinTable이 생성하는 연결테이블이 엔티티가 아닌이유.md",
+    "bytes_a": 3035,
+    "bytes_b": 3025,
+    "similarity": 0.997,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/java와 스프링컨트롤러, 리액트에서의 return의 차이 1.md",
+    "b": "02_Inbox/java와 스프링컨트롤러, 리액트에서의 return의 차이.md",
+    "bytes_a": 2090,
+    "bytes_b": 2084,
+    "similarity": 0.997,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/데이터베이스에서의 표현vs 객체에서의 표현 1.md",
+    "b": "02_Inbox/데이터베이스에서의 표현vs 객체에서의 표현.md",
+    "bytes_a": 2502,
+    "bytes_b": 2498,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/알고리즘 학교수업기반(정렬 등)_신호진 1.md",
+    "b": "02_Inbox/알고리즘 학교수업기반(정렬 등)_신호진.md",
+    "bytes_a": 114022,
+    "bytes_b": 114024,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/SQL 논리적 실행 순서.md",
+    "b": "02_Inbox/SQL 논리적 실행 순서 1.md",
+    "bytes_a": 10400,
+    "bytes_b": 10412,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/JPA 연관관계 매핑 전략.md",
+    "b": "02_Inbox/JPA 연관관계 매핑 전략 1.md",
+    "bytes_a": 5937,
+    "bytes_b": 5969,
+    "similarity": 0.996,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/YML의 문자열과 KEY의 차이 1.md",
+    "b": "02_Inbox/YML의 문자열과 KEY의 차이.md",
+    "bytes_a": 6054,
+    "bytes_b": 6050,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/JPA 업데이트 전략 Dirty Checking vs Merge 1.md",
+    "b": "02_Inbox/JPA 업데이트 전략 Dirty Checking vs Merge.md",
+    "bytes_a": 4456,
+    "bytes_b": 4454,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/의존성주입 1.md",
+    "b": "02_Inbox/의존성주입.md",
+    "bytes_a": 5723,
+    "bytes_b": 5719,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/엔디언(Endianness)과 PC의 채택 이유 1.md",
+    "b": "02_Inbox/엔디언(Endianness)과 PC의 채택 이유.md",
+    "bytes_a": 3615,
+    "bytes_b": 3626,
+    "similarity": 0.996,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/모든건 빈에 등록해 스프링부트가 관리하게 하는게 아니였다.md",
+    "b": "02_Inbox/모든건 빈에 등록해 스프링부트가 관리하게 하는게 아니였다 1.md",
+    "bytes_a": 3892,
+    "bytes_b": 3896,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/인터프리터 유무는 실행파일 생성유무와 관련되어지나_ 1.md",
+    "b": "02_Inbox/인터프리터 유무는 실행파일 생성유무와 관련되어지나_.md",
+    "bytes_a": 973,
+    "bytes_b": 969,
+    "similarity": 0.996,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/어노테이션 헷갈림 정리 1.md",
+    "b": "02_Inbox/어노테이션 헷갈림 정리.md",
+    "bytes_a": 6743,
+    "bytes_b": 6744,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/DBMS 심층 분석_ 엔진 메커니즘과 SQL 최적화.md",
+    "b": "02_Inbox/DBMS 심층 분석_ 엔진 메커니즘과 SQL 최적화 1.md",
+    "bytes_a": 9026,
+    "bytes_b": 9028,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/OpenApi골격 1.md",
+    "b": "02_Inbox/OpenApi골격.md",
+    "bytes_a": 18747,
+    "bytes_b": 18741,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/HTML 속성이나 DOM 프로퍼티를 사용할 때vs addEventListener쓸때의 이벤트의 이름이 다르다.md",
+    "b": "02_Inbox/HTML 속성이나 DOM 프로퍼티를 사용할 때vs addEventListener쓸때의 이벤트의 이름이 다르다 1.md",
+    "bytes_a": 1518,
+    "bytes_b": 1522,
+    "similarity": 0.998,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/@Bean과 @Component의 차이.md",
+    "b": "02_Inbox/@Bean과 @Component의 차이 1.md",
+    "bytes_a": 549,
+    "bytes_b": 553,
+    "similarity": 0.994,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/자바스크립트-addEventListener 1.md",
+    "b": "02_Inbox/자바스크립트-addEventListener.md",
+    "bytes_a": 6020,
+    "bytes_b": 6014,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/컴퓨터 시스템(32비트,64비트)을 구분하는 기준 1.md",
+    "b": "02_Inbox/컴퓨터 시스템(32비트,64비트)을 구분하는 기준.md",
+    "bytes_a": 7805,
+    "bytes_b": 7803,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/JOIN...ON vs WHERE 차이.md",
+    "b": "02_Inbox/JOIN...ON vs WHERE 차이 1.md",
+    "bytes_a": 3459,
+    "bytes_b": 3475,
+    "similarity": 0.996,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/소비하는일반패턴과,소비하지 않는 전방탐색 1.md",
+    "b": "02_Inbox/소비하는일반패턴과,소비하지 않는 전방탐색.md",
+    "bytes_a": 1353,
+    "bytes_b": 1349,
+    "similarity": 0.997,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/코딩테스트 시간복잡도 1.md",
+    "b": "02_Inbox/코딩테스트 시간복잡도.md",
+    "bytes_a": 8392,
+    "bytes_b": 6834,
+    "similarity": 0.613,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/JPQL.md",
+    "b": "02_Inbox/JPQL 1.md",
+    "bytes_a": 9514,
+    "bytes_b": 9532,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/의존성주입방식비교 1.md",
+    "b": "02_Inbox/의존성주입방식비교.md",
+    "bytes_a": 4037,
+    "bytes_b": 4031,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/@Transactional(readOnly)를 키면 일어나는일 1.md",
+    "b": "02_Inbox/@Transactional(readOnly)를 키면 일어나는일.md",
+    "bytes_a": 5881,
+    "bytes_b": 5880,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": true
+  },
+  {
+    "a": "02_Inbox/스프링 도메인 주도 설계 걍 싹다 용어 정리함 1.md",
+    "b": "02_Inbox/스프링 도메인 주도 설계 걍 싹다 용어 정리함.md",
+    "bytes_a": 15074,
+    "bytes_b": 15069,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/오라클 DDL,DML정리 1.md",
+    "b": "02_Inbox/오라클 DDL,DML정리.md",
+    "bytes_a": 8126,
+    "bytes_b": 8124,
+    "similarity": 1.0,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_ 1.md",
+    "b": "02_Inbox/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_.md",
+    "bytes_a": 2076,
+    "bytes_b": 2070,
+    "similarity": 0.997,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/계획.md",
+    "b": "06_Output/졸프(정리하고 삭제예정/최근/계획.md",
+    "bytes_a": 7327,
+    "bytes_b": 21718,
+    "similarity": 0.022,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/join(SQL, JPQL) 1.md",
+    "b": "02_Inbox/join(SQL, JPQL).md",
+    "bytes_a": 5750,
+    "bytes_b": 5740,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "02_Inbox/entitymanager.find와 createQuery로 구현한 findall의 차이 1.md",
+    "b": "02_Inbox/entitymanager.find와 createQuery로 구현한 findall의 차이.md",
+    "bytes_a": 5674,
+    "bytes_b": 5670,
+    "similarity": 0.999,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "99_System/과거 설정/생각조각 1.md",
+    "b": "99_System/Templates/생각조각.md",
+    "bytes_a": 314,
+    "bytes_b": 811,
+    "similarity": 0.42,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "07_Archive/이산구조론/과제.md",
+    "b": "07_Archive/학교_네트워크프로그래밍/과제.md",
+    "bytes_a": 2585,
+    "bytes_b": 27656,
+    "similarity": 0.023,
+    "a_in_b": false,
+    "b_in_a": false
+  },
+  {
+    "a": "07_Archive/이산구조론/중간.md",
+    "b": "07_Archive/학교_네트워크프로그래밍/중간.md",
+    "bytes_a": 1561,
+    "bytes_b": 27778,
+    "similarity": 0.011,
+    "a_in_b": false,
+    "b_in_a": false
+  }
+]

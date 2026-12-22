@@ -248,3 +248,6 @@ Temporary Items
 # Ignore all local history of files
 .history
 .ionide
+
+# Local vault migration recovery archives (not versioned)
+/.migration-backups/

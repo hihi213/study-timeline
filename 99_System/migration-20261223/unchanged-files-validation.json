@@ -1,0 +1,8 @@
+{
+  "unchanged_files_verified": 813,
+  "unexpected_changes": [],
+  "tar_appledouble_metadata_entries_excluded": 1157,
+  "observed_runtime_changes": {
+    ".obsidian/workspace.json": "Only lastOpenFiles changed; all other workspace fields match backup"
+  }
+}

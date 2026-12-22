@@ -86,7 +86,7 @@ SELECT m, t
 FROM Member m LEFT JOIN m.team t ON t.name = :name
 ```
 
-[join(SQL, JPQL)](join(SQL,%20JPQL).md)
+[join(SQL, JPQL)](../20_%EC%A7%80%EC%8B%9D/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4/join%28SQL%2C%20JPQL%29.md)
 
 --- ^vho6g4
 

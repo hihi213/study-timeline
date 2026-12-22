@@ -1,0 +1,522 @@
+[
+  {
+    "files": [
+      "06_Output/무제.md",
+      "06_Output/무제 1.md"
+    ],
+    "keep": "06_Output/무제.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/Oracle(PL,SQL) 변수 선언 부분에 사용할 수 있는 변수의 종류 1.md",
+      "02_Inbox/Oracle(PL,SQL) 변수 선언 부분에 사용할 수 있는 변수의 종류.md"
+    ],
+    "keep": "02_Inbox/Oracle(PL,SQL) 변수 선언 부분에 사용할 수 있는 변수의 종류.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/JPA cascade ,orphanRemoval 1.md",
+      "02_Inbox/JPA cascade ,orphanRemoval.md"
+    ],
+    "keep": "02_Inbox/JPA cascade ,orphanRemoval.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다.md",
+      "02_Inbox/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다 1.md"
+    ],
+    "keep": "02_Inbox/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/임베디드 값타입과 ENUM의 차이.md",
+      "02_Inbox/임베디드 값타입과 ENUM의 차이 1.md"
+    ],
+    "keep": "02_Inbox/임베디드 값타입과 ENUM의 차이.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/JPA EntityManager 치트시트 1.md",
+      "02_Inbox/JPA EntityManager 치트시트.md"
+    ],
+    "keep": "02_Inbox/JPA EntityManager 치트시트.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/파이썬 코딩용 문법정리.md",
+      "02_Inbox/파이썬 코딩용 문법정리 1.md"
+    ],
+    "keep": "02_Inbox/파이썬 코딩용 문법정리.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/DB보안 기말 정제.md",
+      "02_Inbox/DB보안 기말 정제 1.md"
+    ],
+    "keep": "02_Inbox/DB보안 기말 정제.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/assertThat(actual).isEqualTo(expected)란 1.md",
+      "02_Inbox/assertThat(actual).isEqualTo(expected)란.md"
+    ],
+    "keep": "02_Inbox/assertThat(actual).isEqualTo(expected)란.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/야매로 이해한 주인의 개념.md",
+      "02_Inbox/야매로 이해한 주인의 개념 1.md"
+    ],
+    "keep": "02_Inbox/야매로 이해한 주인의 개념.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/코딩테스트 유용한 패턴 1.md",
+      "02_Inbox/코딩테스트 유용한 패턴.md"
+    ],
+    "keep": "02_Inbox/코딩테스트 유용한 패턴.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/무제.md",
+      "02_Inbox/무제 1.md"
+    ],
+    "keep": "02_Inbox/무제.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/RestAPi.md",
+      "02_Inbox/RestAPi 1.md"
+    ],
+    "keep": "02_Inbox/RestAPi.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/자료구조의 Key와 JCA key의 차이.md",
+      "02_Inbox/자료구조의 Key와 JCA key의 차이 1.md"
+    ],
+    "keep": "02_Inbox/자료구조의 Key와 JCA key의 차이.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/ORACLE의 제약, 프로시저, 함수, 뷰, 인덱스, 암호화, 트리거 총정리 1.md",
+      "02_Inbox/ORACLE의 제약, 프로시저, 함수, 뷰, 인덱스, 암호화, 트리거 총정리.md"
+    ],
+    "keep": "02_Inbox/ORACLE의 제약, 프로시저, 함수, 뷰, 인덱스, 암호화, 트리거 총정리.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/노트쓰는법_정리한 노트에 대한 이 내용을 왜 중요하다고 생각했는지 내 생각을 제목으로 설정한다 1.md",
+      "02_Inbox/노트쓰는법_정리한 노트에 대한 이 내용을 왜 중요하다고 생각했는지 내 생각을 제목으로 설정한다.md"
+    ],
+    "keep": "02_Inbox/노트쓰는법_정리한 노트에 대한 이 내용을 왜 중요하다고 생각했는지 내 생각을 제목으로 설정한다.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/jsx, 자바스크립트객체, DOM, 가상DOM를 구별해보자 그리고 전체동작흐름.md",
+      "02_Inbox/jsx, 자바스크립트객체, DOM, 가상DOM를 구별해보자 그리고 전체동작흐름 1.md"
+    ],
+    "keep": "02_Inbox/jsx, 자바스크립트객체, DOM, 가상DOM를 구별해보자 그리고 전체동작흐름.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/다대다매핑구현(JoinTable).md",
+      "02_Inbox/다대다매핑구현(JoinTable) 1.md"
+    ],
+    "keep": "02_Inbox/다대다매핑구현(JoinTable).md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/주입받을 멤버변수선언 1.md",
+      "02_Inbox/주입받을 멤버변수선언.md"
+    ],
+    "keep": "02_Inbox/주입받을 멤버변수선언.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/인증 1.md",
+      "02_Inbox/인증.md"
+    ],
+    "keep": "02_Inbox/인증.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/JPA 연관관계 기초.md",
+      "02_Inbox/JPA 연관관계 기초 1.md"
+    ],
+    "keep": "02_Inbox/JPA 연관관계 기초.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/입력검증.md",
+      "02_Inbox/입력검증 1.md"
+    ],
+    "keep": "02_Inbox/입력검증.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/JPA 쓰기,테스트시 =트랜잭션 필수 1.md",
+      "02_Inbox/JPA 쓰기,테스트시 =트랜잭션 필수.md"
+    ],
+    "keep": "02_Inbox/JPA 쓰기,테스트시 =트랜잭션 필수.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/객체를 생성할때 생성시점을 메서드화해서 생성시점을 단일화 하자 1.md",
+      "02_Inbox/객체를 생성할때 생성시점을 메서드화해서 생성시점을 단일화 하자.md"
+    ],
+    "keep": "02_Inbox/객체를 생성할때 생성시점을 메서드화해서 생성시점을 단일화 하자.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/JPA와 PostgreSQL의 역할 분담.md",
+      "02_Inbox/JPA와 PostgreSQL의 역할 분담 1.md"
+    ],
+    "keep": "02_Inbox/JPA와 PostgreSQL의 역할 분담.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/동적쿼리개발 1.md",
+      "02_Inbox/동적쿼리개발.md"
+    ],
+    "keep": "02_Inbox/동적쿼리개발.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/어노테이션 총정리(GPT) 1.md",
+      "02_Inbox/어노테이션 총정리(GPT).md"
+    ],
+    "keep": "02_Inbox/어노테이션 총정리(GPT).md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/핸들러매핑.md",
+      "02_Inbox/핸들러매핑 1.md"
+    ],
+    "keep": "02_Inbox/핸들러매핑.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/Stream 정리 1.md",
+      "02_Inbox/Stream 정리.md"
+    ],
+    "keep": "02_Inbox/Stream 정리.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/JPA 연관관계 실무 가이드 (성능, 안티패턴, 운영 팁) 1.md",
+      "02_Inbox/JPA 연관관계 실무 가이드 (성능, 안티패턴, 운영 팁).md"
+    ],
+    "keep": "02_Inbox/JPA 연관관계 실무 가이드 (성능, 안티패턴, 운영 팁).md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/정규식 1.md",
+      "02_Inbox/정규식.md"
+    ],
+    "keep": "02_Inbox/정규식.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/향상된 for문(for-each)루프 1.md",
+      "02_Inbox/향상된 for문(for-each)루프.md"
+    ],
+    "keep": "02_Inbox/향상된 for문(for-each)루프.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/DB테이블의 index 1.md",
+      "02_Inbox/DB테이블의 index.md"
+    ],
+    "keep": "02_Inbox/DB테이블의 index.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/JoinTable이 생성하는 연결테이블이 엔티티가 아닌이유 1.md",
+      "02_Inbox/JoinTable이 생성하는 연결테이블이 엔티티가 아닌이유.md"
+    ],
+    "keep": "02_Inbox/JoinTable이 생성하는 연결테이블이 엔티티가 아닌이유.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/java와 스프링컨트롤러, 리액트에서의 return의 차이 1.md",
+      "02_Inbox/java와 스프링컨트롤러, 리액트에서의 return의 차이.md"
+    ],
+    "keep": "02_Inbox/java와 스프링컨트롤러, 리액트에서의 return의 차이.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/데이터베이스에서의 표현vs 객체에서의 표현 1.md",
+      "02_Inbox/데이터베이스에서의 표현vs 객체에서의 표현.md"
+    ],
+    "keep": "02_Inbox/데이터베이스에서의 표현vs 객체에서의 표현.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/스프링빈생명주기와 유효성검증.md",
+      "02_Inbox/스프링빈생명주기와 유효성검증 1.md"
+    ],
+    "keep": "02_Inbox/스프링빈생명주기와 유효성검증.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/SQL 논리적 실행 순서.md",
+      "02_Inbox/SQL 논리적 실행 순서 1.md"
+    ],
+    "keep": "02_Inbox/SQL 논리적 실행 순서.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/JPA 연관관계 매핑 전략.md",
+      "02_Inbox/JPA 연관관계 매핑 전략 1.md"
+    ],
+    "keep": "02_Inbox/JPA 연관관계 매핑 전략.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/매서드에 배열로 받되 몇개 받을지 지정안해도 되는 문법_가변인자.md",
+      "02_Inbox/매서드에 배열로 받되 몇개 받을지 지정안해도 되는 문법_가변인자 1.md"
+    ],
+    "keep": "02_Inbox/매서드에 배열로 받되 몇개 받을지 지정안해도 되는 문법_가변인자.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/학교_중간_알고리즘_문제정리.md",
+      "02_Inbox/학교_중간_알고리즘_문제정리 1.md"
+    ],
+    "keep": "02_Inbox/학교_중간_알고리즘_문제정리.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/YML의 문자열과 KEY의 차이 1.md",
+      "02_Inbox/YML의 문자열과 KEY의 차이.md"
+    ],
+    "keep": "02_Inbox/YML의 문자열과 KEY의 차이.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/데이터베이스 기말 시험한장본.md",
+      "02_Inbox/데이터베이스 기말 시험한장본 1.md"
+    ],
+    "keep": "02_Inbox/데이터베이스 기말 시험한장본.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/JPA 업데이트 전략 Dirty Checking vs Merge 1.md",
+      "02_Inbox/JPA 업데이트 전략 Dirty Checking vs Merge.md"
+    ],
+    "keep": "02_Inbox/JPA 업데이트 전략 Dirty Checking vs Merge.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/의존성주입 1.md",
+      "02_Inbox/의존성주입.md"
+    ],
+    "keep": "02_Inbox/의존성주입.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/모든건 빈에 등록해 스프링부트가 관리하게 하는게 아니였다.md",
+      "02_Inbox/모든건 빈에 등록해 스프링부트가 관리하게 하는게 아니였다 1.md"
+    ],
+    "keep": "02_Inbox/모든건 빈에 등록해 스프링부트가 관리하게 하는게 아니였다.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/DBMS 심층 분석_ 엔진 메커니즘과 SQL 최적화.md",
+      "02_Inbox/DBMS 심층 분석_ 엔진 메커니즘과 SQL 최적화 1.md"
+    ],
+    "keep": "02_Inbox/DBMS 심층 분석_ 엔진 메커니즘과 SQL 최적화.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/OpenApi골격 1.md",
+      "02_Inbox/OpenApi골격.md"
+    ],
+    "keep": "02_Inbox/OpenApi골격.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/HTML 속성이나 DOM 프로퍼티를 사용할 때vs addEventListener쓸때의 이벤트의 이름이 다르다.md",
+      "02_Inbox/HTML 속성이나 DOM 프로퍼티를 사용할 때vs addEventListener쓸때의 이벤트의 이름이 다르다 1.md"
+    ],
+    "keep": "02_Inbox/HTML 속성이나 DOM 프로퍼티를 사용할 때vs addEventListener쓸때의 이벤트의 이름이 다르다.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/@Bean과 @Component의 차이.md",
+      "02_Inbox/@Bean과 @Component의 차이 1.md"
+    ],
+    "keep": "02_Inbox/@Bean과 @Component의 차이.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/김영한 활용1에서의 흐름 1.md",
+      "02_Inbox/김영한 활용1에서의 흐름.md"
+    ],
+    "keep": "02_Inbox/김영한 활용1에서의 흐름.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/@Inheritance(strategy = …).md",
+      "02_Inbox/@Inheritance(strategy = …) 1.md"
+    ],
+    "keep": "02_Inbox/@Inheritance(strategy = …).md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/자바스크립트-addEventListener 1.md",
+      "02_Inbox/자바스크립트-addEventListener.md"
+    ],
+    "keep": "02_Inbox/자바스크립트-addEventListener.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/컴퓨터 시스템(32비트,64비트)을 구분하는 기준 1.md",
+      "02_Inbox/컴퓨터 시스템(32비트,64비트)을 구분하는 기준.md"
+    ],
+    "keep": "02_Inbox/컴퓨터 시스템(32비트,64비트)을 구분하는 기준.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/JOIN...ON vs WHERE 차이.md",
+      "02_Inbox/JOIN...ON vs WHERE 차이 1.md"
+    ],
+    "keep": "02_Inbox/JOIN...ON vs WHERE 차이.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/람다정리 1.md",
+      "02_Inbox/람다정리.md"
+    ],
+    "keep": "02_Inbox/람다정리.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/소비하는일반패턴과,소비하지 않는 전방탐색 1.md",
+      "02_Inbox/소비하는일반패턴과,소비하지 않는 전방탐색.md"
+    ],
+    "keep": "02_Inbox/소비하는일반패턴과,소비하지 않는 전방탐색.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/JPQL.md",
+      "02_Inbox/JPQL 1.md"
+    ],
+    "keep": "02_Inbox/JPQL.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/의존성주입방식비교 1.md",
+      "02_Inbox/의존성주입방식비교.md"
+    ],
+    "keep": "02_Inbox/의존성주입방식비교.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/@Transactional(readOnly)를 키면 일어나는일 1.md",
+      "02_Inbox/@Transactional(readOnly)를 키면 일어나는일.md"
+    ],
+    "keep": "02_Inbox/@Transactional(readOnly)를 키면 일어나는일.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/스프링 도메인 주도 설계 걍 싹다 용어 정리함 1.md",
+      "02_Inbox/스프링 도메인 주도 설계 걍 싹다 용어 정리함.md"
+    ],
+    "keep": "02_Inbox/스프링 도메인 주도 설계 걍 싹다 용어 정리함.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/빌드와 실행하는 방법들 1.md",
+      "02_Inbox/빌드와 실행하는 방법들.md"
+    ],
+    "keep": "02_Inbox/빌드와 실행하는 방법들.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/오라클 DDL,DML정리 1.md",
+      "02_Inbox/오라클 DDL,DML정리.md"
+    ],
+    "keep": "02_Inbox/오라클 DDL,DML정리.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/join(SQL, JPQL) 1.md",
+      "02_Inbox/join(SQL, JPQL).md"
+    ],
+    "keep": "02_Inbox/join(SQL, JPQL).md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  },
+  {
+    "files": [
+      "02_Inbox/entitymanager.find와 createQuery로 구현한 findall의 차이 1.md",
+      "02_Inbox/entitymanager.find와 createQuery로 구현한 findall의 차이.md"
+    ],
+    "keep": "02_Inbox/entitymanager.find와 createQuery로 구현한 findall의 차이.md",
+    "reason": "body equal after link target/label suffix normalization and terminal newline normalization"
+  }
+]

@@ -1,0 +1,4462 @@
+[
+  {
+    "path": "read_me.md",
+    "sha256": "f1912a806f1a61ceb942354cee95f03539169700d55e58cc24a395d5551eb4cb",
+    "size": 17622
+  },
+  {
+    "path": "HOMEPAGE_4주차이후 취업지원.md",
+    "sha256": "63b07c998e249e508029bf4d29eb4fcfb87e550a4fdc40bc283a9bc78fae4179",
+    "size": 10399
+  },
+  {
+    "path": "⭐ Homepage.md",
+    "sha256": "9754599f2efacd8c897a9194e69025e4699f91b5c8ac0e3be3c3b61bd1cd5cbe",
+    "size": 1751
+  },
+  {
+    "path": "99_System/read_me.md",
+    "sha256": "b88dced86c6afaadb73579130f4d66a8edebb0bfff68182ba91fdbbcaa832277",
+    "size": 10329
+  },
+  {
+    "path": "99_System/finalwizard.js",
+    "sha256": "3c4606267f16d3fa5259a4dc9e3cff2d0d86a303c7e96783526d865ac249bdde",
+    "size": 7993
+  },
+  {
+    "path": "05_Sources/학교데이터베이스09-19.md",
+    "sha256": "16c5b68c97454d99ef46ac202e775f919ef47aedb01b54d4a4dcf4b8dd92dbbd",
+    "size": 42682
+  },
+  {
+    "path": "05_Sources/코테 유형최소정리.md",
+    "sha256": "54c985e21e198cdba42d427c9f2ed01a980763a8d9165248b840effc6e0669af",
+    "size": 50191
+  },
+  {
+    "path": "05_Sources/{S} 동적 메모리 할당.md",
+    "sha256": "73b6ae2347cd978348d453d51a09f9fc6c32fc19239ca3f3ef6500be52c9d30a",
+    "size": 14173
+  },
+  {
+    "path": "05_Sources/학교알고리즘11-27.md",
+    "sha256": "d6f1a4842f4c7e690420f82768ba032e3280d6454e1ad3eaea458910bbf5a017",
+    "size": 25223
+  },
+  {
+    "path": "05_Sources/인프런 코딩테스트.pdf",
+    "sha256": "25d3749d45dce9bc0e7c609f232ea57b69fa9dc775374b6d790bebfe7873563f",
+    "size": 11750065
+  },
+  {
+    "path": "05_Sources/{S} 김영한_자바기초.md",
+    "sha256": "3f7111a82696d1fcab20d5bc43e48efcb120f1c38117e54390b48b776cd67744",
+    "size": 333
+  },
+  {
+    "path": "05_Sources/학교알고리즘11-13.md",
+    "sha256": "d52dff89d6d767e01d56d677f121784011d52e3c680059d4b91e791e6df22f39",
+    "size": 23417
+  },
+  {
+    "path": "05_Sources/학교리눅스시스템10-10.md",
+    "sha256": "cf19f32e61e7b80917c9f8a833471420c4edcebd0eb82a81bf24cba0e868184e",
+    "size": 59023
+  },
+  {
+    "path": "05_Sources/학교DB보안09-08.md",
+    "sha256": "5d2cc20aa2276369a9dd2be31387549d3190aad981b2bad369c35f14c8deb759",
+    "size": 26870
+  },
+  {
+    "path": "05_Sources/Cs면접을 위한 Cs지식1.pdf",
+    "sha256": "0760fd44111d51561bafc7ef4947f66e9c9f299ca846b04bb88aa565f31c7482",
+    "size": 33022644
+  },
+  {
+    "path": "05_Sources/스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.pdf",
+    "sha256": "258a2806c5339a9f66175aed03838b3dfcaec17d21dfbac32971bda37ae6b990",
+    "size": 4034441
+  },
+  {
+    "path": "05_Sources/2026_정보처리기사필기_핵심요약.pdf",
+    "sha256": "10699245435170aef6a7fcea19dc09f0107b09fac2d22b6806c7eb2e181d15b4",
+    "size": 6123295
+  },
+  {
+    "path": "05_Sources/학교알고리즘11-06.md",
+    "sha256": "0e312f7f523e3cf5fb325fb861df2009f80d6d7d0816e95fef840337c117e8d0",
+    "size": 10397
+  },
+  {
+    "path": "05_Sources/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+    "sha256": "d66038b783366a8aa131c168ea5d8873b7f1fb62ae64dcccfd04a610505ce0ff",
+    "size": 15613
+  },
+  {
+    "path": "05_Sources/학교DB보안11-17.md",
+    "sha256": "5e47f099a6d72131e81cb8adb3d89880153f54c33eac4487f9eb9bcca888ec6f",
+    "size": 21081
+  },
+  {
+    "path": "05_Sources/{S} 브랜치+커밋규약.md",
+    "sha256": "de8936595daa5a2e4f8a96fb9f4a1c5057043bd7c1634b89a6f75517b93f22ae",
+    "size": 3146
+  },
+  {
+    "path": "05_Sources/학교알고리즘09-18.md",
+    "sha256": "3b1f3e80a0a39fe4a97fb0a82c04c36946f13e89ee68c2d530e7ac2acb62b0e3",
+    "size": 47543
+  },
+  {
+    "path": "05_Sources/김영한_자바기초.pdf",
+    "sha256": "d87c88b6377c6e9268f59656497b0ae8916fa78e404f85732f129f34cdc8d05e",
+    "size": 8856166
+  },
+  {
+    "path": "05_Sources/{S} 김영한 응용1.md",
+    "sha256": "65588ad54ce6ba323cae1a05093be1ece1be2bd03751c649eda75803548b3260",
+    "size": 11562
+  },
+  {
+    "path": "05_Sources/{S} 면접을 위한 cs 공부계획.md",
+    "sha256": "22a41254ce598b6a6cf2ffe05c8f6a7b479684fcdab125e8530fb90c7d03ae22",
+    "size": 9647
+  },
+  {
+    "path": "05_Sources/{S}혼공컴 목차.md",
+    "sha256": "8641147236a87ef8bf27610bdc84c6ed0a675686454226e1cc3e0f4645cff139",
+    "size": 1004
+  },
+  {
+    "path": "05_Sources/학교리눅스시스템09-05.md",
+    "sha256": "f8cf22bd2476ac6311e3a8355bc2d2f0552412941fe920efe9e40c5231f4fa72",
+    "size": 42999
+  },
+  {
+    "path": "05_Sources/학교DB보안09-29.md",
+    "sha256": "c28a318f4f06846d1c6de2a4222bc4433133e61f9c03ad95221c3e23b294b856",
+    "size": 34255
+  },
+  {
+    "path": "05_Sources/학교리눅스시스템10-31.md",
+    "sha256": "7a8f06721d1aa5d459d6274797d04e76caddd50371c39925e4a9252d18d8e5c0",
+    "size": 5193
+  },
+  {
+    "path": "05_Sources/학교알고리즘09-11(개선본).md",
+    "sha256": "df2d75d9a1d0dcc74494a7e7f4eb7fdb0829572f4827cef3dd356d4c765c2d13",
+    "size": 28625
+  },
+  {
+    "path": "05_Sources/학교DB보안09-22.md",
+    "sha256": "f3c27ef6bc8304be60f6aab4802e82fec2ae0f66f48b290615c1cca1052255b3",
+    "size": 37708
+  },
+  {
+    "path": "05_Sources/{S} 학교_리눅스시스템(신호진).md",
+    "sha256": "12da0225c189b260aa5944d23f067f1f16fb65b141ff27cf6d5d2f3ea18b6915",
+    "size": 28245
+  },
+  {
+    "path": "05_Sources/우분투 리눅스001_OCR완료.pdf",
+    "sha256": "fc70238bc27abc95bb59574973b5f67639937f0e36ed1665b5568f60b5ed4979",
+    "size": 488111623
+  },
+  {
+    "path": "05_Sources/학교데이터베이스10-17.md",
+    "sha256": "05bb25d03d87f9561476fbd0f9e553734a496faad22b96f5734f2f793c107884",
+    "size": 225
+  },
+  {
+    "path": "05_Sources/학교DB보안10-13.md",
+    "sha256": "cbf067fbf7fd6483ea7037531256c446c6dc60f1db883ca0b7c9eeca28338f87",
+    "size": 29102
+  },
+  {
+    "path": "05_Sources/학교DB보안10-27.md",
+    "sha256": "45b3ff90b1f5ac32339cc0bf6206e03207b2ca9a74b66120a9a27025d6b0ef0c",
+    "size": 36234
+  },
+  {
+    "path": "05_Sources/학교알고리즘10-02.md",
+    "sha256": "9532f7e0ab251b522ee439575c7e7a4c653bae3b30f2dc54fbb1461a44891d4b",
+    "size": 51274
+  },
+  {
+    "path": "05_Sources/{S} 학교_알고리즘(신호진)_정리본.md",
+    "sha256": "50e4033f5390c23e423a8576fc50a38f0e7d001bc21ed44dc93cbcfb61de07d4",
+    "size": 13394
+  },
+  {
+    "path": "05_Sources/학교DB보안11-3.md",
+    "sha256": "586c575df577f5c923ae4844d0e989d096b70d71647c44ea88bbc59c7a9cef0e",
+    "size": 17206
+  },
+  {
+    "path": "05_Sources/{S}웹 개발자가 봐야할 단 한장의 지도_널널한개발자+ai.md",
+    "sha256": "2b47dcdface2697d6e4c52567fa18c45d2ffe30ea939346348c03a2e5a47f0f1",
+    "size": 19186
+  },
+  {
+    "path": "05_Sources/학교데이터베이스09-12.md",
+    "sha256": "70eb5e5c01e4ebc78bda0eb6e3d2e074efac7c08f4606afd5719dbb464117ace",
+    "size": 27983
+  },
+  {
+    "path": "05_Sources/학교데이터베이스09-26.md",
+    "sha256": "c2a44efc5e5b4073b7fb068fa6d62e564e14cae7385dd55658de3ca17f793926",
+    "size": 29916
+  },
+  {
+    "path": "05_Sources/스프링JPA활용.pdf.pdf",
+    "sha256": "a3bcdb19dea3e9640f7a0ff6b66ea8e266f477fe63a1d9cfe32e9cd4e682261f",
+    "size": 2695372
+  },
+  {
+    "path": "05_Sources/{S} 입사하고 공부할것.md",
+    "sha256": "6d93c721c66f5a9691886504aaef2711243a9785717ceed4f59f75e935b81310",
+    "size": 680
+  },
+  {
+    "path": "05_Sources/정보처리기사 실기 정리본.pdf",
+    "sha256": "5a3fdd5f619d21198f94d566ccd4cbc37ce79586d78ff861f0de24168bd8165a",
+    "size": 9579568
+  },
+  {
+    "path": "05_Sources/학교알고리즘10-16.md",
+    "sha256": "685cc799551ca12f70dd2cb9f424389f09dedb57e6afe68050777fb8e8d05b72",
+    "size": 41714
+  },
+  {
+    "path": "05_Sources/{S} 메모리(gemini).md",
+    "sha256": "7accf2fa60b0f53fe08d6e84a23347b95b85ee791b5e2f8361ed8f2dd6324922",
+    "size": 17805
+  },
+  {
+    "path": "05_Sources/{정리본} 인프런_자바와 스프링 부트로 생애 최초 서버만들기.md",
+    "sha256": "b7bfd6ccfdf9efc7cc09f4788bd46e1eb5556760e3fd1bb3d9493459344820b2",
+    "size": 93923
+  },
+  {
+    "path": "05_Sources/학교알고리즘09-11.md",
+    "sha256": "8a1eaabc9289a43eb804a29b8f4a90922e039c56beeb63e49b3439e2a10ccde9",
+    "size": 50081
+  },
+  {
+    "path": "05_Sources/학교알고리즘09-04(개선프롬프트).md",
+    "sha256": "1c810f314b56706c338fcbe906663469a0b4eaa31600d1242e946615a81b0b7a",
+    "size": 31289
+  },
+  {
+    "path": "05_Sources/학교데이터베이스09-05.md",
+    "sha256": "82db732b7c3c8a5a39d49d9c0b786ab5a8835b30bfd8468fd797e8a2269d28af",
+    "size": 27843
+  },
+  {
+    "path": "05_Sources/2026 수제비 정보처리기사 실기 기본서 1+2권 두음쌤.pdf",
+    "sha256": "8b2b22fcc24aa08585734dc6563ebd77442fb8ecb16cf3a8661a95a9d7d061f1",
+    "size": 387096
+  },
+  {
+    "path": "05_Sources/ 실전! 스프링 데이터 JPA.pdf",
+    "sha256": "ceff974444cc7154c4bc4e8a880cedf73991ce8bdaa3aa57997e222c24fe138c",
+    "size": 1844127
+  },
+  {
+    "path": "05_Sources/졸프_환경설정을 하며.md",
+    "sha256": "e62cd654568a039342992abcaa23660512ffb825f1e06388cd4d5d37bbe3fd17",
+    "size": 8194
+  },
+  {
+    "path": "05_Sources/{S} 학교_보안DB.md",
+    "sha256": "e4a12e8cebb2c5ddaddb72b47ccb6293016e3f4ef896725fad8ba919e6ef96dd",
+    "size": 34916
+  },
+  {
+    "path": "05_Sources/학교알고리즘10-30.md",
+    "sha256": "a91c8b360644a181e9115b42495a5596e2a218c24d28e93934067dff2da047c3",
+    "size": 28641
+  },
+  {
+    "path": "05_Sources/학교DB보안09-15.md",
+    "sha256": "ece8edbac68e175b6b4325a54e2eb1222ee2891be3270e2dfee720a2997c2633",
+    "size": 33814
+  },
+  {
+    "path": "05_Sources/학교알고리즘09-04.md",
+    "sha256": "eecca86a9cc8d85789b1f356213380305aacb5a12b42c8a8ff1ecd67a6cf7444",
+    "size": 44469
+  },
+  {
+    "path": "05_Sources/학교알고리즘12-4.md",
+    "sha256": "45dec20527a48a3c5cd63d8c5554147e36b5eb9ba90b4613ef0969e3ddad0903",
+    "size": 23899
+  },
+  {
+    "path": "05_Sources/코테 필수 10 정리.md",
+    "sha256": "0e54f1cc5591be4fa673126899c2f0ee61256404d43cf09108cb9d32345e4352",
+    "size": 59569
+  },
+  {
+    "path": "05_Sources/학교알고리즘11-13(C언어 인접배열 리스트).md",
+    "sha256": "e171be969bc6ccc55fbd4e43d3fb11a72385698918eb430031e0abd3845bda4d",
+    "size": 6096
+  },
+  {
+    "path": "05_Sources/{S} 인프런_코딩테스트allinone.md",
+    "sha256": "2bd3f18b348ce8a73935d5278365cc5ca698b176433a8fcb8b4384ebaef8dd31",
+    "size": 16953
+  },
+  {
+    "path": "05_Sources/학교리눅스시스템09-19.md",
+    "sha256": "99a8c30bf39a3bd88ab9c7bbea652188fac3848cd95098bd372b96a072c29fa4",
+    "size": 42749
+  },
+  {
+    "path": "05_Sources/Cs면접을 위한 Cs지식2 .pdf",
+    "sha256": "b025c97d313434f6c7a5820bb7beb8554a0806f454b91239ae334df3d6d90a10",
+    "size": 45959397
+  },
+  {
+    "path": "05_Sources/학교리눅스시스템09-26.md",
+    "sha256": "5063405e9b3a1ffe7287962ea1064f76b2f1f0e178884bdb989211fa6e3410a8",
+    "size": 49890
+  },
+  {
+    "path": "05_Sources/학교리눅스시스템09-12.md",
+    "sha256": "4169c1b0fd4e978bac90084f1ab69ca177b72ea0d10034a8674a5c70971b6c22",
+    "size": 36671
+  },
+  {
+    "path": "05_Sources/학교DB보안11-24.md",
+    "sha256": "0a135457ec5bbe32800c4abcaa2413f0fafd9bbfa12a4b98fa7f9ed4797f6cbd",
+    "size": 16607
+  },
+  {
+    "path": "05_Sources/학교DB보안11-10.md",
+    "sha256": "5d2dd2492aa604c61e7f1a239c63010d1d8ba4763c9de3b6c779f0e4d27d4060",
+    "size": 13629
+  },
+  {
+    "path": "05_Sources/{S} 학교_알고리즘(신호진).md",
+    "sha256": "ecb10942b49c351a5b74f1a71fd34ee7fbee83e6ea4d21a9af2a858f0659aa3d",
+    "size": 40259
+  },
+  {
+    "path": "05_Sources/학교리눅스시스템10-17.md",
+    "sha256": "396a5d6fc1b98ee1363d4016be1ec83129d9c75064472d4adab96d860f598829",
+    "size": 9804
+  },
+  {
+    "path": "05_Sources/학교알고리즘10_02(개선본).md",
+    "sha256": "1a9f3fd835b797e96fae8f3fa6c9bd4cbe2448d3b6371dab54fa553cb6f8cb2b",
+    "size": 29158
+  },
+  {
+    "path": "05_Sources/학교 DB 중간 문제 7.md",
+    "sha256": "4f2b0fd7da5d8fa4aaeedf7938fa87142a68f8764d609aca4411ed147f9d9cae",
+    "size": 10476
+  },
+  {
+    "path": "05_Sources/{S} 학교_데이터베이스(고혁진).md",
+    "sha256": "d048710163de089ef48a5307fe19b0fe2b0b5ea4ba7b5bd17e539ec8e3b06dd9",
+    "size": 12194
+  },
+  {
+    "path": "05_Sources/학교알고리즘09-18(개선본).md",
+    "sha256": "d677b50050982162f7315a0d423bba235304499c3cbbb1a581bdb08b86c08e75",
+    "size": 26681
+  },
+  {
+    "path": "05_Sources/정처기 기출+핵심요약 정리본.md",
+    "sha256": "59bdc2a5d5d80ada76ab0e7a94c08e2c10b325987a2de87e8cd166556b2b5f77",
+    "size": 19365
+  },
+  {
+    "path": "05_Sources/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+    "sha256": "a0a4a7cec17670fbd793ba2a9b96586a91f724386d1d824fc57fde2ef2edb5d6",
+    "size": 117993
+  },
+  {
+    "path": "05_Sources/학교알고리즘11-20.md",
+    "sha256": "9b76649961fbd09636ae4995d36bf7c025bcbefede58ccbacf50219a1d502357",
+    "size": 23164
+  },
+  {
+    "path": "06_Output/무제.md",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  },
+  {
+    "path": "06_Output/수원대 아이디어톤 제출용.md",
+    "sha256": "ee33e61da650a907b4f418b95f3138881a5d5c17ca7d404a2a444ef4fd2b626b",
+    "size": 19920
+  },
+  {
+    "path": "06_Output/ai 활용 수기 3차.md",
+    "sha256": "2fb572f2b61f5dedc3fed7ebc92d19ac4e03fdb348da867a13a750ddca7c4d38",
+    "size": 20323
+  },
+  {
+    "path": "06_Output/카카오 최최종.md",
+    "sha256": "da5a0991e813e037670f954fd01293aa4c013d26bce7370e1282a586b753d153",
+    "size": 13112
+  },
+  {
+    "path": "06_Output/장학금지원서_청학장학회.md",
+    "sha256": "c3b411f21dd16b9a6a4c56fc56c43d95c00feae0e055a908a3684c6d04f7324b",
+    "size": 6033
+  },
+  {
+    "path": "06_Output/무제 1.md",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  },
+  {
+    "path": "06_Output/카카오 지원.md",
+    "sha256": "0ed74da38aa5e8e3f74a4d62f3ad1f2003643986ab50240051a85de87dbcbd4b",
+    "size": 2654
+  },
+  {
+    "path": "06_Output/학교_DB보안_자바SWING프로젝트.md",
+    "sha256": "8725bdc628c7f56ec3fb044b214d38e5fb518e81a5be47def526d3cf897e989e",
+    "size": 1363
+  },
+  {
+    "path": "06_Output/카카오 1.md",
+    "sha256": "28648875fff52a50dc363c273f475701ad6e6e92e41d01eeb3deed75c3968053",
+    "size": 2806
+  },
+  {
+    "path": "06_Output/카카오 최종.md",
+    "sha256": "747d4e2be651e69297037682e2b7113a7bb298bc89d8dbee73bfa73c117a5924",
+    "size": 9770
+  },
+  {
+    "path": "06_Output/무신사 무진장 1단계(콘티형태).md",
+    "sha256": "2c57ecb2d830145b1c2d9398aa5753b2f5b4de832edb6938307a8aeaa086f2cc",
+    "size": 62038
+  },
+  {
+    "path": "06_Output/장학금지원서_드림재단.md",
+    "sha256": "cf24486af1d1e94923567d72c0486015b8801374a63044bc0dd0ebacc4304ed0",
+    "size": 5578
+  },
+  {
+    "path": "06_Output/DB보안 기말 과제프로젝트_도서관리시스템.md",
+    "sha256": "535b30abb060a34341998447870e4dff331e0830de933a4a62f4d6b58d76a7cd",
+    "size": 16233
+  },
+  {
+    "path": "06_Output/ai 활용 수기 4차.md",
+    "sha256": "3a07f4f6e7f1f137a741d62d8ed4970e0e77b22f9bf4f317b53a156028293b4f",
+    "size": 18178
+  },
+  {
+    "path": "06_Output/DB보안과제_컴퓨터sw_21017112_김승현.md",
+    "sha256": "fc854c219f708b20c7a2565c04221e0f5bebb9ee9fa19a68ad1db0ce301a7fc2",
+    "size": 36168
+  },
+  {
+    "path": "06_Output/ai 활용 수기 최동.md",
+    "sha256": "542ef8d415f4909c052cdc89b53971fee51662207c7549d8b8ca2c594f5dabfe",
+    "size": 20138
+  },
+  {
+    "path": "06_Output/DB보안과제_컴퓨터sw_21017112_김승현(초안).md",
+    "sha256": "2d5ec9f97665c60cc7eac7cfec4e7d30dbdafcdb4574f0c287da11b67c339079",
+    "size": 7270
+  },
+  {
+    "path": "06_Output/무신사 무진장 1단계 담백버전.md",
+    "sha256": "58d4ee899fbceaf274f0244408c8fd58742ac278f6a109e807f6b2a02cf8be82",
+    "size": 12849
+  },
+  {
+    "path": "06_Output/무제 2.md",
+    "sha256": "1b1eef53c9b171d80aa4bd99af3be9f833fa82361f7f3171c32443d6fff382ca",
+    "size": 21679
+  },
+  {
+    "path": "06_Output/무신사 무진장.md",
+    "sha256": "3074c41a391386d21bcc962e84524b48b7822b61e9ad610d343167beecd77d02",
+    "size": 4496
+  },
+  {
+    "path": "06_Output/카카오2.md",
+    "sha256": "9319d1767b2807fb0db224028969b853a28cc6d7815fec33917250f1355a85b6",
+    "size": 4092
+  },
+  {
+    "path": "프롬프트 작성기/무제 4.md",
+    "sha256": "a5042fcaa0fc9a13117ff52fbe51f09b023613915cce580164de7e11b3026d53",
+    "size": 19128
+  },
+  {
+    "path": "프롬프트 작성기/알고리즘 최종 ver2.md",
+    "sha256": "e617a3f89d6ab476395cbb3d9bd3d91c0b61a73f304c2f7013eb41512b91969f",
+    "size": 5863
+  },
+  {
+    "path": "프롬프트 작성기/요청_db보안.md",
+    "sha256": "36b929cf70da775d16fd7adff5cfc3f3cb7f99a1ff07606bfeae3c51fb8353c5",
+    "size": 145660
+  },
+  {
+    "path": "프롬프트 작성기/dormmate ai 프롬프트.md",
+    "sha256": "87681f10fb76c93d19419be418013c821389414ada35d4d97721d6402bf25ed5",
+    "size": 9300
+  },
+  {
+    "path": "프롬프트 작성기/db보안 최종.md",
+    "sha256": "e7e51de3f36aedcc206cc5e569998171b20a0eec12b8f49462e246bf144783cf",
+    "size": 6920
+  },
+  {
+    "path": "프롬프트 작성기/녹음본과 ai의 실제 생성결과(원본).md",
+    "sha256": "8b8812c06808973c3592f90e846e73cf179417de6cad220bedbffbbc56ff2b3f",
+    "size": 2060
+  },
+  {
+    "path": "프롬프트 작성기/무제 5.md",
+    "sha256": "8320b57e84a84b5c8e7b426d2e51b755fb51878de0699d383e3ce77eca4e0ccb",
+    "size": 8309
+  },
+  {
+    "path": "프롬프트 작성기/New프롬프트생성위한 질문.md",
+    "sha256": "04ab2358006e8766d2fdd8b64da5ced165fd609a05ac79d06cf018909b2dfeff",
+    "size": 53860
+  },
+  {
+    "path": "프롬프트 작성기/리눅스 프롬프트.md",
+    "sha256": "5c17c73eaef8fbb67be0cc55a2f81aca4f5f1077d5321bdd8ad31b7c50c92279",
+    "size": 6208
+  },
+  {
+    "path": "프롬프트 작성기/요청_알고리즘.md",
+    "sha256": "23610cf4bd9bdf97d0199ccb62f83450a2804d04999ec5e7ee1630240deab058",
+    "size": 14579
+  },
+  {
+    "path": "프롬프트 작성기/알고리즘.md",
+    "sha256": "eee620943470acbc4824ac8c8637bb0461a1beecb9bb727138f4192a07d90122",
+    "size": 6056
+  },
+  {
+    "path": "프롬프트 작성기/프롬프트 변화.md",
+    "sha256": "a5993ff1434d3047d421fede846821d9d603a55061ff8f85bb3ed20e68d008e5",
+    "size": 9437
+  },
+  {
+    "path": "프롬프트 작성기/최조오옹-알고리즘버전(수정더 필여).md",
+    "sha256": "de4e79b3cafbfbdb9636342134b45b36e46d22d5831cf6cc22630eb3612e48b2",
+    "size": 4781
+  },
+  {
+    "path": "프롬프트 작성기/리마스터 프롬프트.md",
+    "sha256": "9bb9dee5b9c2afa589e53f0b2d19c82b394581bfaa562bcef9664e82232bc548",
+    "size": 4108
+  },
+  {
+    "path": "프롬프트 작성기/최조오옹-db보안.md",
+    "sha256": "5a972bd5dda5c0ef1023cd805ca68b7d23450c5ff938b4679112f6b3a5b3c9be",
+    "size": 5287
+  },
+  {
+    "path": "프롬프트 작성기/보안최종 ver2.md",
+    "sha256": "993db22e64e28f62f0cb046937d88a76ea0178a016be9c085afa66bb4f6c5434",
+    "size": 6208
+  },
+  {
+    "path": "프롬프트 작성기/new 리눅스 프롬프트.md",
+    "sha256": "787ab7544768d244a7f3eff70e88aec26a39cb7710ae138f7452c830774c0211",
+    "size": 3762
+  },
+  {
+    "path": "프롬프트 작성기/녹음본과 실제 ai의 생성결과.md",
+    "sha256": "87ed61b1d1c8eeab995f6dba130913c1369977e2abba8a788b2265ab89eefd5f",
+    "size": 3834
+  },
+  {
+    "path": "프롬프트 작성기/db.md",
+    "sha256": "fc42fdab616f3d70452fe21f55e63ff1b88102e69301328e2803eddccc8567ed",
+    "size": 96537
+  },
+  {
+    "path": "프롬프트 작성기/최종 알고리즘.md",
+    "sha256": "45f363e1c412d1e964b13950954cf7d4c974d70a9471e7ffbe5ce1c64549dc9c",
+    "size": 11447
+  },
+  {
+    "path": "프롬프트 작성기/무제 2.md",
+    "sha256": "c1745bc1c3b07842c21f5d3cf0f63f3a4ca32efbdf68e3f9528b513122a497d7",
+    "size": 7091
+  },
+  {
+    "path": "프롬프트 작성기/리눅스 최종 ver2.md",
+    "sha256": "da8891110f9d9c5e540df1e3e11221964dde74c85a3bed9d1f97cc217f8e9406",
+    "size": 6492
+  },
+  {
+    "path": "프롬프트 작성기/요청_리눅스.md",
+    "sha256": "86229c1a8ffb9c87ab98fa0bbc51653e62f4c340341257e818590c65d245ea91",
+    "size": 178935
+  },
+  {
+    "path": "프롬프트 작성기/최종리눅스.md",
+    "sha256": "2330c6bdb3b042e8854e8fb3c6f1a413a1db00df795ae723e4bb30ec2f140d67",
+    "size": 9860
+  },
+  {
+    "path": "프롬프트 작성기/리눅스 최종 ver3.md",
+    "sha256": "f1f9f090ba3fe32105ecc95366b9e9ed70e327fb0f0c44cfe17ce7dd39ff5a43",
+    "size": 6847
+  },
+  {
+    "path": "프롬프트 작성기/프롬프트 코어.md",
+    "sha256": "01fb167a5c279c2bc449677de102ae7cd8354c04e270b5512315849cc7a142c4",
+    "size": 3711
+  },
+  {
+    "path": "프롬프트 작성기/무제 3.md",
+    "sha256": "d07282417c2637d49ff345fefd39b95c8e25b6fe03fdab4e8a267e777096076c",
+    "size": 5396
+  },
+  {
+    "path": "프롬프트 작성기/프롬프트(삭제할것).md",
+    "sha256": "3fd5fd6b56e3da7a705263a5f68ca12c0223b1a8a4e287a3f75464a002114357",
+    "size": 8196
+  },
+  {
+    "path": "01_Daily/{daily} 2026.03.10.md",
+    "sha256": "d423562d462b242068576ea161506b0047969e6c72eadfaa6cf484c9c73aab52",
+    "size": 629
+  },
+  {
+    "path": "01_Daily/{daily} 2026.03.19.md",
+    "sha256": "5aa21a90f64af8b519fa28b42589844b94acbb287ff56d105378439c9da1c7b4",
+    "size": 686
+  },
+  {
+    "path": "02_Inbox/Oracle(PL,SQL) 변수 선언 부분에 사용할 수 있는 변수의 종류 1.md",
+    "sha256": "89641f17f9f6613c2586f95314057d710150a27b00f404a4bd6f9dc0b391ab9a",
+    "size": 6155
+  },
+  {
+    "path": "02_Inbox/향상된 for문.md",
+    "sha256": "a3a09d1ea15dcb1c60b329039d13c96576752e0ae52a9e76c8f0217432f64df0",
+    "size": 211
+  },
+  {
+    "path": "02_Inbox/[Seed] 리눅스 정리1.md",
+    "sha256": "6345bc4f2002db7672099bff2fb5f0fcc94f8eb29838c34c60d20c13ad65888b",
+    "size": 148
+  },
+  {
+    "path": "02_Inbox/C언어의 구조체에서 깊은복사를 원한다면, 포인터로 선언해라.md",
+    "sha256": "1b1bc7baf855d85967bf17fed373a76b8de5dc494365fd7506a6768902c9c36f",
+    "size": 6169
+  },
+  {
+    "path": "02_Inbox/스프링부트프로젝트생성.md",
+    "sha256": "4fc8720c0e940066073694b6b61920479ead40f55111b54c4aca114bc34376b2",
+    "size": 3708
+  },
+  {
+    "path": "02_Inbox/알고리즘_정렬_선택,삽입,버블,쉘.md",
+    "sha256": "eace21a96cb1dbb2e4b62d88ecbb7601bc45b598dfa51bb8023580130df98f81",
+    "size": 4439
+  },
+  {
+    "path": "02_Inbox/JPA cascade ,orphanRemoval 1.md",
+    "sha256": "5c8008aa430640e23705d2361af730f96afb663414f99dd0ba48398a9c52a815",
+    "size": 8292
+  },
+  {
+    "path": "02_Inbox/코테 유형최소정리.md",
+    "sha256": "54c985e21e198cdba42d427c9f2ed01a980763a8d9165248b840effc6e0669af",
+    "size": 50191
+  },
+  {
+    "path": "02_Inbox/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다.md",
+    "sha256": "80b55d430241db0c9c2c8143f676e9cdcb36ae847e586e2f5dba5cb1de0a4d3e",
+    "size": 7727
+  },
+  {
+    "path": "02_Inbox/임베디드 값타입과 ENUM의 차이.md",
+    "sha256": "2f05439ed6fddcbc02398a000b7593aa85a03dc31239b5fe1d288f5bb5096682",
+    "size": 385
+  },
+  {
+    "path": "02_Inbox/누가 Promise를받나 (메서드체이닝).md",
+    "sha256": "914554a0cd6b9fa73d17d64cb2e0851715ac1e6d2ed6b973ca31935e88579837",
+    "size": 2214
+  },
+  {
+    "path": "02_Inbox/파이썬,자바,C에서의 해시테이블구현의 차이 1.md",
+    "sha256": "5e5333bc082c066da642b7d08251987e498ca92fa447ac0a21498e68b32e5415",
+    "size": 9940
+  },
+  {
+    "path": "02_Inbox/무제 4.md",
+    "sha256": "410d36ec97331e458291f881b42a54f3ed23bb38c31de77c4931fca6924dabc6",
+    "size": 5198
+  },
+  {
+    "path": "02_Inbox/JPA EntityManager 치트시트 1.md",
+    "sha256": "757bdd668a98d85b016b3767e1a342bf226b68282690da044b5eb5cb0e25a39c",
+    "size": 17881
+  },
+  {
+    "path": "02_Inbox/파이썬 코딩용 문법정리.md",
+    "sha256": "0faefd788e2aed353cf0a29fc0f0951b06c93ea96b8376567cae870be265e5f8",
+    "size": 43284
+  },
+  {
+    "path": "02_Inbox/DB보안 기말 정제.md",
+    "sha256": "0267a81980515df1cb2b8847fb69b9d7dd0a170b427438dd8cc02261f8b4dbcc",
+    "size": 28538
+  },
+  {
+    "path": "02_Inbox/assertThat(actual).isEqualTo(expected)란 1.md",
+    "sha256": "e125da667338ae7d8a48f47a782798908271205f65cb53fbd757bf689645819e",
+    "size": 3206
+  },
+  {
+    "path": "02_Inbox/야매로 이해한 주인의 개념.md",
+    "sha256": "3ebef0f4d0c0c4964f38d459d1aed9a896ec2eba58fa06ab5e1ef1d25d32cfdd",
+    "size": 4415
+  },
+  {
+    "path": "02_Inbox/오픈클로가 직접 컴퓨터를 제어해 os를 대체하는가_ 1.md",
+    "sha256": "e34d262e1553ada3139a8c0a1003ec4705770e09a31bbc80e140d192ad0d3398",
+    "size": 3026
+  },
+  {
+    "path": "02_Inbox/객체 출력시 주의할점.md",
+    "sha256": "fe3c9132dcffa95118d17fe2653cc1e1f2f9822355c883bc9d4f4fdf59bded68",
+    "size": 2082
+  },
+  {
+    "path": "02_Inbox/코딩테스트 유용한 패턴 1.md",
+    "sha256": "4607b509ff84006208e0a56ef383e7b6523ef440dd6e413cbed97ea50264b3b7",
+    "size": 916
+  },
+  {
+    "path": "02_Inbox/{S} 동적 메모리 할당.md",
+    "sha256": "73b6ae2347cd978348d453d51a09f9fc6c32fc19239ca3f3ef6500be52c9d30a",
+    "size": 14173
+  },
+  {
+    "path": "02_Inbox/무제.md",
+    "sha256": "9f828cff22b4bbc6a8559e52d5d7f8381e0597b4a05d9ae71553869dd1e9ebb2",
+    "size": 1156
+  },
+  {
+    "path": "02_Inbox/RestAPi.md",
+    "sha256": "1bab6e981422941be75a383fb344845616a4fa8e5f55af7bbd8a87c94b6ce50a",
+    "size": 260
+  },
+  {
+    "path": "02_Inbox/중간정리_리눅스시스템(학교) 1.md",
+    "sha256": "b2933617d431d41509d82515559b2121c7202e1b1a484edc5ff218b1a15ab39a",
+    "size": 15563
+  },
+  {
+    "path": "02_Inbox/자료구조의 Key와 JCA key의 차이.md",
+    "sha256": "30b3ec69cac587ae0983fef3fc04d084b23408f41d9caa412660a9bc038e0523",
+    "size": 3725
+  },
+  {
+    "path": "02_Inbox/ORACLE의 제약, 프로시저, 함수, 뷰, 인덱스, 암호화, 트리거 총정리 1.md",
+    "sha256": "d9531c2d278c782b6328fca40359286825dcd3dfeebf81488374799e2679d4e6",
+    "size": 24996
+  },
+  {
+    "path": "02_Inbox/{S} 김영한_자바기초.md",
+    "sha256": "3f7111a82696d1fcab20d5bc43e48efcb120f1c38117e54390b48b776cd67744",
+    "size": 333
+  },
+  {
+    "path": "02_Inbox/db보안 기말 1.md",
+    "sha256": "f4b6e2fbd7a78c938e2f37708b5d00ae6328af0480641071e9d2c1d406ff24b4",
+    "size": 60910
+  },
+  {
+    "path": "02_Inbox/JPA_업데이트·동기화_흐름(persist_remove_flush_commit) 1.md",
+    "sha256": "9778404e6f7affb312d0f6b017ae85c47faf47a90f1601c4fc9d6a2fb384f573",
+    "size": 5382
+  },
+  {
+    "path": "02_Inbox/시스템 프로그래밍 2026.03.12.md",
+    "sha256": "f1c1cb0810735b0786368bb571d885178bcdacb9561f85c2d29303d494e8edf6",
+    "size": 36887
+  },
+  {
+    "path": "02_Inbox/Hashmap은 왜 해시라는 중간절차를 둘까_.md",
+    "sha256": "2cd0ac2013cef51909ac5feabac4ab08511f86c91b4c13095adf6f8cab4a339c",
+    "size": 11198
+  },
+  {
+    "path": "02_Inbox/[Seed] 첫번째프로젝트.md",
+    "sha256": "8f223341c31c5d9e52ee199994dd8a0952f3a6f60cbbdf006aaa7364b21bb208",
+    "size": 3582
+  },
+  {
+    "path": "02_Inbox/시프 모든 문제 정리.md",
+    "sha256": "11829318d533441139fb0947d5bc09f4bec29803950fd00729ecb595c752d9a6",
+    "size": 26396
+  },
+  {
+    "path": "02_Inbox/[Seed] SSAFY 에세이 작성 이렇게 해보세요!.md",
+    "sha256": "5d1973d749ac68c1967e545833968581d4cd56552288fb8ebdd2641b2e7f6f17",
+    "size": 13553
+  },
+  {
+    "path": "02_Inbox/수원대 아이디어톤 제출용.md",
+    "sha256": "86bc5d33812acd8814bfc5b71b99f0a3bb1521e8faedfdcaad85607f800692e4",
+    "size": 8712
+  },
+  {
+    "path": "02_Inbox/노트쓰는법_정리한 노트에 대한 이 내용을 왜 중요하다고 생각했는지 내 생각을 제목으로 설정한다 1.md",
+    "sha256": "0a9c71bab6d3f3b8af0eced681b1da71d185ea7c089a672cc495e966b844269a",
+    "size": 21371
+  },
+  {
+    "path": "02_Inbox/@RequestParam(_ㅇㅇ_) String ㅇㅇ 에서 ㅇㅇ은 항상 같아야하나_ 둘 차이가 뭐지_ 1.md",
+    "sha256": "078c86ec95116eb2ba1a896be3b6660ccb5c6f7a8e82fc0dcddc55e7e6418dc5",
+    "size": 1037
+  },
+  {
+    "path": "02_Inbox/JVM 메모리 힙(heap)은 트리 자료구조 heap의 구현이 아니다 1.md",
+    "sha256": "639b1ee8bc648294ee3d50800cfe10e51b1df8126dc58d702c0738c2beeb3cb2",
+    "size": 5969
+  },
+  {
+    "path": "02_Inbox/jsx, 자바스크립트객체, DOM, 가상DOM를 구별해보자 그리고 전체동작흐름.md",
+    "sha256": "64890d48389e156365ddf094e8b7ee78de2497d9a54fc2f9c19cb34e4da4386a",
+    "size": 3301
+  },
+  {
+    "path": "02_Inbox/다대다매핑구현(JoinTable).md",
+    "sha256": "c78c172a831d30022317f40a266091cbcfa223094e07399683ba4c99ba9ce979",
+    "size": 2589
+  },
+  {
+    "path": "02_Inbox/학교 DB벼락치기(실습)-gpt 1.md",
+    "sha256": "3ff1e6021340562ed83ac39df8c8899844f606dda45e57d746cfde0cff0e79b9",
+    "size": 23256
+  },
+  {
+    "path": "02_Inbox/배열의 효율적탐색_투포인터.md",
+    "sha256": "76219f5efeb3b5fd0e135c67e4a691d529323969f178b59cafbcdaf7d049168f",
+    "size": 2124
+  },
+  {
+    "path": "02_Inbox/정처기 25년 1회차 1.md",
+    "sha256": "c762dcbd13073cabb8c280702eb608bbd211e43126602dd68101a3af3bd98047",
+    "size": 113412
+  },
+  {
+    "path": "02_Inbox/목적파일과 실행파일의 차이와 명령어와 Makefile 빌드 시스템.md",
+    "sha256": "bc5e3898e64fb71bba69058dd19d241f97208a7302c193495113544aef968bc1",
+    "size": 5885
+  },
+  {
+    "path": "02_Inbox/첫번째프로젝트.md",
+    "sha256": "8f223341c31c5d9e52ee199994dd8a0952f3a6f60cbbdf006aaa7364b21bb208",
+    "size": 3582
+  },
+  {
+    "path": "02_Inbox/수원대 아이디어톤.md",
+    "sha256": "52577e5dd5561ee4805c09a4d217d5354f8dc4018a5b351556436d068f92a986",
+    "size": 8740
+  },
+  {
+    "path": "02_Inbox/비동기와 동기의 차이.md",
+    "sha256": "9c93f58f4cba46c4546b7eb26ae6c99d02d8089716c88968cbd445a497490058",
+    "size": 843
+  },
+  {
+    "path": "02_Inbox/시스템프로그래밍 중간고사.md",
+    "sha256": "0337fd72e9dc02d0cc68da4d5e6d2a686df6a057236200c206c2df95e5656a4d",
+    "size": 67196
+  },
+  {
+    "path": "02_Inbox/주입받을 멤버변수선언 1.md",
+    "sha256": "94e4e5bd44ca0fd1382fa39bd92fbbc1c290f98fe89791f00336ff2e6743e8c0",
+    "size": 4997
+  },
+  {
+    "path": "02_Inbox/메모리는 스스로 할당 해제가 되는공간, 할당해제를 개발자가 하는공간 이렇게 나누어진것 1.md",
+    "sha256": "2c5639afa1e4048e1e9f088d6a7dfe7a60c12a13822e10f09fe57e9be328cf5a",
+    "size": 194
+  },
+  {
+    "path": "02_Inbox/분포도.md",
+    "sha256": "87f9c5b58026ba66a23b2e8c692ec0e173cc313852113e3e68836731d0e8a581",
+    "size": 2250
+  },
+  {
+    "path": "02_Inbox/시스템 프로그래밍 2026.04.09.md",
+    "sha256": "d3513f5df5c03abc89eeac3a18f37d250c934c604f373b424e24cae74add2cd2",
+    "size": 1454
+  },
+  {
+    "path": "02_Inbox/인증 1.md",
+    "sha256": "7bbb3df722be8de6c34ea5d3d3a17f710b786285ee259a3bf764352f17a83fa4",
+    "size": 16267
+  },
+  {
+    "path": "02_Inbox/클래스 생성후 관계와 어노테이션 붙이기 1.md",
+    "sha256": "a42f559acf763fcfd2a4946b9edcff85b8d1677cec7e4554df8e7d3eb1a24df8",
+    "size": 5115
+  },
+  {
+    "path": "02_Inbox/6장을 건너뛰어도되는이유와 최소한의 개념정리.md",
+    "sha256": "c56c5bf2342c21c5921fa770a7e564b77eab8ccbe9e9063a84409c728c7e79e5",
+    "size": 3080
+  },
+  {
+    "path": "02_Inbox/JPA 연관관계 기초.md",
+    "sha256": "27e11b49e6154e334c1ef93c6eb8949e30646081b050a7f4f50fd6b7ff37c7c7",
+    "size": 16171
+  },
+  {
+    "path": "02_Inbox/입력검증.md",
+    "sha256": "4a9b45d3739bbff8fbdb84aac6028538c2bd842d1a970b9963925f18ee1f31b1",
+    "size": 4774
+  },
+  {
+    "path": "02_Inbox/JPA 쓰기,테스트시 =트랜잭션 필수 1.md",
+    "sha256": "17053e9ef8c9975ecad027b894abe75e66af5d8c1da5e941e7ec22dc5c9d07e0",
+    "size": 2227
+  },
+  {
+    "path": "02_Inbox/정처기 25년 2회차.md",
+    "sha256": "357ba1151c497ea34c5f3d18fbd8759399d3b9123470eb3b1157ca71fa969295",
+    "size": 49525
+  },
+  {
+    "path": "02_Inbox/인텔리제이 단축키 1.md",
+    "sha256": "d04d3bd573e23470d29303edb5b8342b8b32e5b3f3674afe908ad1c387b1b084",
+    "size": 3481
+  },
+  {
+    "path": "02_Inbox/mermaid 문법.md",
+    "sha256": "bdb83ae2286f09d895844cff53515235179ab8fc6edcf44cf8ab9ea457108198",
+    "size": 3901
+  },
+  {
+    "path": "02_Inbox/객체를 생성할때 생성시점을 메서드화해서 생성시점을 단일화 하자 1.md",
+    "sha256": "db0219040f27c18a0af27b4e98161829b3b8595bd866b70d927b2db916f48c0a",
+    "size": 3061
+  },
+  {
+    "path": "02_Inbox/오픈클로가 직접 컴퓨터를 제어해 os를 대체하는가_.md",
+    "sha256": "e34d262e1553ada3139a8c0a1003ec4705770e09a31bbc80e140d192ad0d3398",
+    "size": 3026
+  },
+  {
+    "path": "02_Inbox/배열의 효율적탐색_투포인터 1.md",
+    "sha256": "76219f5efeb3b5fd0e135c67e4a691d529323969f178b59cafbcdaf7d049168f",
+    "size": 2124
+  },
+  {
+    "path": "02_Inbox/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+    "sha256": "d66038b783366a8aa131c168ea5d8873b7f1fb62ae64dcccfd04a610505ce0ff",
+    "size": 15613
+  },
+  {
+    "path": "02_Inbox/JPA와 PostgreSQL의 역할 분담.md",
+    "sha256": "d99270d579136b0ca080e06e6791b2bde37f588c57cb42fc563a07de1cd2516b",
+    "size": 1134
+  },
+  {
+    "path": "02_Inbox/동적쿼리개발 1.md",
+    "sha256": "4ebe5d6f2068ea17a8bc0b9af3a11967ab5cb46fae00eaf28a2f7ae425263654",
+    "size": 5554
+  },
+  {
+    "path": "02_Inbox/어노테이션 총정리(GPT) 1.md",
+    "sha256": "854f8716baea5e4df92f0d1ab69361d91046d97d6f203f433fd52b3497e5cfac",
+    "size": 39019
+  },
+  {
+    "path": "02_Inbox/{S} 브랜치+커밋규약.md",
+    "sha256": "de8936595daa5a2e4f8a96fb9f4a1c5057043bd7c1634b89a6f75517b93f22ae",
+    "size": 3146
+  },
+  {
+    "path": "02_Inbox/리눅스명령어와 개념정리 1.md",
+    "sha256": "fd1dc996a9dbaa403ef501bf4ded3bf7cd2e11a20f1b407c0f86c40d61a8b5a1",
+    "size": 51254
+  },
+  {
+    "path": "02_Inbox/핸들러매핑.md",
+    "sha256": "82df4e4ac05166e1db164c761fb8896a131070229452bd8709d46cd425be45f0",
+    "size": 2189
+  },
+  {
+    "path": "02_Inbox/임베디드 값타입과 ENUM의 차이 1.md",
+    "sha256": "2f05439ed6fddcbc02398a000b7593aa85a03dc31239b5fe1d288f5bb5096682",
+    "size": 385
+  },
+  {
+    "path": "02_Inbox/숫자단위를 암기하자.md",
+    "sha256": "50b6c3726a73b046fb048ceeed75ebe31bf840a3ffb652f351e29e9a4672c588",
+    "size": 727
+  },
+  {
+    "path": "02_Inbox/Stream 정리 1.md",
+    "sha256": "31e5a00e515b8d413242715c7b6244df869aad70befaedc3330dec68cdf50fbc",
+    "size": 23212
+  },
+  {
+    "path": "02_Inbox/무제 1.md",
+    "sha256": "9f828cff22b4bbc6a8559e52d5d7f8381e0597b4a05d9ae71553869dd1e9ebb2",
+    "size": 1156
+  },
+  {
+    "path": "02_Inbox/리눅스 정리2 1.md",
+    "sha256": "b79fbcc815e1d53049a90b6526fcc0c2361a9c42861c30e2f1bba30a177e1a9a",
+    "size": 39899
+  },
+  {
+    "path": "02_Inbox/주입받을 멤버변수선언.md",
+    "sha256": "ac5f6170e26ee4e5a61ca607e49ea20415a13aa427613e024672bc02728a0df1",
+    "size": 4981
+  },
+  {
+    "path": "02_Inbox/JPA 연관관계 실무 가이드 (성능, 안티패턴, 운영 팁) 1.md",
+    "sha256": "acbc5c2fae2679ddf150ef077bf7d2eebd2e021171ce6ec79898eb068d42e0a0",
+    "size": 6658
+  },
+  {
+    "path": "02_Inbox/정규식 1.md",
+    "sha256": "283c587954f67f93017d1c18ad18135059b76d73ee8754a8c3bee9c56cd84476",
+    "size": 5775
+  },
+  {
+    "path": "02_Inbox/{S} 김영한 응용1.md",
+    "sha256": "65588ad54ce6ba323cae1a05093be1ece1be2bd03751c649eda75803548b3260",
+    "size": 11562
+  },
+  {
+    "path": "02_Inbox/향상된 for문(for-each)루프 1.md",
+    "sha256": "e674d3102fd48697b2ec462e663801f07ddf89104bed091e8e19c7acce431e59",
+    "size": 2352
+  },
+  {
+    "path": "02_Inbox/DB테이블의 index 1.md",
+    "sha256": "1221c792c61d2ae0d9076a678dbda747565e899e269df5ba763c15325f43945f",
+    "size": 702
+  },
+  {
+    "path": "02_Inbox/ip vs mac.md",
+    "sha256": "467f3f421247527c3054055d06583262e3d5c745a77e02017ffa64217d9a1ad0",
+    "size": 2836
+  },
+  {
+    "path": "02_Inbox/{S} 면접을 위한 cs 공부계획.md",
+    "sha256": "22a41254ce598b6a6cf2ffe05c8f6a7b479684fcdab125e8530fb90c7d03ae22",
+    "size": 9647
+  },
+  {
+    "path": "02_Inbox/[Seed] 숫자단위를 암기하자.md",
+    "sha256": "50b6c3726a73b046fb048ceeed75ebe31bf840a3ffb652f351e29e9a4672c588",
+    "size": 727
+  },
+  {
+    "path": "02_Inbox/JoinTable이 생성하는 연결테이블이 엔티티가 아닌이유 1.md",
+    "sha256": "202525ed0f7e549e10689a0780bbe18ea0fa451cc1af1c3fe6acc7608a6a7d26",
+    "size": 3035
+  },
+  {
+    "path": "02_Inbox/함수와 메서드의 차이.md",
+    "sha256": "302bf74d4f2ecd0581144d155d424bf02ecf725d8f0e68778c4de8be23ea1314",
+    "size": 4533
+  },
+  {
+    "path": "02_Inbox/실무_모든 명단 배열과 한 명 뺀 배열을 주고 그 한 명을 찾아라 1.md",
+    "sha256": "785299414961741a0a24582aac0f039247ce5833e09ef8beaa59091955f72eab",
+    "size": 5011
+  },
+  {
+    "path": "02_Inbox/인증.md",
+    "sha256": "3e2453e646d414fb990ed29b973f1b1fe40374e5e0f193813af5d9ec78ed8241",
+    "size": 16249
+  },
+  {
+    "path": "02_Inbox/스프링test정리 1.md",
+    "sha256": "db01bbe0f8c852c3f3705f51ad3c724c064b8d0e52ca363eec80438a09ae749a",
+    "size": 5879
+  },
+  {
+    "path": "02_Inbox/java와 스프링컨트롤러, 리액트에서의 return의 차이 1.md",
+    "sha256": "ae4d610ffb782a376e9528520e026b6f5175c233f7c6ec589af5b3d76eed5393",
+    "size": 2090
+  },
+  {
+    "path": "02_Inbox/자바스크립트의 NULL NAN undefined.md",
+    "sha256": "81ecc6628f8bbfa48ae15c4eec4c150ee2820f942a777db57a5d0d3922f3253d",
+    "size": 3270
+  },
+  {
+    "path": "02_Inbox/자바에선 프록시와 aspect으로 파이썬의 데코레이터_함수에 기능추가을 구현한다. 1.md",
+    "sha256": "4caf2d52c72941fbe60c214fe91d34fab757a02c2d63437b6de6522b22c83fda",
+    "size": 3869
+  },
+  {
+    "path": "02_Inbox/시프 문제정리.md",
+    "sha256": "1c3a634bf641a2d133623b74afd855885d0f52ed5c102c3ae081963314ca72b0",
+    "size": 28058
+  },
+  {
+    "path": "02_Inbox/데이터베이스에서의 표현vs 객체에서의 표현 1.md",
+    "sha256": "d0b5384f8b401ab1c0ac6612680ba99f15892ad660f993d381de5264df65952d",
+    "size": 2502
+  },
+  {
+    "path": "02_Inbox/정처기 이론기반 문제풀이_이론편.md",
+    "sha256": "564e85b70e56e541dafdd2370ac856578cc36b95fca3ab980ed0d2bd02e06ead",
+    "size": 790
+  },
+  {
+    "path": "02_Inbox/알고리즘 학교수업기반(정렬 등)_신호진 1.md",
+    "sha256": "83bedaf319b13129773a9f295344a38a746f38dbc89cc520733c321c4ea242a0",
+    "size": 114022
+  },
+  {
+    "path": "02_Inbox/파이썬 코딩테스트 로직 모음 1.md",
+    "sha256": "fbee92078d08260ab455eb84c74b27de287da00073d53c8d2c53459c63f9fda0",
+    "size": 4100
+  },
+  {
+    "path": "02_Inbox/리눅스 파일시스템 구조.md",
+    "sha256": "97f94ecf775fc013b7da520e46f47be99bacb2223bf56b1d7bfd6e21a4c505d0",
+    "size": 43826
+  },
+  {
+    "path": "02_Inbox/헬스체크와 요청로그 1.md",
+    "sha256": "3511b7f27ba668fee4c601fec53e87ffdf3cd69fb00966a0ace6da383135a846",
+    "size": 18030
+  },
+  {
+    "path": "02_Inbox/등록 API 작성논리.md",
+    "sha256": "e0fdfcd0e95e3a77fc7f13b330f688774d87a75fc95f42aff2f93a0c0cc75d89",
+    "size": 11072
+  },
+  {
+    "path": "02_Inbox/자바와 파이썬의 동작본질차이 1.md",
+    "sha256": "7ecb6e20a1839ca5fae1771aab99fd5e21f2b79ffe39ce52068e8d36e31f6f84",
+    "size": 15431
+  },
+  {
+    "path": "02_Inbox/첫프로젝트실크송ver1의 개선 1.md",
+    "sha256": "c24be26bfbe8d8ee2f1190578f896744992d9f9259eed924f9275b946fd6eaca",
+    "size": 22920
+  },
+  {
+    "path": "02_Inbox/객체를 생성할때 생성시점을 메서드화해서 생성시점을 단일화 하자.md",
+    "sha256": "db0219040f27c18a0af27b4e98161829b3b8595bd866b70d927b2db916f48c0a",
+    "size": 3061
+  },
+  {
+    "path": "02_Inbox/코딩테스트 유용한 패턴.md",
+    "sha256": "baac046f426abd75bb82311ac83a0ab8d9bbfe62d0d42aa81e150c020b258955",
+    "size": 914
+  },
+  {
+    "path": "02_Inbox/리눅스 파일시스템 구조 1.md",
+    "sha256": "97f94ecf775fc013b7da520e46f47be99bacb2223bf56b1d7bfd6e21a4c505d0",
+    "size": 43826
+  },
+  {
+    "path": "02_Inbox/첫프로젝트실크송ver1의 개선.md",
+    "sha256": "c24be26bfbe8d8ee2f1190578f896744992d9f9259eed924f9275b946fd6eaca",
+    "size": 22920
+  },
+  {
+    "path": "02_Inbox/스프링빈생명주기와 유효성검증.md",
+    "sha256": "7563c29c2c98b70975ca9a19ab25d6a10dcd1ffce842f526bab08d5a599102f8",
+    "size": 4234
+  },
+  {
+    "path": "02_Inbox/SQL 논리적 실행 순서.md",
+    "sha256": "1655813bbab3f9f3e1364d9edcc5dc7bde0df04972ed6d9d8c0294cfc053ca23",
+    "size": 10400
+  },
+  {
+    "path": "02_Inbox/자바 알고리즘 정리(최종).md",
+    "sha256": "cf31765b6892004783a9dfa760742f297f7b037d400463fcf5ec9f36c7e8cad1",
+    "size": 43516
+  },
+  {
+    "path": "02_Inbox/논리적인 경로, 통로, 연결의 의미 1.md",
+    "sha256": "3b3eeed221d03def9022aaa3da459fc2909c8684d2960f3732b4ede39b08be22",
+    "size": 751
+  },
+  {
+    "path": "02_Inbox/JPA 연관관계 매핑 전략.md",
+    "sha256": "3a852fadb6667670258272e3edaf869f50c7ab16e1be31587ed88249f4cdc4a7",
+    "size": 5937
+  },
+  {
+    "path": "02_Inbox/시스템콜을 안쓰고 라이브러리를 쓰는이유.md",
+    "sha256": "70f33a0dfbfaf5fcb328177b38d332a2ba19e8119b5d557bcfc1775c306fcf19",
+    "size": 1599
+  },
+  {
+    "path": "02_Inbox/자바의 프록시 생성과 상속.md",
+    "sha256": "d77f5e95971f2c4c0b1e54abc2ca9c0a14a63e60bb1241bc40b41bbef52949eb",
+    "size": 4721
+  },
+  {
+    "path": "02_Inbox/매서드에 배열로 받되 몇개 받을지 지정안해도 되는 문법_가변인자.md",
+    "sha256": "589ccadb33e09f01a802db1e4d112c90d4aa54bd695b31e65269f00797092333",
+    "size": 5180
+  },
+  {
+    "path": "02_Inbox/ip vs mac 1.md",
+    "sha256": "467f3f421247527c3054055d06583262e3d5c745a77e02017ffa64217d9a1ad0",
+    "size": 2836
+  },
+  {
+    "path": "02_Inbox/SQL 논리적 실행 순서 1.md",
+    "sha256": "ddca92f5128bd1d5d4be0b332b80a7b2b743de84f544c9e63e75cf7c0594b490",
+    "size": 10412
+  },
+  {
+    "path": "02_Inbox/학교_중간_알고리즘_문제정리.md",
+    "sha256": "edc0649426284059e99bd9bb9abff29e2239c8962c0a8447ac4462fec79ace0e",
+    "size": 77009
+  },
+  {
+    "path": "02_Inbox/실무_모든 명단 배열과 한 명 뺀 배열을 주고 그 한 명을 찾아라.md",
+    "sha256": "785299414961741a0a24582aac0f039247ce5833e09ef8beaa59091955f72eab",
+    "size": 5011
+  },
+  {
+    "path": "02_Inbox/시스템 프로그래밍 2026.04.17.md",
+    "sha256": "3993a41ac24a753257e7f77feb811cf8af6e9cfa12a56199aa75562e297ee3c8",
+    "size": 12263
+  },
+  {
+    "path": "02_Inbox/ip주소와 서브넷마스크와 유효주소구하기 정리.md",
+    "sha256": "d57a85208e573986c5355216467fc83fc12adf21f83024a4b418059640c5679e",
+    "size": 3863
+  },
+  {
+    "path": "02_Inbox/객체 출력시 주의할점 1.md",
+    "sha256": "fe3c9132dcffa95118d17fe2653cc1e1f2f9822355c883bc9d4f4fdf59bded68",
+    "size": 2082
+  },
+  {
+    "path": "02_Inbox/람다식이 뭐길래 함수처럼 동작하지_.md",
+    "sha256": "7cbf655c6aa69ff8ad9a8c0d6f721f05ef121751a65faa79be4c257f4b1ecf01",
+    "size": 3979
+  },
+  {
+    "path": "02_Inbox/정처기 이론기반 문제풀이_언어편.md",
+    "sha256": "24b8b97db1c7f7637a76724fcde33b2d05f6702074a0f290792bb6989e4e0331",
+    "size": 32317
+  },
+  {
+    "path": "02_Inbox/순환 복잡도.md",
+    "sha256": "96a14f970446719dc2573c122c881d9a997199a39ee4934e2562afa798cffe4b",
+    "size": 3384
+  },
+  {
+    "path": "02_Inbox/그놈의'메모장에적은글이파일저장이될때 일어나는일' 1.md",
+    "sha256": "e001dae1e34e91538a0950d5d894ec95215728fbd9f35de4639444348f89ca86",
+    "size": 6178
+  },
+  {
+    "path": "02_Inbox/YML의 문자열과 KEY의 차이 1.md",
+    "sha256": "43ea82a1a4152b190caf27dad7c23376c07e5eda5f847b7a9127cfa02f710b63",
+    "size": 6054
+  },
+  {
+    "path": "02_Inbox/어노테이션 총정리(GPT).md",
+    "sha256": "475a9db5ce681dd0f605ab3e9e7281090cd494a5c26bad00b0a2e96fdaddf313",
+    "size": 39013
+  },
+  {
+    "path": "02_Inbox/RestAPi 1.md",
+    "sha256": "a16f2bc7355cc937a994a7bb5f527e6626e5f0a34277f997efca7afa0865af6f",
+    "size": 264
+  },
+  {
+    "path": "02_Inbox/리눅스 예상문제 15(정리완) 1.md",
+    "sha256": "5ba7f7e04c8163a346e44f98197ee8ad04b75477a442bad11ee133ea865974ed",
+    "size": 18123
+  },
+  {
+    "path": "02_Inbox/26_3회준비_정처기 싹 흩는 용_간략버전.md",
+    "sha256": "cf9662adcef5be114e9b48ba4fd91edacb7c21ba0f1f04a54877861efa2d65c9",
+    "size": 286929
+  },
+  {
+    "path": "02_Inbox/JPA vs 자바에서의 동일성 차이와 극복(영속성컨텍스트) 1.md",
+    "sha256": "3509a02e1552b37fce7c866bc33843d5cd6ac9739c04f78b59e378fc37d49144",
+    "size": 9567
+  },
+  {
+    "path": "02_Inbox/단축키정리.md",
+    "sha256": "c525d85c24ebadaee95dd88e72b839c3485dcc1d0caa2bc686c442f05f12ae99",
+    "size": 251
+  },
+  {
+    "path": "02_Inbox/[Seed] 자바 알고리즘 정리(최종).md",
+    "sha256": "cf31765b6892004783a9dfa760742f297f7b037d400463fcf5ec9f36c7e8cad1",
+    "size": 43516
+  },
+  {
+    "path": "02_Inbox/데이터베이스 기말 시험한장본.md",
+    "sha256": "69349515a525a2bea9d2101084c66acaf6f3e65cb60a9d95f85078fbc9ddb232",
+    "size": 8478
+  },
+  {
+    "path": "02_Inbox/JPA 업데이트 전략 Dirty Checking vs Merge 1.md",
+    "sha256": "06436301953156f22ce5f961185abc6ae14139024331bd7edd5091d4b0120548",
+    "size": 4456
+  },
+  {
+    "path": "02_Inbox/for, while 언제쓸까.md",
+    "sha256": "7bc89016abf9ee9020178af6a524f4ec5c9de1580003dbc9dc38aa93778968a8",
+    "size": 3273
+  },
+  {
+    "path": "02_Inbox/환경변수 양식과, 프로그램끼리의 통신양식인 JSON.md",
+    "sha256": "a987f93fad165434faa1944fbc0c88e91263018da64cfed9abc084804627c3ce",
+    "size": 1869
+  },
+  {
+    "path": "02_Inbox/[Seed] 헷갈리는 main() 나중에 고민할것.md",
+    "sha256": "81485e9a64df60e566e39407456eb60dea21464d8a422086a8afe926ea7334c1",
+    "size": 458
+  },
+  {
+    "path": "02_Inbox/정규식.md",
+    "sha256": "a2c37013c49bfd4e1982e074c909247caa7964a3bebbd6a67a1e82eb1a14c426",
+    "size": 5769
+  },
+  {
+    "path": "02_Inbox/작명 총정리.md",
+    "sha256": "dbe407548c31224ce66758e4e09c77e83ceae168223e5e14eb985b8fa1e28c20",
+    "size": 6410
+  },
+  {
+    "path": "02_Inbox/{S} 학교_리눅스시스템(신호진).md",
+    "sha256": "12da0225c189b260aa5944d23f067f1f16fb65b141ff27cf6d5d2f3ea18b6915",
+    "size": 28245
+  },
+  {
+    "path": "02_Inbox/의존성주입 1.md",
+    "sha256": "e47d6838609b2b5916de7fcd609d43379cf8a15ad672e7d82d254cbbcfeeee63",
+    "size": 5723
+  },
+  {
+    "path": "02_Inbox/JPA 쓰기,테스트시 =트랜잭션 필수.md",
+    "sha256": "17053e9ef8c9975ecad027b894abe75e66af5d8c1da5e941e7ec22dc5c9d07e0",
+    "size": 2227
+  },
+  {
+    "path": "02_Inbox/헬스체크와 요청로그.md",
+    "sha256": "3511b7f27ba668fee4c601fec53e87ffdf3cd69fb00966a0ace6da383135a846",
+    "size": 18030
+  },
+  {
+    "path": "02_Inbox/엔디언(Endianness)과 PC의 채택 이유 1.md",
+    "sha256": "5b02cb74caf36edc97e74373eeeaed2e300e5d1f77c2becad6b4e35800e9933c",
+    "size": 3615
+  },
+  {
+    "path": "02_Inbox/논리적인 경로, 통로, 연결의 의미.md",
+    "sha256": "3b3eeed221d03def9022aaa3da459fc2909c8684d2960f3732b4ede39b08be22",
+    "size": 751
+  },
+  {
+    "path": "02_Inbox/정처기 이론질문리스트_답변포함 수정본.md",
+    "sha256": "54e0d6946f372bb0cdbb6519a8004a5aab29d93b75e4b45da499d2bfb289fc5a",
+    "size": 279578
+  },
+  {
+    "path": "02_Inbox/JPA 업데이트 전략 Dirty Checking vs Merge.md",
+    "sha256": "92fb676205727e8e91c5b7046f386ecc9bff7af5e208167d892b607e10c6ba5f",
+    "size": 4454
+  },
+  {
+    "path": "02_Inbox/데이터베이스 설계 중간고사.md",
+    "sha256": "d8bfed14616198a479f12e751509a13167b3969ee466e3a3db2294268f982416",
+    "size": 67521
+  },
+  {
+    "path": "02_Inbox/우선순위 유형정리.md",
+    "sha256": "1035f253209749e2417b12973732199aaa0cc19e9b24df76f7403450e9b4d880",
+    "size": 14859
+  },
+  {
+    "path": "02_Inbox/mermaid 문법 1.md",
+    "sha256": "bdb83ae2286f09d895844cff53515235179ab8fc6edcf44cf8ab9ea457108198",
+    "size": 3901
+  },
+  {
+    "path": "02_Inbox/java와 스프링컨트롤러, 리액트에서의 return의 차이.md",
+    "sha256": "7900e161314a973702cb861f4d4dde72b391844c276ddf3a9029e0ae8a605b90",
+    "size": 2084
+  },
+  {
+    "path": "02_Inbox/db보안 최종기말 문법만 콜아웃 1.md",
+    "sha256": "2425d8b28d8cb342bbaddde4476840dae2d68f477e160f4f41b94a46bba8eb6b",
+    "size": 19673
+  },
+  {
+    "path": "02_Inbox/[Seed] 노베이스 상태에서 개발 프로젝트 만드는법.md",
+    "sha256": "6581b175dedf1c5e2f95308f9363e77ae99981e84bbfeba9e5b1ea06ca7a4250",
+    "size": 4446
+  },
+  {
+    "path": "02_Inbox/시프 강의정리.md",
+    "sha256": "d6ac0e29a364fe7c7f1475c45de54383cb958dd26fd7d87b2d2d385c114ce8c9",
+    "size": 6324
+  },
+  {
+    "path": "02_Inbox/JPA 연관관계 기초 1.md",
+    "sha256": "036493a5286509d28211343d1e1cfc689b2a76e0fcdf9ae99f03af33e3116762",
+    "size": 16191
+  },
+  {
+    "path": "02_Inbox/모든건 빈에 등록해 스프링부트가 관리하게 하는게 아니였다.md",
+    "sha256": "3f780f18b45092654c10a7b1393555f0d8be1a3d9282331398f98e412bfe4ceb",
+    "size": 3892
+  },
+  {
+    "path": "02_Inbox/파이썬의 sort()는 삽입정렬+ 합병정렬의 결합이다..md",
+    "sha256": "5fc2a9389e11415ad744c93f0fcfcdabe33d5fefd3168297581f58807e1e942e",
+    "size": 3355
+  },
+  {
+    "path": "02_Inbox/무제 10.md",
+    "sha256": "5c19047ed74c98f627a69a9ec8dad512591c92ad0ada7428819c04ffae56cd69",
+    "size": 8476
+  },
+  {
+    "path": "02_Inbox/람다식이 뭐길래 함수처럼 동작하지_ 1.md",
+    "sha256": "7cbf655c6aa69ff8ad9a8c0d6f721f05ef121751a65faa79be4c257f4b1ecf01",
+    "size": 3979
+  },
+  {
+    "path": "02_Inbox/라이브러리 함수의 에러처리.md",
+    "sha256": "837d0eb21ad57031c9e3e152c61b5e6c8ef40d3d9958d8d1c67960ae8d55bcbf",
+    "size": 6053
+  },
+  {
+    "path": "02_Inbox/학교 DB벼락치기(실습)-gemni 1.md",
+    "sha256": "6799fb163217958f51e3f9be275996746bb34347fa67de8994470267b8314fff",
+    "size": 27250
+  },
+  {
+    "path": "02_Inbox/인터프리터 유무는 실행파일 생성유무와 관련되어지나_ 1.md",
+    "sha256": "759b2aa435d7fe3a3251fd686bc197e4020e15d771b701941bc516e8b7292321",
+    "size": 973
+  },
+  {
+    "path": "02_Inbox/스택과 큐을 언제쓰냐, 쓰는 공통적 이유와 그 차이.md",
+    "sha256": "5f07134faa5015e60c94929d347cce0bae45517dec7fbf71c4498daa48be1cfa",
+    "size": 12073
+  },
+  {
+    "path": "02_Inbox/어노테이션 헷갈림 정리 1.md",
+    "sha256": "509fa4b63683d3455f0fbee7b7e6883c83bc6b3df6f84701294cf61ce904385f",
+    "size": 6743
+  },
+  {
+    "path": "02_Inbox/AI 활용 MOEL Korea Coursera.md",
+    "sha256": "0d6b8ffe5c79f38a3e51b408dbbcbb05e2b9a18356ceb4eab514447556a82a7c",
+    "size": 15648
+  },
+  {
+    "path": "02_Inbox/@RequestParam(_ㅇㅇ_) String ㅇㅇ 에서 ㅇㅇ은 항상 같아야하나_ 둘 차이가 뭐지_.md",
+    "sha256": "078c86ec95116eb2ba1a896be3b6660ccb5c6f7a8e82fc0dcddc55e7e6418dc5",
+    "size": 1037
+  },
+  {
+    "path": "02_Inbox/docker-compose.yml작성 1.md",
+    "sha256": "396f8d8df4dd65caabd5ad5824ea0be94e5e3178d966a3af4a17b25dfb9cfbf9",
+    "size": 4835
+  },
+  {
+    "path": "02_Inbox/테이블과 데이터 그리고 조작.md",
+    "sha256": "fbe75e4a3a2f2ce584547c377172c9c251bf11856645f4d8403ff0305feb26fb",
+    "size": 3270
+  },
+  {
+    "path": "02_Inbox/timestamp_자동시간기록.md",
+    "sha256": "c34cc4b9c8173cced4eaff1bcc49ae2c2f73f6ad658532e98c12117e438c08f7",
+    "size": 14590
+  },
+  {
+    "path": "02_Inbox/학교 DB 벼락치키이론 1.md",
+    "sha256": "31dfef609cc9dff12457227e04f966febad7af9cc66715b8fa0d47eeb2781a30",
+    "size": 11388
+  },
+  {
+    "path": "02_Inbox/DBMS 심층 분석_ 엔진 메커니즘과 SQL 최적화.md",
+    "sha256": "9f211bc39759edae08ebb6a39a9ce20e6dd6a82aed4bc73b4a8679fea2ff3220",
+    "size": 9026
+  },
+  {
+    "path": "02_Inbox/학교 DB벼락치기(실습)-gemni.md",
+    "sha256": "6799fb163217958f51e3f9be275996746bb34347fa67de8994470267b8314fff",
+    "size": 27250
+  },
+  {
+    "path": "02_Inbox/JPA_업데이트·동기화_흐름(persist_remove_flush_commit).md",
+    "sha256": "9778404e6f7affb312d0f6b017ae85c47faf47a90f1601c4fc9d6a2fb384f573",
+    "size": 5382
+  },
+  {
+    "path": "02_Inbox/Redis 인프라 위임 1.md",
+    "sha256": "2f5bd6c03e56210ed2005e7c41cc40a31a9610b2874b54945fb2cf24c3f4ec78",
+    "size": 4084
+  },
+  {
+    "path": "02_Inbox/파이썬 알고리즘.md",
+    "sha256": "e422ead79cceae6a7271dabb11541fbc94032bf5f02033272cf7fea10eb20e43",
+    "size": 30065
+  },
+  {
+    "path": "02_Inbox/OpenApi골격 1.md",
+    "sha256": "2af1ce66d296cad2aa4f0e254a68df5c4b735ebf6c2e3c1052007a88e005811e",
+    "size": 18747
+  },
+  {
+    "path": "02_Inbox/단축키정리 1.md",
+    "sha256": "c525d85c24ebadaee95dd88e72b839c3485dcc1d0caa2bc686c442f05f12ae99",
+    "size": 251
+  },
+  {
+    "path": "02_Inbox/HTML 속성이나 DOM 프로퍼티를 사용할 때vs addEventListener쓸때의 이벤트의 이름이 다르다.md",
+    "sha256": "dd6be03b96fb37fe273d5216152e03ba150f3ff1f25a00444c7995fc3a97f69c",
+    "size": 1518
+  },
+  {
+    "path": "02_Inbox/시스템 프로그래밍 2026.03.19.md",
+    "sha256": "7e8df2feec0629c8469850662b6e45a117ff2a7ea8a8310c58c9abeaed10f226",
+    "size": 17542
+  },
+  {
+    "path": "02_Inbox/정보처리기사 실기 언어정리.md",
+    "sha256": "1c416041773a4949684ff52926dc31cd09f061da752998ec43b0791dadca554f",
+    "size": 31192
+  },
+  {
+    "path": "02_Inbox/@Bean과 @Component의 차이.md",
+    "sha256": "d55e17caf9b936ab673ecb181a4ca224cf35cb5b675d5bd27f8a677072564d63",
+    "size": 549
+  },
+  {
+    "path": "02_Inbox/'자바'에서의 NULL의 의미와 다른언어에서의 의미 차이.md",
+    "sha256": "48f89a9accc5eb1fff52ed5c6f09358e55a3d175056b1d77c77e502d19c76741",
+    "size": 3115
+  },
+  {
+    "path": "02_Inbox/[Seed] 리눅스 기말 명령어흐름정리.md",
+    "sha256": "206162b465bab04c0e92c6cbbeea2452ae3c8338ae32866d4079df5980714366",
+    "size": 58872
+  },
+  {
+    "path": "02_Inbox/커널은 stat 구조체에 파일 정보를 담는다..md",
+    "sha256": "1869cd890f8872042ee14f3643397ea3128d98defa23ceb9ccd941822c82bb39",
+    "size": 5274
+  },
+  {
+    "path": "02_Inbox/정보처리기사 실기 이론정리(일단 이것시험장에서).md",
+    "sha256": "d7b71df01ad2d6dd208804f804ecf29dcab7091f61a87524ebef5fb95efdb0b8",
+    "size": 70088
+  },
+  {
+    "path": "02_Inbox/완성본 최종정리에 더 넣을것.md",
+    "sha256": "12f928db89521301363f217b37f166c08ddd26f1cd3ba4ee7056b03455158816",
+    "size": 9755
+  },
+  {
+    "path": "02_Inbox/DBMS 심층 분석_ 엔진 메커니즘과 SQL 최적화 1.md",
+    "sha256": "15843eca79c01d9da3a6cc1248e36b0d749646c649225a91e1b9a69ab774b94e",
+    "size": 9028
+  },
+  {
+    "path": "02_Inbox/C언어의 구조체에서 깊은복사를 원한다면, 포인터로 선언해라 1.md",
+    "sha256": "1b1bc7baf855d85967bf17fed373a76b8de5dc494365fd7506a6768902c9c36f",
+    "size": 6169
+  },
+  {
+    "path": "02_Inbox/헤더파일안의 extern 변수의 의미.md",
+    "sha256": "a1c6654f4a4a8eab9d1f8cfe142bd2a3dca2243f7ec52a415d55b8813a5c9fff",
+    "size": 5419
+  },
+  {
+    "path": "02_Inbox/자바스크립트의 NULL NAN undefined 1.md",
+    "sha256": "81ecc6628f8bbfa48ae15c4eec4c150ee2820f942a777db57a5d0d3922f3253d",
+    "size": 3270
+  },
+  {
+    "path": "02_Inbox/localStorage.md",
+    "sha256": "3e9d4ff16a70bb2ff4bac02fcb05024a87d54829ba6b8af33f58cd81fc752ae3",
+    "size": 2596
+  },
+  {
+    "path": "02_Inbox/{S} 학교_알고리즘(신호진)_정리본.md",
+    "sha256": "50e4033f5390c23e423a8576fc50a38f0e7d001bc21ed44dc93cbcfb61de07d4",
+    "size": 13394
+  },
+  {
+    "path": "02_Inbox/{S}웹 개발자가 봐야할 단 한장의 지도_널널한개발자+ai.md",
+    "sha256": "2b47dcdface2697d6e4c52567fa18c45d2ffe30ea939346348c03a2e5a47f0f1",
+    "size": 19186
+  },
+  {
+    "path": "02_Inbox/알고리즘_정렬_선택,삽입,버블,쉘 1.md",
+    "sha256": "eace21a96cb1dbb2e4b62d88ecbb7601bc45b598dfa51bb8023580130df98f81",
+    "size": 4439
+  },
+  {
+    "path": "02_Inbox/jsx, 자바스크립트객체, DOM, 가상DOM를 구별해보자 그리고 전체동작흐름 1.md",
+    "sha256": "ebbbe9a8ce99acca32cc3989569db228a5fe27e83d82e33d35363c8a9d45b231",
+    "size": 3305
+  },
+  {
+    "path": "02_Inbox/인텔리제이 단축키.md",
+    "sha256": "d04d3bd573e23470d29303edb5b8342b8b32e5b3f3674afe908ad1c387b1b084",
+    "size": 3481
+  },
+  {
+    "path": "02_Inbox/인프런_비전공자도 이해할수있는 DB 설계 입문_실전.md",
+    "sha256": "9e31c36b126fc15dc5fa48c3d4c8393ef907de5742d65fce581afafd60a40eed",
+    "size": 10344
+  },
+  {
+    "path": "02_Inbox/파이썬 코딩테스트 로직 모음.md",
+    "sha256": "fbee92078d08260ab455eb84c74b27de287da00073d53c8d2c53459c63f9fda0",
+    "size": 4100
+  },
+  {
+    "path": "02_Inbox/리눅스 기말 명령어흐름정리.md",
+    "sha256": "206162b465bab04c0e92c6cbbeea2452ae3c8338ae32866d4079df5980714366",
+    "size": 58872
+  },
+  {
+    "path": "02_Inbox/리눅스 정리2.md",
+    "sha256": "b79fbcc815e1d53049a90b6526fcc0c2361a9c42861c30e2f1bba30a177e1a9a",
+    "size": 39899
+  },
+  {
+    "path": "02_Inbox/동적쿼리개발.md",
+    "sha256": "4ebe5d6f2068ea17a8bc0b9af3a11967ab5cb46fae00eaf28a2f7ae425263654",
+    "size": 5554
+  },
+  {
+    "path": "02_Inbox/학교_중간_알고리즘_문제정리 1.md",
+    "sha256": "edc0649426284059e99bd9bb9abff29e2239c8962c0a8447ac4462fec79ace0e",
+    "size": 77009
+  },
+  {
+    "path": "02_Inbox/자바에선 프록시와 aspect으로 파이썬의 데코레이터_함수에 기능추가을 구현한다..md",
+    "sha256": "4caf2d52c72941fbe60c214fe91d34fab757a02c2d63437b6de6522b22c83fda",
+    "size": 3869
+  },
+  {
+    "path": "02_Inbox/docker-compose.yml작성.md",
+    "sha256": "396f8d8df4dd65caabd5ad5824ea0be94e5e3178d966a3af4a17b25dfb9cfbf9",
+    "size": 4835
+  },
+  {
+    "path": "02_Inbox/[Seed] 이거하나로종결_스프링기반풀스택무료강의.md",
+    "sha256": "256f165cd1c87541f861cb7b3a5c019a5bcb03344b6809e5ba914a67a56200b4",
+    "size": 1817
+  },
+  {
+    "path": "02_Inbox/학교 DB 벼락치키이론.md",
+    "sha256": "31dfef609cc9dff12457227e04f966febad7af9cc66715b8fa0d47eeb2781a30",
+    "size": 11388
+  },
+  {
+    "path": "02_Inbox/[Seed] (체화 ㄱ)제네릭의 역할 (JAVA).md",
+    "sha256": "0152aae3e68d9b01355971d287776c669533cac897bf5d8d56a5a999bc4553e4",
+    "size": 19733
+  },
+  {
+    "path": "02_Inbox/{S} 입사하고 공부할것.md",
+    "sha256": "6d93c721c66f5a9691886504aaef2711243a9785717ceed4f59f75e935b81310",
+    "size": 680
+  },
+  {
+    "path": "02_Inbox/정처기 이론질문리스트_답변포함 최종.md",
+    "sha256": "19d78ad52bfd3376c0f209fccbc304c558dac04c954eb770908716d50acf817d",
+    "size": 274527
+  },
+  {
+    "path": "02_Inbox/김영한 활용1에서의 흐름 1.md",
+    "sha256": "7fd3958970aba225b11bfc2858b0d32164ac5c2357b6813222a4f5161d4da823",
+    "size": 8421
+  },
+  {
+    "path": "02_Inbox/@Inheritance(strategy = …).md",
+    "sha256": "65652520a0dad9b41e390e1421d664b4c13667b49b387745adb109d1692d8e7d",
+    "size": 3647
+  },
+  {
+    "path": "02_Inbox/[Seed] 인프런_비전공자도 이해할수있는 DB 설계 입문_실전.md",
+    "sha256": "9e31c36b126fc15dc5fa48c3d4c8393ef907de5742d65fce581afafd60a40eed",
+    "size": 10344
+  },
+  {
+    "path": "02_Inbox/자바스크립트-addEventListener 1.md",
+    "sha256": "8fce5c6ab909a50c7c8ac204cb19db58ea8ef3e3981895b07bc6175cab0ec1f5",
+    "size": 6020
+  },
+  {
+    "path": "02_Inbox/c언어에서 printf와 scanf가 요구하는것과 작동방식.md",
+    "sha256": "3eea687c827c56acd0c9ec01283152133b4624786af97d1f6ec8b8d8b3a7b85f",
+    "size": 4400
+  },
+  {
+    "path": "02_Inbox/컴퓨터 시스템(32비트,64비트)을 구분하는 기준 1.md",
+    "sha256": "2da33e1be28288ba49b8df1643f7ddde7c97d0b582354a5c98656597cd1bf890",
+    "size": 7805
+  },
+  {
+    "path": "02_Inbox/데이터베이스 모아둠.md",
+    "sha256": "2a3b8db8089595e742e33218d36c951957a55fa01ac2df157b35c585d0d60e60",
+    "size": 41376
+  },
+  {
+    "path": "02_Inbox/데베설계 중간 최종.md",
+    "sha256": "8305369a8e112c2135d6d979eceb641e9a1aa8483195512595f6a6ca1a2d68aa",
+    "size": 7706
+  },
+  {
+    "path": "02_Inbox/스프링빈생명주기와 유효성검증 1.md",
+    "sha256": "7563c29c2c98b70975ca9a19ab25d6a10dcd1ffce842f526bab08d5a599102f8",
+    "size": 4234
+  },
+  {
+    "path": "02_Inbox/{S} 메모리(gemini).md",
+    "sha256": "7accf2fa60b0f53fe08d6e84a23347b95b85ee791b5e2f8361ed8f2dd6324922",
+    "size": 17805
+  },
+  {
+    "path": "02_Inbox/엔디언(Endianness)과 PC의 채택 이유.md",
+    "sha256": "3e37c63235fef32a3cab3e6eddc00b4126520cc56a5a8aa7b87c6677b722340d",
+    "size": 3626
+  },
+  {
+    "path": "02_Inbox/부모의 설정은 자식에게 어떻게 전달되고, 왜 거꾸로는 안 될까__cd가 별도의 프로그램이 아닌, 쉘의 내장명령어인 이유.md",
+    "sha256": "5c7d887deb0942700ebdad71c11b9f697adbbd9fb20cf0971eab6e68897cdcef",
+    "size": 5030
+  },
+  {
+    "path": "02_Inbox/리눅스 모든명령어 정리 1.md",
+    "sha256": "3323695c802a8b0d8ac9713c25bfb4acb3685f4de7b9f2b229ab14a5196d6652",
+    "size": 9358
+  },
+  {
+    "path": "02_Inbox/수원대 아이디어톤_알고리즘.md",
+    "sha256": "c8073abf83f4180522a6ca76bf9f5514e9f2469200634dbca3bdf2ab8294af74",
+    "size": 3355
+  },
+  {
+    "path": "02_Inbox/무제 8.md",
+    "sha256": "f26575a8d20f93db523cdfdad3cffb8f3c69d61247c84b406f159169383bcb7d",
+    "size": 7598
+  },
+  {
+    "path": "02_Inbox/정처기 싹 흩는 용.md",
+    "sha256": "d49b21551f880fed63b6739a4a00d11ccb61fd3bf5e8a8b8fa0153e6be957b8a",
+    "size": 281464
+  },
+  {
+    "path": "02_Inbox/정처기 25년 3회차.md",
+    "sha256": "9b5f319b6d58f31690e3b755ef01a847664f2114e9e8755e27c5bce8dca62000",
+    "size": 65131
+  },
+  {
+    "path": "02_Inbox/메모리는 스스로 할당 해제가 되는공간, 할당해제를 개발자가 하는공간 이렇게 나누어진것.md",
+    "sha256": "39ed96bf0088a1c4d9fb41b84c162f2f8bbcf48630eb843e49da1eeea54bc8ad",
+    "size": 198
+  },
+  {
+    "path": "02_Inbox/JOIN...ON vs WHERE 차이.md",
+    "sha256": "1cc33c9fbf080996e1a496049556fb80a7143b605e1b0ad2b3ae0ca21dae10bb",
+    "size": 3459
+  },
+  {
+    "path": "02_Inbox/스프링, DB 설정파일정리.md",
+    "sha256": "c1de6e4c86ff6114b4dbbc2170bad89dea989c01c7dde3d39aa778bf5ae0a72e",
+    "size": 4350
+  },
+  {
+    "path": "02_Inbox/람다정리 1.md",
+    "sha256": "9ab78a3800369724533a3f555d5d3ec17516bb3996f793c2d939cad469541489",
+    "size": 4803
+  },
+  {
+    "path": "02_Inbox/헷갈리는 main() 나중에 고민할것.md",
+    "sha256": "81485e9a64df60e566e39407456eb60dea21464d8a422086a8afe926ea7334c1",
+    "size": 458
+  },
+  {
+    "path": "02_Inbox/JPA 연관관계 매핑 전략 1.md",
+    "sha256": "78d8fb3f846e6119efeebcd11c530e35ec480605e49440ee27cbee6814ad2e72",
+    "size": 5969
+  },
+  {
+    "path": "02_Inbox/어노테이션 헷갈림 정리.md",
+    "sha256": "3e24e5d90df61b85e6ebca71f07472b324c6d662d130a63cfe03d84fdd2c4b80",
+    "size": 6744
+  },
+  {
+    "path": "02_Inbox/JSON메소드모두정리.md",
+    "sha256": "df3696272abfc4cb55448681705d96ffd9cf65f811a3d704d06e7a5cbe85e314",
+    "size": 2804
+  },
+  {
+    "path": "02_Inbox/localStorage 1.md",
+    "sha256": "3e9d4ff16a70bb2ff4bac02fcb05024a87d54829ba6b8af33f58cd81fc752ae3",
+    "size": 2596
+  },
+  {
+    "path": "02_Inbox/파이썬 코딩용 문법정리 1.md",
+    "sha256": "5ae3cdae5e0418b6bebd3c83c77ab0b92fd5a5ce1ee7bc89b0a557f0a8de0b12",
+    "size": 43294
+  },
+  {
+    "path": "02_Inbox/c언어에서 문자열 선언과 저장_포인터는 문자열의 첫글자의 시작주소를 저장한다..md",
+    "sha256": "3fd71ae18f65cbfa0e436cb5374fb569c274efc43798af5d3e08076388b6f65a",
+    "size": 2868
+  },
+  {
+    "path": "02_Inbox/JOIN...ON vs WHERE 차이 1.md",
+    "sha256": "e4dfac4c7d8c8f27f1a4b93043e06a35e8432f57abb11cf6c675b4fe7e88f77d",
+    "size": 3475
+  },
+  {
+    "path": "02_Inbox/정처기 몰랐던것.md",
+    "sha256": "0b13c6dea776f6ceb21edb4a44db1d935ba6d2f5086ac7f13a62b5a6db5961aa",
+    "size": 1030
+  },
+  {
+    "path": "02_Inbox/Hashmap은 왜 해시라는 중간절차를 둘까_ 1.md",
+    "sha256": "2cd0ac2013cef51909ac5feabac4ab08511f86c91b4c13095adf6f8cab4a339c",
+    "size": 11198
+  },
+  {
+    "path": "02_Inbox/[Seed] 리눅스 기말시험정리(학교에서볼것).md",
+    "sha256": "6edf33fe8e37dad65ae3b23582cc20dc445ccc68c093b5913a666574a9455076",
+    "size": 40040
+  },
+  {
+    "path": "02_Inbox/입력검증 1.md",
+    "sha256": "4a9b45d3739bbff8fbdb84aac6028538c2bd842d1a970b9963925f18ee1f31b1",
+    "size": 4774
+  },
+  {
+    "path": "02_Inbox/리눅스 정리1.md",
+    "sha256": "6345bc4f2002db7672099bff2fb5f0fcc94f8eb29838c34c60d20c13ad65888b",
+    "size": 148
+  },
+  {
+    "path": "02_Inbox/인프런_database_쉬운코딩.md",
+    "sha256": "31d535537b6629d95e1e14da9086758c3463301e79b765fd727d3342b1228ad1",
+    "size": 3820
+  },
+  {
+    "path": "02_Inbox/클래스 생성후 관계와 어노테이션 붙이기.md",
+    "sha256": "a42f559acf763fcfd2a4946b9edcff85b8d1677cec7e4554df8e7d3eb1a24df8",
+    "size": 5115
+  },
+  {
+    "path": "02_Inbox/JPA와 PostgreSQL의 역할 분담 1.md",
+    "sha256": "d99270d579136b0ca080e06e6791b2bde37f588c57cb42fc563a07de1cd2516b",
+    "size": 1134
+  },
+  {
+    "path": "02_Inbox/정리하고 삭제할것.md",
+    "sha256": "fc56f21769c149cfc76f4d6780a01adcf18e12e02b8d5067ceaec0bd16e73608",
+    "size": 13650
+  },
+  {
+    "path": "02_Inbox/Stream 정리.md",
+    "sha256": "229d3512762bf486d2cba0fb9404eced795706bf62137ace32477503d06cc808",
+    "size": 23206
+  },
+  {
+    "path": "02_Inbox/@Inheritance(strategy = …) 1.md",
+    "sha256": "65652520a0dad9b41e390e1421d664b4c13667b49b387745adb109d1692d8e7d",
+    "size": 3647
+  },
+  {
+    "path": "02_Inbox/assertThat(actual).isEqualTo(expected)란.md",
+    "sha256": "e125da667338ae7d8a48f47a782798908271205f65cb53fbd757bf689645819e",
+    "size": 3206
+  },
+  {
+    "path": "02_Inbox/졸프_환경설정을 하며.md",
+    "sha256": "e62cd654568a039342992abcaa23660512ffb825f1e06388cd4d5d37bbe3fd17",
+    "size": 8194
+  },
+  {
+    "path": "02_Inbox/OpenApi골격.md",
+    "sha256": "45804f45dabfa4182330e2084d182b67fbf36b85185b76baf1953a6a85581905",
+    "size": 18741
+  },
+  {
+    "path": "02_Inbox/리눅스 예상문제 15(정리완).md",
+    "sha256": "5ba7f7e04c8163a346e44f98197ee8ad04b75477a442bad11ee133ea865974ed",
+    "size": 18123
+  },
+  {
+    "path": "02_Inbox/람다정리.md",
+    "sha256": "9ab78a3800369724533a3f555d5d3ec17516bb3996f793c2d939cad469541489",
+    "size": 4803
+  },
+  {
+    "path": "02_Inbox/전가산기는 반가산기 2개를 합친것이다..md",
+    "sha256": "4bdd553bac5d839afb4b15f60e2acba28997b15880c92cc6b0caeb936b78f314",
+    "size": 388
+  },
+  {
+    "path": "02_Inbox/C언어와 자바가 배열 접근을 처리하는 방식의 차이 배열인덱스를 벗어났을때 1.md",
+    "sha256": "922c4499c54529abc211e9d10797d1fae0ddd08521cc8f19cb40885fa20502ab",
+    "size": 4975
+  },
+  {
+    "path": "02_Inbox/JPA 연관관계 실무 가이드 (성능, 안티패턴, 운영 팁).md",
+    "sha256": "f9f9dd7be3ae879f9e1a4402e59157fb66a669d459159306f5570cc5213c4808",
+    "size": 6638
+  },
+  {
+    "path": "02_Inbox/소비하는일반패턴과,소비하지 않는 전방탐색 1.md",
+    "sha256": "c0483dc39bc4bb8a9fae3ef1fc86aecb38f1916894e1f1c539e300beda360284",
+    "size": 1353
+  },
+  {
+    "path": "02_Inbox/Redis 인프라 위임.md",
+    "sha256": "2f5bd6c03e56210ed2005e7c41cc40a31a9610b2874b54945fb2cf24c3f4ec78",
+    "size": 4084
+  },
+  {
+    "path": "02_Inbox/정보처리기사 실기 벼락치기 특강.md",
+    "sha256": "5a5cd52ad285cd5a54b837f1aa47c3fa5fa9f0096f3142fcb839d7f6e89deac1",
+    "size": 20430
+  },
+  {
+    "path": "02_Inbox/누가 Promise를받나 (메서드체이닝) 1.md",
+    "sha256": "914554a0cd6b9fa73d17d64cb2e0851715ac1e6d2ed6b973ca31935e88579837",
+    "size": 2214
+  },
+  {
+    "path": "02_Inbox/자료구조의 Key와 JCA key의 차이 1.md",
+    "sha256": "88fbb6e3a33601a21891db47051ab1bafbd44d46f7c5b1da314b714a89df0f14",
+    "size": 3729
+  },
+  {
+    "path": "02_Inbox/{S} 학교_보안DB.md",
+    "sha256": "e4a12e8cebb2c5ddaddb72b47ccb6293016e3f4ef896725fad8ba919e6ef96dd",
+    "size": 34916
+  },
+  {
+    "path": "02_Inbox/정처기 25년 2회차 1.md",
+    "sha256": "357ba1151c497ea34c5f3d18fbd8759399d3b9123470eb3b1157ca71fa969295",
+    "size": 49525
+  },
+  {
+    "path": "02_Inbox/정처기 25년 3회차 1.md",
+    "sha256": "9b5f319b6d58f31690e3b755ef01a847664f2114e9e8755e27c5bce8dca62000",
+    "size": 65131
+  },
+  {
+    "path": "02_Inbox/공부할것 1.md",
+    "sha256": "b4d370c74f43cb14d21e9dc56dd6284e6990d7bfd6fe2387aa5df76a7ca76287",
+    "size": 58262
+  },
+  {
+    "path": "02_Inbox/코딩테스트 시간복잡도 1.md",
+    "sha256": "5503aeaefae4ff6bc6f2d4816e1b1b8330725603f597a3a1f857f9603496fb32",
+    "size": 8392
+  },
+  {
+    "path": "02_Inbox/C언어와 자바가 배열 접근을 처리하는 방식의 차이 배열인덱스를 벗어났을때.md",
+    "sha256": "922c4499c54529abc211e9d10797d1fae0ddd08521cc8f19cb40885fa20502ab",
+    "size": 4975
+  },
+  {
+    "path": "02_Inbox/컴퓨터 시스템 3계층 및 플랫폼 인터페이스(ISA, System Call).md",
+    "sha256": "edfc2eb8a4c6edfaf5e923a37201d5081f4b1eab35a78f10c6bfc4b78b1691fd",
+    "size": 4612
+  },
+  {
+    "path": "02_Inbox/HTTP와 API의 관계.md",
+    "sha256": "e35630996f8617bae77fe38eb277a7e23510a76e77bee4acb15088f24c6ccd38",
+    "size": 2391
+  },
+  {
+    "path": "02_Inbox/for, while 언제쓸까 1.md",
+    "sha256": "7bc89016abf9ee9020178af6a524f4ec5c9de1580003dbc9dc38aa93778968a8",
+    "size": 3273
+  },
+  {
+    "path": "02_Inbox/JPQL.md",
+    "sha256": "4a0e4a29df3e27100c79e5d7fbcec7f2881cb588dceb72a8fa73c09e75e190d0",
+    "size": 9514
+  },
+  {
+    "path": "02_Inbox/향상된 for문(for-each)루프.md",
+    "sha256": "e674d3102fd48697b2ec462e663801f07ddf89104bed091e8e19c7acce431e59",
+    "size": 2352
+  },
+  {
+    "path": "02_Inbox/DB보안 기말 정제 1.md",
+    "sha256": "83f9431a41593edbf105e2575f6b218d9f5ea272ff623f468d490bf9ae5f0732",
+    "size": 28544
+  },
+  {
+    "path": "02_Inbox/JPA vs 자바에서의 동일성 차이와 극복(영속성컨텍스트).md",
+    "sha256": "3509a02e1552b37fce7c866bc33843d5cd6ac9739c04f78b59e378fc37d49144",
+    "size": 9567
+  },
+  {
+    "path": "02_Inbox/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다 1.md",
+    "sha256": "05253e434b3029f3f39d6bc60dce3dc08b337e09dcbaaf8df56a092b669c1b52",
+    "size": 7733
+  },
+  {
+    "path": "02_Inbox/김영한 활용1에서의 흐름.md",
+    "sha256": "7fd3958970aba225b11bfc2858b0d32164ac5c2357b6813222a4f5161d4da823",
+    "size": 8421
+  },
+  {
+    "path": "02_Inbox/이름을 얻으려면 커널이 관리하는 숫자를 키(Key)로 사용하여 시스템 파일에서 매핑된 문자열을 찾아와야 한다..md",
+    "sha256": "2e808abc3163b8f785c707a2a41883160aee90b47e0ee44b212123b4863d097c",
+    "size": 3217
+  },
+  {
+    "path": "02_Inbox/HTTP와 API의 관계 1.md",
+    "sha256": "e35630996f8617bae77fe38eb277a7e23510a76e77bee4acb15088f24c6ccd38",
+    "size": 2391
+  },
+  {
+    "path": "02_Inbox/무제 9.md",
+    "sha256": "11e1ce25f9c898f511b6fe835bbc2d195e912c865764a1ddc9300e52fd31ccc8",
+    "size": 17317
+  },
+  {
+    "path": "02_Inbox/정처기 25년 1회차.md",
+    "sha256": "c762dcbd13073cabb8c280702eb608bbd211e43126602dd68101a3af3bd98047",
+    "size": 113412
+  },
+  {
+    "path": "02_Inbox/코테 필수 10 정리.md",
+    "sha256": "0e54f1cc5591be4fa673126899c2f0ee61256404d43cf09108cb9d32345e4352",
+    "size": 59569
+  },
+  {
+    "path": "02_Inbox/스택과 큐을 언제쓰냐, 쓰는 공통적 이유와 그 차이 1.md",
+    "sha256": "5f07134faa5015e60c94929d347cce0bae45517dec7fbf71c4498daa48be1cfa",
+    "size": 12073
+  },
+  {
+    "path": "02_Inbox/의존성주입방식비교 1.md",
+    "sha256": "87d932b0f7baf947b526efcc8248d12f1f9cc43e79aad5672c54e019e64e1ca3",
+    "size": 4037
+  },
+  {
+    "path": "02_Inbox/정처기 이론질문리스트_답변포함 최종_아는건 제거.md",
+    "sha256": "0283f7804a7e2756c43709e7fe18eba082eed3a1708dc76a46c3a211664b7e1b",
+    "size": 281335
+  },
+  {
+    "path": "02_Inbox/데이터베이스 설계 시험범위정리.md",
+    "sha256": "192721973e61cfe905a8017b4ee1faf7a878052d7bc06ab0d3aa721a2a57e858",
+    "size": 6827
+  },
+  {
+    "path": "02_Inbox/@Bean과 @Component의 차이 1.md",
+    "sha256": "ba89a5031badbac8fe5f904258606d9044c38a079b63af56493dc2b8c70690f6",
+    "size": 553
+  },
+  {
+    "path": "02_Inbox/@Transactional(readOnly)를 키면 일어나는일 1.md",
+    "sha256": "cbe145efd022223b8e2b99ab6b11bc5bb5d3e3acded2bcdfbcfacc93abcd4d18",
+    "size": 5881
+  },
+  {
+    "path": "02_Inbox/컴퓨터 시스템 3계층 및 플랫폼 인터페이스(ISA, System Call) 1.md",
+    "sha256": "edfc2eb8a4c6edfaf5e923a37201d5081f4b1eab35a78f10c6bfc4b78b1691fd",
+    "size": 4612
+  },
+  {
+    "path": "02_Inbox/다대다매핑구현(JoinTable) 1.md",
+    "sha256": "ad18e5bd94eddb0fb49d35b8b740bde13f6b62dac9fdbc913fe492836b4fd55d",
+    "size": 2599
+  },
+  {
+    "path": "02_Inbox/정처기 실기 등급별 목차 분리.md",
+    "sha256": "2fa29ff8ef55cec8fc262f8cf287e5c9e17662ed18c26dcbe8089429769f80d4",
+    "size": 7796
+  },
+  {
+    "path": "02_Inbox/스프링test정리.md",
+    "sha256": "db01bbe0f8c852c3f3705f51ad3c724c064b8d0e52ca363eec80438a09ae749a",
+    "size": 5879
+  },
+  {
+    "path": "02_Inbox/{S} 인프런_코딩테스트allinone.md",
+    "sha256": "c664fb76597c874fafbc84aff4e6146822b81aa070f6521fca00f9f487212650",
+    "size": 17111
+  },
+  {
+    "path": "02_Inbox/다익스트라vs벨만포드.md",
+    "sha256": "d29ac2088406197635b88e1636eb651247670fd165a6dec6e02a21968d6f1627",
+    "size": 20740
+  },
+  {
+    "path": "02_Inbox/스프링 도메인 주도 설계 걍 싹다 용어 정리함 1.md",
+    "sha256": "ba794d6cb029feaa6e71445041a6668e537597f566d946c56cd66c2bfaa2770c",
+    "size": 15074
+  },
+  {
+    "path": "02_Inbox/dockercompose설정 1.md",
+    "sha256": "96470cbf69ab6510bbdc007afd1decb976486e1ff12b05a4de342f2c881f240e",
+    "size": 21162
+  },
+  {
+    "path": "02_Inbox/인터프리터 유무는 실행파일 생성유무와 관련되어지나_.md",
+    "sha256": "ed39680ecfb52dbb2ded674c95b6824ccc83b9151aeb1fd6299fc022a1f8c802",
+    "size": 969
+  },
+  {
+    "path": "02_Inbox/timestamp_자동시간기록 1.md",
+    "sha256": "c34cc4b9c8173cced4eaff1bcc49ae2c2f73f6ad658532e98c12117e438c08f7",
+    "size": 14590
+  },
+  {
+    "path": "02_Inbox/매서드에 배열로 받되 몇개 받을지 지정안해도 되는 문법_가변인자 1.md",
+    "sha256": "589ccadb33e09f01a802db1e4d112c90d4aa54bd695b31e65269f00797092333",
+    "size": 5180
+  },
+  {
+    "path": "02_Inbox/자바와 파이썬의 동작본질차이.md",
+    "sha256": "7ecb6e20a1839ca5fae1771aab99fd5e21f2b79ffe39ce52068e8d36e31f6f84",
+    "size": 15431
+  },
+  {
+    "path": "02_Inbox/노트쓰는법_정리한 노트에 대한 이 내용을 왜 중요하다고 생각했는지 내 생각을 제목으로 설정한다.md",
+    "sha256": "0a9c71bab6d3f3b8af0eced681b1da71d185ea7c089a672cc495e966b844269a",
+    "size": 21371
+  },
+  {
+    "path": "02_Inbox/스프링부트프로젝트생성 1.md",
+    "sha256": "4fc8720c0e940066073694b6b61920479ead40f55111b54c4aca114bc34376b2",
+    "size": 3708
+  },
+  {
+    "path": "02_Inbox/빌드와 실행하는 방법들 1.md",
+    "sha256": "0b08e1a72016042797fe25de57c7ebb6a85fef8a6d8898f8436eb44a78e22e4b",
+    "size": 1761
+  },
+  {
+    "path": "02_Inbox/다익스트라vs벨만포드 1.md",
+    "sha256": "d29ac2088406197635b88e1636eb651247670fd165a6dec6e02a21968d6f1627",
+    "size": 20740
+  },
+  {
+    "path": "02_Inbox/의존성주입.md",
+    "sha256": "43abd889f4047531b526910bc35463c664e1e94771d89983f17344a0e7ccb029",
+    "size": 5719
+  },
+  {
+    "path": "02_Inbox/학교 DB벼락치기(실습)-gpt.md",
+    "sha256": "3ff1e6021340562ed83ac39df8c8899844f606dda45e57d746cfde0cff0e79b9",
+    "size": 23256
+  },
+  {
+    "path": "02_Inbox/대규모언어모델이 문장을 일괄처리할수있는이유.md",
+    "sha256": "0e021d2576b763f2e6cf41f242a516b7150397bb19870f7eacd90f9352afc556",
+    "size": 9157
+  },
+  {
+    "path": "02_Inbox/파이썬,자바,C에서의 해시테이블구현의 차이.md",
+    "sha256": "5e5333bc082c066da642b7d08251987e498ca92fa447ac0a21498e68b32e5415",
+    "size": 9940
+  },
+  {
+    "path": "02_Inbox/중간연습문제_리눅스 1.md",
+    "sha256": "f30ec73434510f765672aeaee0d64fd889e553db506664bc17b7bb2d8669be92",
+    "size": 10363
+  },
+  {
+    "path": "02_Inbox/무제 2.md",
+    "sha256": "5c7e194386a86b95ab40cde83d814f09ae24998014b980a1e77bb0044a63cba4",
+    "size": 855
+  },
+  {
+    "path": "02_Inbox/리눅스 모든명령어 정리.md",
+    "sha256": "3323695c802a8b0d8ac9713c25bfb4acb3685f4de7b9f2b229ab14a5196d6652",
+    "size": 9358
+  },
+  {
+    "path": "02_Inbox/병렬과병행의 동시성차이 1.md",
+    "sha256": "4e51ca282e625fc44cc2d15bb1bdf40c2871e1164af19e9007b4860b606e3d68",
+    "size": 3303
+  },
+  {
+    "path": "02_Inbox/야매로 이해한 주인의 개념 1.md",
+    "sha256": "3ebef0f4d0c0c4964f38d459d1aed9a896ec2eba58fa06ab5e1ef1d25d32cfdd",
+    "size": 4415
+  },
+  {
+    "path": "02_Inbox/알고리즘 학교수업기반(정렬 등)_신호진.md",
+    "sha256": "43cc16fbca46b4cd6c200bf42d9b0576f3efc91a5b063b29c7e6d1758e8a90d6",
+    "size": 114024
+  },
+  {
+    "path": "02_Inbox/세션과 토큰_로그인상태를 유지하는 방법.md",
+    "sha256": "edea5869dd8274606d753b6fc89c799e683776e0028c2473b3aa06f10e8d78fb",
+    "size": 31118
+  },
+  {
+    "path": "02_Inbox/이거하나로종결_스프링기반풀스택무료강의.md",
+    "sha256": "256f165cd1c87541f861cb7b3a5c019a5bcb03344b6809e5ba914a67a56200b4",
+    "size": 1817
+  },
+  {
+    "path": "02_Inbox/인프라 기동 흐름과 docker-compose와 application의 차이.md",
+    "sha256": "19425f9d1839f684f038498972f828b930bf8d9e57ba36b533719352e2b50def",
+    "size": 8092
+  },
+  {
+    "path": "02_Inbox/@Transactional(readOnly)를 키면 일어나는일.md",
+    "sha256": "b13bf21dbd6d0fb325b6d82403e4096d369fbbd1420e889fc3053f678ec95aad",
+    "size": 5880
+  },
+  {
+    "path": "02_Inbox/리눅스 기말시험정리(학교에서볼것).md",
+    "sha256": "6edf33fe8e37dad65ae3b23582cc20dc445ccc68c093b5913a666574a9455076",
+    "size": 40040
+  },
+  {
+    "path": "02_Inbox/[Seed] 데이터 모델링_모델링 예제 (ER다이어그램,관계 데이터 모델).md",
+    "sha256": "9d98618b880f38591e41462d38bb69bf859afb4e41a9b835ab724982211269df",
+    "size": 6767
+  },
+  {
+    "path": "02_Inbox/보수와 1과 0으로 수를 표현하는법.md",
+    "sha256": "81e9f138c039b3fb0e115f43d09b6d1537ab2255f3976d16f116e24f476461b4",
+    "size": 15941
+  },
+  {
+    "path": "02_Inbox/리눅스명령어와 개념정리.md",
+    "sha256": "fd1dc996a9dbaa403ef501bf4ded3bf7cd2e11a20f1b407c0f86c40d61a8b5a1",
+    "size": 51254
+  },
+  {
+    "path": "02_Inbox/모든건 빈에 등록해 스프링부트가 관리하게 하는게 아니였다 1.md",
+    "sha256": "1e99d996f2dc86d29d1fc6c01ea1b8f1a6254a58e8cf1c10a35301ca1a44d52c",
+    "size": 3896
+  },
+  {
+    "path": "02_Inbox/JPQL 1.md",
+    "sha256": "09bb223730da310a1fdfbdba9d964dfb7cb22e5ec9838a9f9ff51816e9ec44f4",
+    "size": 9532
+  },
+  {
+    "path": "02_Inbox/정처기 실기 공부전략.md",
+    "sha256": "e29f2d514fbd877e90faa35def104f20a6d224781ec775d009f64afb1c199e01",
+    "size": 8225
+  },
+  {
+    "path": "02_Inbox/데이터베이스 기말 개념정리본.md",
+    "sha256": "1fb63cd10e7ff0acce0ad6bef5e68d8ff7cb27cf9e81fb6c44dfa93889978c02",
+    "size": 4670
+  },
+  {
+    "path": "02_Inbox/오라클 DDL,DML정리 1.md",
+    "sha256": "5fe5055d1a3754993fcac3e6a040f5dc4e5d4730179179b5f1628212c13583e4",
+    "size": 8126
+  },
+  {
+    "path": "02_Inbox/Oracle(PL,SQL) 변수 선언 부분에 사용할 수 있는 변수의 종류.md",
+    "sha256": "2ce96432abde29e678d50f0e3f0713a60d557d12bcbc8758212c4d865ce6ac5b",
+    "size": 6153
+  },
+  {
+    "path": "02_Inbox/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_ 1.md",
+    "sha256": "cbd6876f55dc05f3dc2b0dbc0163fa68fe374b83fc1f6cd3724b8cc045c6c4b9",
+    "size": 2076
+  },
+  {
+    "path": "02_Inbox/6장을 건너뛰어도되는이유와 최소한의 개념정리 1.md",
+    "sha256": "c56c5bf2342c21c5921fa770a7e564b77eab8ccbe9e9063a84409c728c7e79e5",
+    "size": 3080
+  },
+  {
+    "path": "02_Inbox/JPA EntityManager 치트시트.md",
+    "sha256": "70cb66be0ffa6d23c16d1acb96cd5c369662b0740c9fa726b6323ef20b72281a",
+    "size": 17871
+  },
+  {
+    "path": "02_Inbox/데이터베이스 기말 개념정리본 1.md",
+    "sha256": "1fb63cd10e7ff0acce0ad6bef5e68d8ff7cb27cf9e81fb6c44dfa93889978c02",
+    "size": 4670
+  },
+  {
+    "path": "02_Inbox/자바스크립트-addEventListener.md",
+    "sha256": "da20c38adae98a1ee463268aa7da018117463370a5d7e1adacbb91f5d77b405c",
+    "size": 6014
+  },
+  {
+    "path": "02_Inbox/vi 명령과 사용.md",
+    "sha256": "fef5043a2f98b193def317f18748677ff41b613db009be89a5c01d28a5b1c9ee",
+    "size": 3826
+  },
+  {
+    "path": "02_Inbox/정처기 팁+ 틀린문제.md",
+    "sha256": "9673ee947404d3fed64048e4732fd2e0f5a80fab9f27423889e6ec15051b11ff",
+    "size": 7734
+  },
+  {
+    "path": "02_Inbox/계획.md",
+    "sha256": "49d7200174d7240f523209af647320027984d20e36816344d05f4a2075b61466",
+    "size": 7327
+  },
+  {
+    "path": "02_Inbox/YML의 문자열과 KEY의 차이.md",
+    "sha256": "e0c45c915f5a97c030423d39e6abe6eba83660dbc7d5febb5daeb57eb3d1f568",
+    "size": 6050
+  },
+  {
+    "path": "02_Inbox/Node.js공부하기전.md",
+    "sha256": "59c7ab5fc0c723da15049b82e7c3271202b5b3e558ab61410ca8ec8bcb0b3c9c",
+    "size": 4984
+  },
+  {
+    "path": "02_Inbox/정보처리기사 C언어.md",
+    "sha256": "185b02baeb4fc7fded06a4418452d77e679629fec420ec12c4d88ca3f81b6b89",
+    "size": 3562
+  },
+  {
+    "path": "02_Inbox/데이터베이스 기말 시험한장본 1.md",
+    "sha256": "69349515a525a2bea9d2101084c66acaf6f3e65cb60a9d95f85078fbc9ddb232",
+    "size": 8478
+  },
+  {
+    "path": "02_Inbox/그놈의'메모장에적은글이파일저장이될때 일어나는일'.md",
+    "sha256": "e001dae1e34e91538a0950d5d894ec95215728fbd9f35de4639444348f89ca86",
+    "size": 6178
+  },
+  {
+    "path": "02_Inbox/join(SQL, JPQL) 1.md",
+    "sha256": "c946f4a3f2a6e43d23133bcba2df0d9d1f258e7986ca92c5275f5da4fbb685c1",
+    "size": 5750
+  },
+  {
+    "path": "02_Inbox/SSAFY 에세이 작성 이렇게 해보세요!.md",
+    "sha256": "5d1973d749ac68c1967e545833968581d4cd56552288fb8ebdd2641b2e7f6f17",
+    "size": 13553
+  },
+  {
+    "path": "02_Inbox/리눅스 파이프(Pipe) 및 가상 메모리·파일 시스템 메커니즘 총정리.md",
+    "sha256": "9b04504a7b3b547e78b585b4f9fe4cba02a6967cbd69405f794e632deb6f7905",
+    "size": 7755
+  },
+  {
+    "path": "02_Inbox/정처기 이론질문리스트.md",
+    "sha256": "e9fe8cb40a52bff88581a90feaeb0da614c055afb0cfe1fda657315179038b62",
+    "size": 57648
+  },
+  {
+    "path": "02_Inbox/JSON메소드모두정리 1.md",
+    "sha256": "df3696272abfc4cb55448681705d96ffd9cf65f811a3d704d06e7a5cbe85e314",
+    "size": 2804
+  },
+  {
+    "path": "02_Inbox/ORACLE의 제약, 프로시저, 함수, 뷰, 인덱스, 암호화, 트리거 총정리.md",
+    "sha256": "ced0288d15ebceba48e641262dd0985633169b8a5399107ef713b496fd5634aa",
+    "size": 24990
+  },
+  {
+    "path": "02_Inbox/소비하는일반패턴과,소비하지 않는 전방탐색.md",
+    "sha256": "fd993873260f6ba8f1443748410b4d7f93538cc2ca872cb79e967009818f322c",
+    "size": 1349
+  },
+  {
+    "path": "02_Inbox/entitymanager.find와 createQuery로 구현한 findall의 차이 1.md",
+    "sha256": "1fc907d693a462a24aab916103a41dc366091b2b1b02b1505a791c3e215689cf",
+    "size": 5674
+  },
+  {
+    "path": "02_Inbox/{S} 학교_알고리즘(신호진).md",
+    "sha256": "ecb10942b49c351a5b74f1a71fd34ee7fbee83e6ea4d21a9af2a858f0659aa3d",
+    "size": 40259
+  },
+  {
+    "path": "02_Inbox/HTML 속성이나 DOM 프로퍼티를 사용할 때vs addEventListener쓸때의 이벤트의 이름이 다르다 1.md",
+    "sha256": "0b52de966d4189ead20bc64d390d379a332554f0aaa72f6b5f57476736cf1e76",
+    "size": 1522
+  },
+  {
+    "path": "02_Inbox/정리하고 삭제할것 1.md",
+    "sha256": "fc56f21769c149cfc76f4d6780a01adcf18e12e02b8d5067ceaec0bd16e73608",
+    "size": 13650
+  },
+  {
+    "path": "02_Inbox/DB테이블의 index.md",
+    "sha256": "1221c792c61d2ae0d9076a678dbda747565e899e269df5ba763c15325f43945f",
+    "size": 702
+  },
+  {
+    "path": "02_Inbox/db보안 최종기말 문법만 콜아웃.md",
+    "sha256": "2425d8b28d8cb342bbaddde4476840dae2d68f477e160f4f41b94a46bba8eb6b",
+    "size": 19673
+  },
+  {
+    "path": "02_Inbox/작명 총정리 1.md",
+    "sha256": "dbe407548c31224ce66758e4e09c77e83ceae168223e5e14eb985b8fa1e28c20",
+    "size": 6410
+  },
+  {
+    "path": "02_Inbox/노베이스 상태에서 개발 프로젝트 만드는법.md",
+    "sha256": "6581b175dedf1c5e2f95308f9363e77ae99981e84bbfeba9e5b1ea06ca7a4250",
+    "size": 4446
+  },
+  {
+    "path": "02_Inbox/[Seed] 인프런_database_쉬운코딩.md",
+    "sha256": "31d535537b6629d95e1e14da9086758c3463301e79b765fd727d3342b1228ad1",
+    "size": 3820
+  },
+  {
+    "path": "02_Inbox/join(SQL, JPQL).md",
+    "sha256": "2290fbda22511e6440b864dd6f3d99c693b3910418dceda4064459810d22173c",
+    "size": 5740
+  },
+  {
+    "path": "02_Inbox/entitymanager.find와 createQuery로 구현한 findall의 차이.md",
+    "sha256": "da0f1a3b6856f0ca0a5d49d6a783164df4abd7e603898b23a08db62cf30c0e07",
+    "size": 5670
+  },
+  {
+    "path": "02_Inbox/파이썬의 sort()는 삽입정렬+ 합병정렬의 결합이다. 1.md",
+    "sha256": "5fc2a9389e11415ad744c93f0fcfcdabe33d5fefd3168297581f58807e1e942e",
+    "size": 3355
+  },
+  {
+    "path": "02_Inbox/빌드와 실행하는 방법들.md",
+    "sha256": "0b08e1a72016042797fe25de57c7ebb6a85fef8a6d8898f8436eb44a78e22e4b",
+    "size": 1761
+  },
+  {
+    "path": "02_Inbox/무제 7.md",
+    "sha256": "e5fb5678358257a15f33e3411d2a22e83157ae121fbbfefea8e4ddf95f226ba3",
+    "size": 790
+  },
+  {
+    "path": "02_Inbox/코딩테스트 시간복잡도.md",
+    "sha256": "6fde66da5d0f7f14a5c5fe1df0cb9436f8a119597dfb7b110cf0339b27935ebd",
+    "size": 6834
+  },
+  {
+    "path": "02_Inbox/(체화 ㄱ)제네릭의 역할 (JAVA).md",
+    "sha256": "0152aae3e68d9b01355971d287776c669533cac897bf5d8d56a5a999bc4553e4",
+    "size": 19733
+  },
+  {
+    "path": "02_Inbox/이미지 컨테이너 포트연결 불륨 정리.md",
+    "sha256": "03c54400fcda2fae91bdcb459cceaf25e5bd9a3ef740a12cef2c0003391fec0c",
+    "size": 1499
+  },
+  {
+    "path": "02_Inbox/Node.js공부하기전 1.md",
+    "sha256": "59c7ab5fc0c723da15049b82e7c3271202b5b3e558ab61410ca8ec8bcb0b3c9c",
+    "size": 4984
+  },
+  {
+    "path": "02_Inbox/Mac 개발자 이사 가이드.md",
+    "sha256": "c71dfefb5ae57d648c28201af33fea446beeae0a91c75fab0cdebf3b06b9708e",
+    "size": 3929
+  },
+  {
+    "path": "02_Inbox/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_.md",
+    "sha256": "dd99cee0095a9e3e5181544d47bc466c7a1a65f461a04c72eeb16c3432c9f4a2",
+    "size": 2070
+  },
+  {
+    "path": "02_Inbox/인프라 기동 흐름과 docker-compose와 application의 차이 1.md",
+    "sha256": "19425f9d1839f684f038498972f828b930bf8d9e57ba36b533719352e2b50def",
+    "size": 8092
+  },
+  {
+    "path": "02_Inbox/[Seed] 향상된 for문.md",
+    "sha256": "a3a09d1ea15dcb1c60b329039d13c96576752e0ae52a9e76c8f0217432f64df0",
+    "size": 211
+  },
+  {
+    "path": "02_Inbox/큐 구현.md",
+    "sha256": "710968497d9d4116614765b74ea0ddb617fc6ef73c0a1c398a3d9ec689d99674",
+    "size": 2008
+  },
+  {
+    "path": "02_Inbox/핸들러매핑 1.md",
+    "sha256": "bac467598e9e59279e548ebaeebc27a49d379714dbd13ec42c7e15c467f8bbde",
+    "size": 2193
+  },
+  {
+    "path": "02_Inbox/정보처리기사 실기 26년도 1회차.md",
+    "sha256": "637c988bdb1fac9cb32f9288a9a81d87cbb5eafd4eec81551e83001be4e1535c",
+    "size": 10634
+  },
+  {
+    "path": "02_Inbox/정처기 이론질문리스트_답변포함 원본.md",
+    "sha256": "8f9d63d507027fa4780e253a1b86734a5b39980f45abe6cb6347f6081828d175",
+    "size": 171496
+  },
+  {
+    "path": "02_Inbox/JoinTable이 생성하는 연결테이블이 엔티티가 아닌이유.md",
+    "sha256": "975dc76c1fe7ff341ce83fdca3d15585d00ab95ff73ebc3fa31666726c9184a8",
+    "size": 3025
+  },
+  {
+    "path": "02_Inbox/오라클 DDL,DML정리.md",
+    "sha256": "34d466906446cdc80bcc904d292257509ef340de88e7c507ffe1347b0976802e",
+    "size": 8124
+  },
+  {
+    "path": "02_Inbox/중간연습문제_리눅스.md",
+    "sha256": "f30ec73434510f765672aeaee0d64fd889e553db506664bc17b7bb2d8669be92",
+    "size": 10363
+  },
+  {
+    "path": "02_Inbox/공부할것.md",
+    "sha256": "b4d370c74f43cb14d21e9dc56dd6284e6990d7bfd6fe2387aa5df76a7ca76287",
+    "size": 58262
+  },
+  {
+    "path": "02_Inbox/JVM 메모리 힙(heap)은 트리 자료구조 heap의 구현이 아니다.md",
+    "sha256": "639b1ee8bc648294ee3d50800cfe10e51b1df8126dc58d702c0738c2beeb3cb2",
+    "size": 5969
+  },
+  {
+    "path": "02_Inbox/학교 DB 중간 문제 7.md",
+    "sha256": "4f2b0fd7da5d8fa4aaeedf7938fa87142a68f8764d609aca4411ed147f9d9cae",
+    "size": 10476
+  },
+  {
+    "path": "02_Inbox/병렬과병행의 동시성차이.md",
+    "sha256": "4e51ca282e625fc44cc2d15bb1bdf40c2871e1164af19e9007b4860b606e3d68",
+    "size": 3303
+  },
+  {
+    "path": "02_Inbox/정처기 출력할 다음.md",
+    "sha256": "985dbb3734cbb51513736f7ced02095d27d898ce16ff441f376c4107424865df",
+    "size": 21066
+  },
+  {
+    "path": "02_Inbox/데이터베이스에서의 표현vs 객체에서의 표현.md",
+    "sha256": "ae559c33af9e2f9227557e4c9b94002b085603cb8676868b6f71f6116bf5697e",
+    "size": 2498
+  },
+  {
+    "path": "02_Inbox/[Seed] 파이썬 알고리즘.md",
+    "sha256": "e422ead79cceae6a7271dabb11541fbc94032bf5f02033272cf7fea10eb20e43",
+    "size": 30065
+  },
+  {
+    "path": "02_Inbox/{S} 학교_데이터베이스(고혁진).md",
+    "sha256": "d048710163de089ef48a5307fe19b0fe2b0b5ea4ba7b5bd17e539ec8e3b06dd9",
+    "size": 12194
+  },
+  {
+    "path": "02_Inbox/컴퓨터 시스템(32비트,64비트)을 구분하는 기준.md",
+    "sha256": "e526e82045c00ab1bc3f11ecb1ee2a51f0267de5348bd0b35e2acaff345662bd",
+    "size": 7803
+  },
+  {
+    "path": "02_Inbox/정처기 기출+핵심요약 정리본.md",
+    "sha256": "14372e5ee9abb0dd5a5d489031b9e2c169dc1ff9d2fa3e24494d48fa369b8363",
+    "size": 19360
+  },
+  {
+    "path": "02_Inbox/데이터 모델링_모델링 예제 (ER다이어그램,관계 데이터 모델).md",
+    "sha256": "9d98618b880f38591e41462d38bb69bf859afb4e41a9b835ab724982211269df",
+    "size": 6767
+  },
+  {
+    "path": "02_Inbox/dockercompose설정.md",
+    "sha256": "96470cbf69ab6510bbdc007afd1decb976486e1ff12b05a4de342f2c881f240e",
+    "size": 21162
+  },
+  {
+    "path": "02_Inbox/db보안 기말.md",
+    "sha256": "f4b6e2fbd7a78c938e2f37708b5d00ae6328af0480641071e9d2c1d406ff24b4",
+    "size": 60910
+  },
+  {
+    "path": "02_Inbox/JPA cascade ,orphanRemoval.md",
+    "sha256": "d8e85dd8faf8bf66fba99ed4783e5b7bd41482722caad6bf3214dcf3545aaaff",
+    "size": 8254
+  },
+  {
+    "path": "02_Inbox/HTTP 상태코드.md",
+    "sha256": "de9dc14d2d3a6db9faac563a2cb2bb22ae4835fabb4151d517b92e7476c0c089",
+    "size": 5392
+  },
+  {
+    "path": "02_Inbox/스프링 도메인 주도 설계 걍 싹다 용어 정리함.md",
+    "sha256": "2f1ce3109e788769f0b3357078912d835472e289ce9e52acf76125185a896927",
+    "size": 15069
+  },
+  {
+    "path": "02_Inbox/의존성주입방식비교.md",
+    "sha256": "df6e92cf1a658dbe415e42d8726c9b93039589a960e7167bd97eff308b5bcd5e",
+    "size": 4031
+  },
+  {
+    "path": "02_Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+    "sha256": "a0a4a7cec17670fbd793ba2a9b96586a91f724386d1d824fc57fde2ef2edb5d6",
+    "size": 117993
+  },
+  {
+    "path": "02_Inbox/중간정리_리눅스시스템(학교).md",
+    "sha256": "b2933617d431d41509d82515559b2121c7202e1b1a484edc5ff218b1a15ab39a",
+    "size": 15563
+  },
+  {
+    "path": "02_Inbox/[Seed] 함수와 메서드의 차이.md",
+    "sha256": "302bf74d4f2ecd0581144d155d424bf02ecf725d8f0e68778c4de8be23ea1314",
+    "size": 4533
+  },
+  {
+    "path": "02_Inbox/c++_민코딩.md",
+    "sha256": "ead2400bb61649f07f3bdae8b94ca9790de0a60d250da0f54a1b38bee80aa33d",
+    "size": 80425
+  },
+  {
+    "path": "04_INDEX(MOC)/MOC_자소서.md",
+    "sha256": "f232a4c3e71e5bae8fa9050a1abbee17e9f450f844d92feb04312c465b07a4f9",
+    "size": 430
+  },
+  {
+    "path": "04_INDEX(MOC)/MOC_학교.md",
+    "sha256": "e6397333d5161b66eef2748d2e3525285b3226c7522ab55eee751d9a2da71c62",
+    "size": 1166
+  },
+  {
+    "path": "04_INDEX(MOC)/MOC_인프런.md",
+    "sha256": "854ed7f77b1b41d6c2ab58a17f24b5e205fb83ca201e5acfc8c1605f1da5b365",
+    "size": 2252
+  },
+  {
+    "path": "04_INDEX(MOC)/MOC_자격증.md",
+    "sha256": "8be1088f95e4744b9f273d4044bd397f187106c72be376acc1104b004d5859e9",
+    "size": 1406
+  },
+  {
+    "path": "99_System/과거 설정/과거결정_노트생성과 이동의 모든 과정.md",
+    "sha256": "e5ddac8d02e98560356ba8a9d5a3da0ea47711db8a94c4eeb28333f38315bbb3",
+    "size": 4756
+  },
+  {
+    "path": "99_System/과거 설정/과거 read_me.md",
+    "sha256": "1133e3e4a02de87142e3b80467063ea3b301f59ad71fdef1f44e508625e9bd1f",
+    "size": 10193
+  },
+  {
+    "path": "99_System/과거 설정/세팅법.md",
+    "sha256": "ad7b113bceb45bdce171b3c132c06f19a42b45539d8904c0b69c91bd655df2e1",
+    "size": 17704
+  },
+  {
+    "path": "99_System/과거 설정/PDF와 이미지의 명명 형식.md",
+    "sha256": "6ea6b9b7ac3f007f470956799abf24e10e5be06f38e78157c56a9b12715be48d",
+    "size": 5727
+  },
+  {
+    "path": "99_System/과거 설정/finalwizard원본.js",
+    "sha256": "a11e5d267ff810e733b425ef08c40153ade00506629a8776e49652fb4df01bf3",
+    "size": 6981
+  },
+  {
+    "path": "99_System/과거 설정/템플릿 설명.md",
+    "sha256": "7bf5630c31e7270fe2a3b3795a8ea6714bf2801ba64685e37ed6d9917063eb2d",
+    "size": 3133
+  },
+  {
+    "path": "99_System/과거 설정/내부폴더를 대체할 5가지 도구.md",
+    "sha256": "fa934706160071529dc59505e21c7157847b1fdf8957e7573721266ac16092d0",
+    "size": 4147
+  },
+  {
+    "path": "99_System/과거 설정/moc의 범위.md",
+    "sha256": "f821fbfc67131d3765c6d13be8dc50552f7d836ae5fa49d87d680faac04eccc5",
+    "size": 2417
+  },
+  {
+    "path": "99_System/과거 설정/업뎃하래.md",
+    "sha256": "1e3e7e326dd4ee605d99e079191de7fc5f96d940342460dfa208a4ac7837c40e",
+    "size": 48994
+  },
+  {
+    "path": "99_System/과거 설정/moc로 기술 블로그 포스트 완성하기.md",
+    "sha256": "72cfd531f1e19d83ebbf0ad8eca2e74ffa4a91ca2a1c3635bf622b855a6b4f17",
+    "size": 3818
+  },
+  {
+    "path": "99_System/과거 설정/옵시디언 조작 명령어  플러그인 만질때 참고할것.md",
+    "sha256": "e0f28654ca1885f3836392257a0d27a148edae69af17ac0a8646fc1427b531ed",
+    "size": 7291
+  },
+  {
+    "path": "99_System/과거 설정/insertFootnote.js",
+    "sha256": "22821c9f5cdc340dd6a305ed370669e44fc9cabb5832d002d123f09ac75419f9",
+    "size": 1602
+  },
+  {
+    "path": "99_System/과거 설정/각 종류가 다른 정보 소스를 어떻게 처리하고 통합하는지.md",
+    "sha256": "a0e88a3aaecb2e7d2385258b2c8875e073cee61d22dd2b46180a9597a281d8f7",
+    "size": 6165
+  },
+  {
+    "path": "99_System/과거 설정/생각조각 1.md",
+    "sha256": "4ba71c85e0d4205e464829b4a62ae7b5bec397baae789c587d261d319bd19b0f",
+    "size": 314
+  },
+  {
+    "path": "99_System/과거 설정/소스,노트,MOC 제목 형식.md",
+    "sha256": "bbe9440e956585d82b3c92729ca0bcaa85e4a1f4fb3efdc53a942a5e7052ccea",
+    "size": 4875
+  },
+  {
+    "path": "99_System/과거 설정/학습 끝난 후 따로 시간내서 가공(Process)시간 가지기.md",
+    "sha256": "99bc47ead509fed44bf6c81b85a18f2fff4408a612244098c89b98fb8c8a8081",
+    "size": 6573
+  },
+  {
+    "path": "99_System/과거 설정/extractAndFootnote.md",
+    "sha256": "5de319d91759a347da2567e1b79a9e654bc528bd06666cc22aec598eb092fa17",
+    "size": 39
+  },
+  {
+    "path": "99_System/과거 설정/pdf 공부할때 최대한 흐름유지하기.md",
+    "sha256": "2101006ab88f84cc260e96376171c703324180b87594fc20b90f17d8311e356c",
+    "size": 3288
+  },
+  {
+    "path": "99_System/과거 설정/폴더에 아이디어가 너무 많이 쌓여서 오히려 압박감과 불안감을 느낄 때 대처.md",
+    "sha256": "385977b653a45e788788959b8604458dc955a86ef87bb2bb393aa6e2cb897df4",
+    "size": 5826
+  },
+  {
+    "path": "99_System/과거 설정/과거 옵시디언 구조와 질문.md",
+    "sha256": "1f35e9f437d6bc775e5702ead9207d9fe2f66f0c71d29ce3321d531bf4581d26",
+    "size": 7455
+  },
+  {
+    "path": "99_System/Excalidraw/Drawing 2025-06-07 15.50.06.excalidraw.md",
+    "sha256": "75c9166c4acdf77702926effe61c99127ec78cf5ed84919be8d460dd0a760dcf",
+    "size": 570
+  },
+  {
+    "path": "99_System/Templates/소스노트.md",
+    "sha256": "b74c4003708c2f952eb6ac8b9a156b5af82633741adb2e43d23365dc4ea441e2",
+    "size": 296
+  },
+  {
+    "path": "99_System/Templates/개념노트.md",
+    "sha256": "75127e7a96396dacdf935029d72d6e5344e6fb9291714e36b2b57ae5b1b7d16e",
+    "size": 947
+  },
+  {
+    "path": "99_System/Templates/moc노트.md",
+    "sha256": "f4f1d616bf53a6201a30b22d7e9012fa9449abe5cb27839c3f254ea02b6e6fdc",
+    "size": 1213
+  },
+  {
+    "path": "99_System/Templates/fleeting idea.md",
+    "sha256": "2e78c0cd42fa435915b069f314760a24923548032ed8085a481504bc03908b54",
+    "size": 142
+  },
+  {
+    "path": "99_System/Templates/{DAILY}.md",
+    "sha256": "58987da84403cab1b4af7dad2ceeff357a7c428ce7ca1dc983e3dea4cb9925c3",
+    "size": 690
+  },
+  {
+    "path": "99_System/Templates/생각조각.md",
+    "sha256": "c5531f04afd897ec55c8fbe26d7fc4ecbcfacc3adc733bcd3c8cb785fd860893",
+    "size": 811
+  },
+  {
+    "path": "99_System/Templates/web Quoto.md",
+    "sha256": "fa89dde2774da0d723e775568855051003e1efda97ba798ec3b046dc98fde0f0",
+    "size": 171
+  },
+  {
+    "path": "99_System/Templates/Task.md",
+    "sha256": "3e2c32bcff988832ba8a89145b13cc68d1a40aee8a4fe2ebe641264bb78f28fd",
+    "size": 57
+  },
+  {
+    "path": "99_System/Templates/프로젝트노트.md",
+    "sha256": "8bbeb9ec34a9e5d02c2cd7b61e7e778f30da578c8fa7e7f1246d76413f262b4c",
+    "size": 1458
+  },
+  {
+    "path": "99_System/images/과거Templates/mos노트.md",
+    "sha256": "6077d2d55dad7a5676dc1e0c8703d43521479ce13a6366b77dc176091aaff3b9",
+    "size": 965
+  },
+  {
+    "path": "99_System/images/과거Templates/masterWizard1.js",
+    "sha256": "b6ae2339a7ccd91ac6a8747941868822ef25635f27963a1a6c7c7e339515374b",
+    "size": 910
+  },
+  {
+    "path": "99_System/images/과거Templates/T-웹소스노트.md",
+    "sha256": "277b0837dff506ccf727fb314e616c98766da79337daa4b30eef6b6ba32956dd",
+    "size": 1178
+  },
+  {
+    "path": "99_System/images/과거Templates/T-개념노트.md",
+    "sha256": "f898bedee9736ff9c0589e698c4d3550850658153fce5680e9b4daa492d843ec",
+    "size": 2401
+  },
+  {
+    "path": "99_System/images/과거Templates/Moc노트.md",
+    "sha256": "6844c3616f11d6f7075288fe6ac50a140d9f5d1ff60f4bddd7c360407d6eea6a",
+    "size": 786
+  },
+  {
+    "path": "99_System/images/과거Templates/README.md",
+    "sha256": "9421ccacaba912723db432c1be6e2483fc21459e400c2ac82e2c744dd4dba149",
+    "size": 2012
+  },
+  {
+    "path": "99_System/images/과거Templates/개념노트(기본버전).md",
+    "sha256": "084c46c26c2a80cd0aa069121b41302113b78aa98a8c082d779b60edb63bc876",
+    "size": 250
+  },
+  {
+    "path": "99_System/images/과거Templates/createSourceNote1.js",
+    "sha256": "ef3be97e410c49892765b0969a1fc0ae74f8aedeac1f85c38949a8cf4cb143f4",
+    "size": 2339
+  },
+  {
+    "path": "99_System/images/과거Templates/extractLastHighlight.js",
+    "sha256": "71a3bafe16dee2d23678ecf6e7b8de9959b95236d796d4d789f77aef37c527dc",
+    "size": 669
+  },
+  {
+    "path": "99_System/images/과거Templates/T-소스노트.md",
+    "sha256": "c2a6c3dc14be5e5d33bffe9b11b86ba4be56cd4bdbf64477078acfd9d0d02284",
+    "size": 349
+  },
+  {
+    "path": "99_System/images/2025_5이전/IMG-20250624122018857.png",
+    "sha256": "dd208d231165d1f5900fa039e8895847277391f23aa93fdfa11fcca954fcb949",
+    "size": 64503
+  },
+  {
+    "path": "99_System/images/2025_5이전/Pasted image 20240216162615.png",
+    "sha256": "a9e12e8e9df03416b03aeab5535dc3fee0c21eba0a71e69ea7baa9ee95e9462e",
+    "size": 151521
+  },
+  {
+    "path": "99_System/images/2025_5이전/Pasted image 20240216171604.png",
+    "sha256": "68c12ccfa88194e3d121be85dea0d05f720a4c2e9391088bad7944a604004b1b",
+    "size": 83990
+  },
+  {
+    "path": "99_System/images/2025_5이전/Pasted image 20240205171930.png",
+    "sha256": "cca552d54c638374f0ee80f4a56e5ca5d92c6cdb80fd455cfeebedaeda355897",
+    "size": 1384040
+  },
+  {
+    "path": "99_System/images/2025_5이전/IMG-20250624122018858.png",
+    "sha256": "f3698050a57bed2afe0529e59854b5d6b61b283057e233f401cc2900c4f091e8",
+    "size": 75722
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20250101145817.png",
+    "sha256": "11556fa77e373ed713a29f8abbdd66719377773cbc50e217a678f0633b7310a4",
+    "size": 192091
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20250101145803.png",
+    "sha256": "2f8e9984cd0a8dde1d5261dabb7562e965f25c4ca6969029624ff0f78212d305",
+    "size": 118075
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20251021140353.png",
+    "sha256": "4f758db750d888a6277d33e5756a25b0f0afd3698522cb4e119a561d43ce0124",
+    "size": 538077
+  },
+  {
+    "path": "99_System/images/2025_6/dormmate ai 프롬프트.pdf",
+    "sha256": "2315cb61559bd726316ead82ff8bce353fabade650a5187ab07dbee41def23c7",
+    "size": 185009
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20260710185245.png",
+    "sha256": "24aa66a7c5f06f892e8e1579e1872dfc41b77051e17898516ded6a4e1606159c",
+    "size": 1207455
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20260712115403.png",
+    "sha256": "bba68c7095cc24d8e57b3121bb1fe401aeea57ae90dd72564cd8a5aad7a55370",
+    "size": 1699811
+  },
+  {
+    "path": "99_System/images/2025_6/dormmate ai 프롬프트.md",
+    "sha256": "b7e7d38624982260a514e9e3059060c49a1ed012ec713aeb8a0abd3ea54cadc6",
+    "size": 9299
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20251104120918.png",
+    "sha256": "e737e58454a7557de7a947688ad0f31c0cf2d76cc4b88892970182f90ac5460c",
+    "size": 1137512
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20250928130418.png",
+    "sha256": "1da65bd6119d99238c1cec2fb1dac02f598b91b6ffad5614f84d56e4812c886b",
+    "size": 552690
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20250101145810.png",
+    "sha256": "fe67a50cf989e5b833c248f6ca6a5a0061eba08f5e3b40ed5c6613e745499d52",
+    "size": 153892
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20260711153510.png",
+    "sha256": "5681ff685b1cdd130046cc2ac1ca5efbc63925f3ce3029616f58c660b53a0a53",
+    "size": 1160104
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20250715191610.png",
+    "sha256": "d026cd4908d8869e5977d154bc4d62648a24b236e1a14da23989696b9a6fff12",
+    "size": 81833
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20260710185437.png",
+    "sha256": "24aa66a7c5f06f892e8e1579e1872dfc41b77051e17898516ded6a4e1606159c",
+    "size": 1207455
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20250101145726.png",
+    "sha256": "b519217e9fce4bdeaf331cc3e44f28f90a8f56dbde617f2123af2b1954a1f388",
+    "size": 544586
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20251021151957.png",
+    "sha256": "cedc43f7312595e5dc62d4a993c4a5e2cca4a651c782fe2b469d665318c05812",
+    "size": 215237
+  },
+  {
+    "path": "99_System/images/2025_6/강의정리 프롬프트.pdf",
+    "sha256": "cc95ab70983536c5823c17651f489a1bf824acc11a37b2650e7eb08ff3d597e9",
+    "size": 353724
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20251021150041.png",
+    "sha256": "0ee0198d25ceb6ebcc927b0034825aab76d996f2f718177458506187aeca32f4",
+    "size": 115582
+  },
+  {
+    "path": "99_System/images/2025_6/Screenshot.png",
+    "sha256": "1b4e2990fccb3542d6adb06391a02087ad764120066ea52e153a6ece5dd560e2",
+    "size": 89954
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20260711175414.png",
+    "sha256": "4fe0e160702e424f3245e77cafebbdbbf0e611d06069344286a2634354631148",
+    "size": 1268900
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20250101145736.png",
+    "sha256": "54d62d3bc3d3f137ea675e942df1e143535fa6c26c359a81e7c7fa311d367a5c",
+    "size": 803583
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20260704123158.png",
+    "sha256": "fa10bdd696d5bc29b62eaab7f79af3edb96413fc7a4504f4cb4baf9f6f2f914a",
+    "size": 224158
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20260712122007.png",
+    "sha256": "32ac75a43318c03e4f09790dbaeea93b401a503b87b46922411b3eb7566c3449",
+    "size": 1454974
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20260710183926.png",
+    "sha256": "7c943b3d50067acff57299df57b4f2acc03f12ea51cc5be3ec8bbb7a0669af95",
+    "size": 1661726
+  },
+  {
+    "path": "99_System/images/2025_6/AI학습수기_김승현_21017112.hwp",
+    "sha256": "69c7cd00a5a9e12b3cbaf742b9c13e7e387867dd8cfe8afef3947f182e74cf2d",
+    "size": 4859904
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20250101145707.png",
+    "sha256": "fda2ea8d8bd896de55695e77623978c5b313778db9a55c9a75716d730623e2f6",
+    "size": 1005989
+  },
+  {
+    "path": "99_System/images/2025_6/{S} 학교_알고리즘_과목목차.pdf",
+    "sha256": "59c3980f569afdf2bb1b3514b13518f17c2d8fbdd4f591be7dcf7049b67591b3",
+    "size": 419515
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20260712121109.png",
+    "sha256": "5f937d97e63e287de2c1bce252cbdcb8744f2b110b0ded1d8cb666e4e7ab2435",
+    "size": 1282429
+  },
+  {
+    "path": "99_System/images/2025_6/Screenshot 1.png",
+    "sha256": "3abb29ab9ad80be4b233534b72f439a227adaaa4848a22b97801798584ccc2dc",
+    "size": 69494
+  },
+  {
+    "path": "99_System/images/2025_6/학교알고리즘11-13_날짜별정리.pdf",
+    "sha256": "7a5ff2772c30f21df1df7bcd6a4898c5a6f66b17553519413d9bad264f9f675e",
+    "size": 608831
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20251104121002.png",
+    "sha256": "33e83ea0c9dd2f018c049eb79ae40870372502b7db333f46db00a38c0bacaecf",
+    "size": 1242587
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20250101145758.png",
+    "sha256": "9507e32c739704477000c85c89a8fb64f549364331399a72ab3da0636cb3bf15",
+    "size": 147417
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20251104122536.png",
+    "sha256": "ac1aad6842b67fcfff5518571d773a325814d89d4372f148088d40c437e8b780",
+    "size": 1909041
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20260704120235.png",
+    "sha256": "0319e9aecf199cb2c5db59bcfa4771285f32b3651eeb9b35ba8f594ea11246a3",
+    "size": 567282
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20250101145837.png",
+    "sha256": "a7ddba3dfc45672cc9c67d668a809c010ffee2ea9f70695355785789d589315f",
+    "size": 202096
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20250101145821.png",
+    "sha256": "bdf52dd1ba33e7d360f65dd5ef4a8f351350b6b981b0cb2286af90026d94b8cf",
+    "size": 177827
+  },
+  {
+    "path": "99_System/images/2025_6/시베리아 (중간+기말).pdf.pdf",
+    "sha256": "1a096eebbd6efb6afb397f9db48c4db1ec1057713ac7115b1639085dc8f0c4cf",
+    "size": 712305
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20260712114701.png",
+    "sha256": "723e691f3be7b216d975a9ca2a1ec857d8d030dfd841f2e32d2815ecedbade77",
+    "size": 1571424
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20251021151916.png",
+    "sha256": "7458ddc62f69d5022504e5d18d0f014c8de2c4efd0cb0954aab49a9442d016b8",
+    "size": 222987
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20260712191242.png",
+    "sha256": "b9331b77b818540aa5a5f9be24126677057360654de24e857160066177613b30",
+    "size": 1099497
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20250101145825.png",
+    "sha256": "8e5a3f0acd4bc62c96f018fbfc2a10dfe219c4dab9a474acf781c3f323d0b2cd",
+    "size": 149480
+  },
+  {
+    "path": "99_System/images/2025_6/Pasted image 20250101145833.png",
+    "sha256": "62d003b9040bed86e17461eee6b417cbc7b9756cd32ac67ca255a7d152d395eb",
+    "size": 149280
+  },
+  {
+    "path": "99_System/images/과거Templates/Zettel/zettel_with_dropdown.md",
+    "sha256": "37920afc7c39dd9942e173d13d36555bf8617ffe680ffc14f3340a021bbc5aba",
+    "size": 1192
+  },
+  {
+    "path": "99_System/images/과거Templates/Zettel/zettel_prompt_pdf.md",
+    "sha256": "0cd2f97fc8e79ff122010257176230af992c004bec5e550e9324399f130c2745",
+    "size": 1125
+  },
+  {
+    "path": "99_System/images/과거Templates/Zettel/Zettel_checklist.md",
+    "sha256": "fdc76fb35635c47b8bc213099df20bb248211aba21cd2f42cabecc4d7690fac9",
+    "size": 1024
+  },
+  {
+    "path": "99_System/images/과거Templates/Zettel/zettel 목록.md",
+    "sha256": "31832a692995150f52e3505d174deb837c995c0be02cda0fc90a800ef59081b0",
+    "size": 483
+  },
+  {
+    "path": "99_System/images/과거Templates/daily_Template/daily.md",
+    "sha256": "bdf3299f07628db0699048ea6ac408116b0ab6ebbbd671e794e5efe8e2865f0f",
+    "size": 403
+  },
+  {
+    "path": "99_System/images/과거Templates/daily_Template/weekly.md",
+    "sha256": "f2e7c620658169e350d52f6383f477b8af84afd9cfe3069fb33bf46c2e593133",
+    "size": 469
+  },
+  {
+    "path": "99_System/images/과거Templates/System/my_note_system_reference.md",
+    "sha256": "00c7da8215c621d5d91aef7c3842e3c78bbb9e4059e4edc097d1696d3d3a0ce4",
+    "size": 2771
+  },
+  {
+    "path": "99_System/images/과거Templates/System/obsidian_system_checklist.md",
+    "sha256": "22f33e0ae283aadac6091479738ee7c416ccc5bd91b39db786421a1e424af65b",
+    "size": 3212
+  },
+  {
+    "path": "99_System/images/과거Templates/flow/flow_with_dropdown.md",
+    "sha256": "199932c74bf7d63f8ccc597e88e65833fdbc5c98edc3f8a49f43d813d65beacd",
+    "size": 940
+  },
+  {
+    "path": "99_System/images/2025_6/allnote/IMG-${parent}/IMG-20260211170818374.png",
+    "sha256": "f8b5930af3366d921d281f0bbc4180eb968158895dfa53d8c8c020967a580169",
+    "size": 52987
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171434539.png",
+    "sha256": "ac1aad6842b67fcfff5518571d773a325814d89d4372f148088d40c437e8b780",
+    "size": 1909041
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171434855.png",
+    "sha256": "b81e6db6454bc45f5e4301ebfebfacd6524f01529bb6499b398cc2c6452f807b",
+    "size": 812230
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171435157.png",
+    "sha256": "296c247cec502b48c7c057ccd7caa3daf3f05b2b64493bbba153a3aa5208c031",
+    "size": 1581859
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171434886.png",
+    "sha256": "e7c236bc4206952576b10a6613c696ccbecfd1e214c3813e24cb76bc971e4358",
+    "size": 1671249
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171434702.png",
+    "sha256": "f1e0aae6d5abc73cbef2f43d5958ead9c24709104880ebcf75e41076f7a1bc71",
+    "size": 493539
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171435123.png",
+    "sha256": "da2a1ae4f3a8b4e201a148d712970bb8da21e77a0d92ff03eb27011d7bb75b25",
+    "size": 1239857
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171434995.png",
+    "sha256": "37c25d261d2d60df1442d57a1e3d225c03e936f5b5ee7cf921dfe276aca7e9bc",
+    "size": 1659639
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171434639.png",
+    "sha256": "f6a00376479fe405d57878dabf120b70221c362981f7bc4a63c195b3fc0dfad6",
+    "size": 1404071
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171435093.png",
+    "sha256": "0de2fb840a6b7767664ce20c92ce227140a1ae96e600a789d950c8c7e9ee18e3",
+    "size": 1691405
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171434762.png",
+    "sha256": "8b5715f42976bdb5f08f417cdfd93ab713446f36ad143ac286cdc0a2fe23d790",
+    "size": 513708
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171434788.png",
+    "sha256": "0d4c40b8eca34dee442f76b28ec83fec4895d9ff291fcb1b378c265eccbfd06b",
+    "size": 1645223
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171434589.png",
+    "sha256": "ee77355627a280bbe7aeb8393f3e035209e06d4dbed655785eb617cfe31b0548",
+    "size": 1949165
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171434828.png",
+    "sha256": "900aceacfc15b6598cd2f5029972059ff2ccc02e624be5d66e0f95030549fef5",
+    "size": 2024932
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171434542.png",
+    "sha256": "011abfd569be4699c6f540f79128081f9237b9b344f2275c52aa4554ccb4ca47",
+    "size": 249556
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171435067.png",
+    "sha256": "7c0b01ca713d0c4560c8e5318f4650889d4bda885075e2d0575da69ea7b86e58",
+    "size": 1130286
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171434684.png",
+    "sha256": "28ca5c50f47a3735c6c083f4b271b6675a6b82bc73fe685ed518cadf31cf80d3",
+    "size": 655991
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171434730.png",
+    "sha256": "cc879e92c0ce6eac698b3cda336b9a10b9fecb34a44bf3541202187d7172658c",
+    "size": 801547
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171434917.png",
+    "sha256": "8fc4a725b5f22d6ca61393ac0b8bd3d7b8b97ea03321774b22bf582c51d09816",
+    "size": 994569
+  },
+  {
+    "path": "99_System/images/2025_6/싸피지원서정리(정리하고 삭제 예정/IMG-${parent}/IMG-20260211171434657.png",
+    "sha256": "b0e260ba671f49e91d711991d8cc5ee400357b0b28dca75c7fbd19eeb48fe8a6",
+    "size": 561416
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170837633.png",
+    "sha256": "00e33a4bdb1da72906705837b998f93999772374e03e71372f59b01e6671f09c",
+    "size": 363653
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170839046.png",
+    "sha256": "3a91f949b971ecb36d1b49260f9f3e747fd4ab485cbc5cb66f3bfcbb0683a89d",
+    "size": 351078
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170838628.png",
+    "sha256": "e27a2ea4fe6afb4d99801379873cbb613188c4e13605d6305d120397f7dc888a",
+    "size": 160894
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170837121.png",
+    "sha256": "db9c1b977de8ff7e469d939f442586ca118ac18dded4c5a0c0e37d1ba8a0cdd0",
+    "size": 394303
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170838940.png",
+    "sha256": "13922f80e63eb5ecb15d51b3986b524e502578fcf679c6ab9cef3a79c4d527e2",
+    "size": 181116
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170837508.png",
+    "sha256": "834cb0aa5baf42d63a8d78e99e1e42b2f4ea00aebd034fbc61498c16b43a752e",
+    "size": 333432
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170837480.png",
+    "sha256": "9142a1d63b592ba7f2918e411e229b9e4cea714bf257e1eb6d0a64a3af8660a3",
+    "size": 260293
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170838218.png",
+    "sha256": "5d0c9284d973e440ffb8dfd3ff5ce530f4aec66a8ef0f057ad34db6bf86ab982",
+    "size": 179958
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170838812.png",
+    "sha256": "4d1e80bc83a20135a1227c7c812a4bb352378dad3aabfdd7edcdc77a0ea73e1c",
+    "size": 323842
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170838019.png",
+    "sha256": "2f158b4cb24102d826bc6484f1358230ca8222b519e3094881b663dc94a35690",
+    "size": 193478
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170837886.png",
+    "sha256": "6a163a02a78a17d93f78627f15a50987edd2fa94b15cff321535c2892e870f1e",
+    "size": 151658
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170839329.png",
+    "sha256": "36441d4ad2b5a38c244604c9b3e21763a5c5d335ce0b4e44082fab32f951d945",
+    "size": 359621
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170837728.png",
+    "sha256": "a7b7d5d5d899de742a6147ed94864b2f804c796603bb9281f22d9c0a83f95c6b",
+    "size": 400588
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170839399.png",
+    "sha256": "d3c4acdd99140f1e1f5bcaaa80d0203b532575f71f82f945b439bc3e521e0dec",
+    "size": 184321
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170838293.png",
+    "sha256": "88b2b08bf5df2e0ddfbcdc4d68f7d6a0d8ff8fd86288ddc2544370bcc64c654e",
+    "size": 197220
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170838126.png",
+    "sha256": "421416dc72faa121aefbb508dfe7833224215360c1ca800a7daa86896d4fc711",
+    "size": 326207
+  },
+  {
+    "path": "99_System/images/2025_6/06_Output/IMG-${parent}/IMG-20260211170838493.png",
+    "sha256": "a1b3aadb039134b35938ff55127cc164ce5901c629df4fb6ea517c390bfded88",
+    "size": 350912
+  },
+  {
+    "path": "99_System/images/2025_6/00_Inbox/IMG-${parent}/IMG-20251220153725602.png",
+    "sha256": "15fe2b94f4fdb439f9eb24f2df53a0d7601df68a0abe9d0413b90dfc3e6c589f",
+    "size": 216784
+  },
+  {
+    "path": "99_System/images/2025_6/00_Inbox/IMG-${parent}/IMG-20251206223546517.png",
+    "sha256": "84a6c02a17b2df2572296a7e1db02de4bb19245cc7c1cf38ee1ce90c5ff27a51",
+    "size": 350458
+  },
+  {
+    "path": "99_System/images/2025_6/00_Inbox/IMG-${parent}/IMG-20251212082843799.png",
+    "sha256": "d6c35394a8e12a7540a7c3b260268f21e7f4a2f6f2a84abedbff2a6a3dc80a5d",
+    "size": 155068
+  },
+  {
+    "path": "99_System/images/2025_6/00_Inbox/IMG-${parent}/IMG-20251206223307349.png",
+    "sha256": "c68fcd6193fc76fe4e03729011bd16eeba28d894ba41ede9ac307c3a99b098bb",
+    "size": 454211
+  },
+  {
+    "path": "99_System/images/2025_6/00_Inbox/IMG-${parent}/IMG-20251206223400326.png",
+    "sha256": "9d5c336e0505a16a03b6a71fb11a06ef84f540aa050d4d0805ca2a50e6fe0558",
+    "size": 358049
+  },
+  {
+    "path": "99_System/images/2025_6/00_Inbox/IMG-${parent}/IMG-20251206223452103.png",
+    "sha256": "19f66413ae24b1b77c981412897fa4c58dc6f84b719e6571d00d0d241b2f6cdd",
+    "size": 208308
+  },
+  {
+    "path": "99_System/images/2025_6/00_Inbox/IMG-${parent}/IMG-20251220153725074.png",
+    "sha256": "e8132c9f86d0235aa8aa81c7a06ec14af621563f176c7fde121aa4c9e049de0c",
+    "size": 95088
+  },
+  {
+    "path": "99_System/images/2025_6/00_Inbox/IMG-${parent}/IMG-20251206223519681.png",
+    "sha256": "4be6bac04abfcb6be1905f34ba5f1eba4108559ed6f6fd7141a95dd266b94545",
+    "size": 152541
+  },
+  {
+    "path": "99_System/images/2025_6/00_Inbox/IMG-${parent}/IMG-20251206223416978.png",
+    "sha256": "9ee7301e1b925e3f0e22ecacdbe368ad24101fdc6923c2d530ce30b059bf8555",
+    "size": 453991
+  },
+  {
+    "path": "99_System/images/2025_6/00_Inbox/IMG-${parent}/IMG-20251212082843678.png",
+    "sha256": "9b8882d9f36ad097d41231b6d296c9a621c27d03caf51ae77dc2531161889188",
+    "size": 267758
+  },
+  {
+    "path": "99_System/images/2025_6/00_Inbox/IMG-${parent}/IMG-20251220153725334.png",
+    "sha256": "362b606886e268a902f0ba409daad2b288b7e021a87a14ea588023c754728c48",
+    "size": 60706
+  },
+  {
+    "path": "99_System/images/2025_6/00_Inbox/IMG-${parent}/IMG-20251212064612179.png",
+    "sha256": "f4b999b77a5a562bf814aa5f441a713185d30aa96291553f393ff7c1993e5698",
+    "size": 264380
+  },
+  {
+    "path": "99_System/images/2025_6/00_Inbox/IMG-${parent}/IMG-20251206223616225.png",
+    "sha256": "dcf4d206e0bdae1a53c6902135b011c1089d4f176f1e6343e2f1adf9658497b7",
+    "size": 203567
+  },
+  {
+    "path": "99_System/images/2025_6/00_Inbox/IMG-${parent}/IMG-20251206223431619.png",
+    "sha256": "2205ecceaa8dc90625b5aa69c76064c1b6d5c0bc36fae8786ff713550ba38d54",
+    "size": 331406
+  },
+  {
+    "path": "99_System/images/2025_6/과거-_원본/IMG-${parent}/IMG-20260211171443689.png",
+    "sha256": "5db7b8f313d8d62bd0ca2544289a0ad03e8f7219cf45002610867161bd559cab",
+    "size": 524853
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260704115711304.png",
+    "sha256": "58e693262eb07596bae179f7d0f486d1c5aff568c8da397cc1cf1dab1fd931c7",
+    "size": 294540
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174226009.png",
+    "sha256": "e885d75e568f650187f42ecedcd12c43772d57a1f0ce963286af98a6903bd8a2",
+    "size": 131880
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211164352243.png",
+    "sha256": "dec308a7ea93838cf225aaac2a10935f6168ed5056ed024dcc292a59ba8087eb",
+    "size": 271891
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211164352525.png",
+    "sha256": "e182d8c04cc2c6c2070cf44d49b1b9ac109a66545e810e419f1714dff7d7738c",
+    "size": 65942
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174226425.png",
+    "sha256": "86791ef23fb5423a589cb5e93e1eead7471f0750fcb568ca9b882fd70f9d8036",
+    "size": 67051
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211164352509.png",
+    "sha256": "a6a57e1e41a0a7c1df2286280df899cb8ecb73b5fda798a8e84899d94f554d1e",
+    "size": 69135
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174224801.png",
+    "sha256": "f1ea85db37802c4e0ae01f1f8b184c204c5204906ec23d7984e7ac9be7803b3a",
+    "size": 135941
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260423121634029.png",
+    "sha256": "af1760fc9f0946f1a4a7cc855c923321594490aa4f39da296acf330db60272f5",
+    "size": 1158220
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174226081.png",
+    "sha256": "a4e85ec5a395f18862084d4e3062ec4654ffec07bb5a874c54ce2480b0a2fb07",
+    "size": 99332
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174226056.png",
+    "sha256": "aa48ab18d16065531b00438b6cc87b947ecd0b130a4472b47ab4f673975e0656",
+    "size": 53850
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211164352546.png",
+    "sha256": "05a2edd3bd2b84cb0d06a59583d418555f29c90ce285510691b340d33faee20c",
+    "size": 68247
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174226090.png",
+    "sha256": "cc590aa527b7ca944ebc4df5afb49bc271263294ec922143301d2ad81b9e684a",
+    "size": 221076
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260704115840721.png",
+    "sha256": "9fe1c5e4859da77e42e4683924c15afbb5506edb3e40862639d9b48739c68878",
+    "size": 266546
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260709141100342.png",
+    "sha256": "0b375a85d59c89bb9b96dc260df2e78c06b4e0f49c137beb0d0c9b1688a30a8d",
+    "size": 1298366
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260709145906445.png",
+    "sha256": "21fb906cf55c479ee45b557f0600f16dfdf56aa260d0b3ebb02a197dc9a48382",
+    "size": 1240669
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174226470.png",
+    "sha256": "e02eb47412a9c1ed56c44f7d659372a9b737dc120281c7d4e4457c97b49e7fa8",
+    "size": 81348
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174225635.png",
+    "sha256": "41f6ced97c3cbc50105526e52333e45f29337f07523795e4c2afebf5934036f0",
+    "size": 93123
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174225543.png",
+    "sha256": "47f3b7613ac09a82454f8f4e57cb01c2c13adffadc244d6c8287952a3ba04369",
+    "size": 106650
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260709142254164.png",
+    "sha256": "ecc6dbf51e70af8e740bb834e075a67ca55e550bc5f55d2da2a58f1db201e3f6",
+    "size": 865858
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260704115556701.png",
+    "sha256": "e0a0852a514b96fdc06e296ff25c4713a62d21df31bb2ddfa9fd7f1385527a94",
+    "size": 300050
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260704115538755.png",
+    "sha256": "125010c2681a8e4fd60a54ab226a187dda26f13b55ee0878e0022cdf2a3d8623",
+    "size": 302617
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260709144018129.png",
+    "sha256": "2926f86ed75b5dc7616ff995b2daeb112b11f9fc2adce5cc316cf9c29922ac49",
+    "size": 1249776
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174225961.png",
+    "sha256": "bb8a5fe3c5e4de812ba3a036ab0f01d40977a641c8f70de825d0d530107ee623",
+    "size": 109983
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174225975.png",
+    "sha256": "6f163d02f539436dd1f3e5b13ec0e13d648020a079a098601c4af107d4bfa736",
+    "size": 106190
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211164352575.png",
+    "sha256": "7398e6cd6d358aa2a628cea1430c4feeae2b9adc4075590005e715cdcf65612d",
+    "size": 352249
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174225682.png",
+    "sha256": "fa44b52976be028268e79c1f7f02e1998ed290755d6ed9611b5f06ed33120d2d",
+    "size": 99408
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174225090.png",
+    "sha256": "3c4b09774d957b9e582d6256efb45f15acc7ac0f40cf5e9143711c25b34820b6",
+    "size": 79471
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174225690.png",
+    "sha256": "d598d16b08946f8e93433e9d0affad007e87a4c04981beb1efaf445245a4fc26",
+    "size": 101727
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174226171.png",
+    "sha256": "e79f490880ea7e06e45dc4c95a54506fc6716c826aee30980a451a72acca43e8",
+    "size": 86215
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211164352271.png",
+    "sha256": "de9acd0aac475edefae8c01641d991acbf73519b2d6c9581503a658a3e593eb6",
+    "size": 50332
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174226239.png",
+    "sha256": "0de260a42cf632cc7dc79f128c3ee75ff280c47878ee5485091e2f5038de4cd8",
+    "size": 123061
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174225719.png",
+    "sha256": "b8512008997cde03182664cdb096d2c9230b8c9bd267a0d876ef85cb363035e5",
+    "size": 16929
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174225889.png",
+    "sha256": "0c869eba0044cd6f6bd86119ea3ee7aa8cce9fe810227bdb5ea2b8996b5f18e0",
+    "size": 153752
+  },
+  {
+    "path": "99_System/images/2025_6/02_Inbox/IMG-${parent}/IMG-20260211174226358.png",
+    "sha256": "3ea860ea73c85db596b83956ffba710bd63525e4d2a937f62aa9e016bb3663e9",
+    "size": 66095
+  },
+  {
+    "path": "99_System/images/2025_6/지원서정리/IMG-${parent}/IMG-20251104120619206.png",
+    "sha256": "e737e58454a7557de7a947688ad0f31c0cf2d76cc4b88892970182f90ac5460c",
+    "size": 1137512
+  },
+  {
+    "path": "99_System/images/2025_6/최근/IMG-${parent}/IMG-20260211171443685.png",
+    "sha256": "8314754c559db63696743772041d302cbcdee95cb0cceb053e823204f5b4951b",
+    "size": 160935
+  },
+  {
+    "path": "05_Sources/2026 수제비 정보처리기사 책/ch7 sql응용_2026 정보처리기사 실기 수제비.pdf",
+    "sha256": "91b2ece05d567b90990670895c57b50d6fefc52afe6534c823f7468e4ad2c5f8",
+    "size": 54325199
+  },
+  {
+    "path": "05_Sources/2026 수제비 정보처리기사 책/ch6_2 자바와 파이썬 2026 정보처리기사 실기 수제비.pdf",
+    "sha256": "e043fb334766ef8c907d0597c7032646b57abe88d45fae30967025f3c019884b",
+    "size": 118167929
+  },
+  {
+    "path": "05_Sources/2026 수제비 정보처리기사 책/ch6_1 진수와 C언어_2026 정보처리기사 실기 수제비.pdf",
+    "sha256": "e667d43b5373aef28682bef02554331ae85acd28e9329ee87b77b7f19794edf7",
+    "size": 113805437
+  },
+  {
+    "path": "05_Sources/2026 수제비 정보처리기사 책/ch12 제품 소프트웨어 패키징_2026 정보처리기사 실기 수제비.pdf",
+    "sha256": "b75136d64daae0fb7864a114f8f09acc0fef0d5534c1c8faf955f34fc0b0b04b",
+    "size": 7532512
+  },
+  {
+    "path": "05_Sources/2026 수제비 정보처리기사 책/ch3 데이터입출력구현_2026 정보처리기사 실기 수제비.pdf",
+    "sha256": "75b26396680297a76aa8798b5b934f3f0768870cc05dc63e2bdaffc404ea719d",
+    "size": 39342848
+  },
+  {
+    "path": "05_Sources/2026 수제비 정보처리기사 책/ch11 응용sw기초기술활용_2026 정보처리기사 실기 수제비.pdf",
+    "sha256": "04314c4716ea096eb02a99a135afa1ccd65eb51f333bbb6b80245f9dd1515a6a",
+    "size": 87438663
+  },
+  {
+    "path": "05_Sources/2026 수제비 정보처리기사 책/기출 2026 정보처리기사 실기 수제비.pdf",
+    "sha256": "dc8242a4640811a6d6408fc3f32be9f8c19d09e0609ced3afbfcefccb6aed573",
+    "size": 42202027
+  },
+  {
+    "path": "05_Sources/2026 수제비 정보처리기사 책/ch9 소프트웨어 개발 보안 구축_2026 정보처리기사 실기 수제비.pdf",
+    "sha256": "f9a4056175e45ba1de1b83248af300181c5b1dd77cd6f9bf07cdd1bf4fcbe9bb",
+    "size": 47261178
+  },
+  {
+    "path": "05_Sources/2026 수제비 정보처리기사 책/ch4 통합구현_2026 정보처리기사 실기 수제비.pdf",
+    "sha256": "af9cc3b9cdf89c6fd16f843b2767238812a08e3a954a439e9c943fcbeef83eb2",
+    "size": 13067263
+  },
+  {
+    "path": "05_Sources/2026 수제비 정보처리기사 책/ch2 화면설계_2026 정보처리기사 실기 수제비.pdf",
+    "sha256": "6adb4a250b6e76bcd4231ea153bca9d2bb8cbf823ab7d201f5274411de4f278a",
+    "size": 22715170
+  },
+  {
+    "path": "05_Sources/2026 수제비 정보처리기사 책/ch5 인터페이스 구현 _2026 정보처리기사 실기 수제비.pdf",
+    "sha256": "00440234250fab8ba307d181b8604681e9d7763a08e065da325c16d51e36fa85",
+    "size": 8678303
+  },
+  {
+    "path": "05_Sources/2026 수제비 정보처리기사 책/ch1 요구사항 확인_2026 정보처리기사 실기 수제비.pdf",
+    "sha256": "a86176cabe5cca312b5304cbe68643627de689ca3a765d961198d35452ac5a60",
+    "size": 36332126
+  },
+  {
+    "path": "05_Sources/2026 수제비 정보처리기사 책/ch8 개발환경구축_2026 정보처리기사 실기 수제비.pdf",
+    "sha256": "3d5dad703dc1e30a61be903f2b2a1041b6e16f9eec79ce843356a823aa8cb6dd",
+    "size": 19363736
+  },
+  {
+    "path": "05_Sources/2026 수제비 정보처리기사 책/ch10 애플리케이션 테스트 관리_2026 정보처리기사 실기 수제비.pdf",
+    "sha256": "ac28ee3502094fe1cb9b394d8b4c194982055daafb605def81314b7a1fc9a00d",
+    "size": 38051885
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 자소서 날것(폐기).md",
+    "sha256": "4d44a1ce581d70008d5f664245d499442a0893e4af7cec3f5a35b0ca98738783",
+    "size": 62749
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 자소서 정제.md",
+    "sha256": "2c4a268e67c27acc13155b1cc4414d4e6533c0863ce2c0464a41329817dc7023",
+    "size": 18521
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/무제.md",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 면접.md",
+    "sha256": "1f75058c26509fbb220bc2ee11382888dafb4536eb4550c520cab211870435d1",
+    "size": 3773
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 비공식 팁.md",
+    "sha256": "1ec5e74912574aa7498434abc5a4c07b31d9125df290e7f76562d5cb0527b0f9",
+    "size": 1224
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/졸프계획.md",
+    "sha256": "b78da1307bd19b44f5825b91218c95f2eac8a05d00b9838fac7ebd9ae89875ae",
+    "size": 5866
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/학부연구생면접대비용으로 여태공부한것.md",
+    "sha256": "a806e122673e9224d7db3e7095179a18f6bd8b26b34343ac2d143ea9c9fc249a",
+    "size": 1360
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/내 상황정리.md",
+    "sha256": "eb194a04136548e1d1cd8a882bfd5a6bef89a7ed29a91f308a04079db1f75f2a",
+    "size": 10699
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 자소서 정제최종.md",
+    "sha256": "f15869974f2b1c68477185c0c7f222c3e7f293efcb480537b6b8c08cf1af6ff1",
+    "size": 13324
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피준비-알고리즘.md",
+    "sha256": "202674a73d796e141be36d3dc44917ca17606a7273487b10cae0d10a655e9ca7",
+    "size": 7643
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/지원서 뽑아먹을 요소 정리.md",
+    "sha256": "8671b8f523b48290c911abbcc59205f509d2d5c50ea5ae5e979a14b9b523d217",
+    "size": 14088
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 계획.md",
+    "sha256": "564febcea73f65984b1bf578999983d6a7728e4efb61402f04f93932edaa22f7",
+    "size": 6714
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 공식자료 정리(홈페이지, 모집설명회).md",
+    "sha256": "9f20c3c29fc551f6848aa9dba1e614d9eb02fa9b86e8793f4d4db61ef397e7f1",
+    "size": 11957
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 자소서 날것.md",
+    "sha256": "40f65af0966fd10ed1d565174233024f01ff31653a25b6011a23cbb5cd29caa7",
+    "size": 14603
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 자소서 팁.md",
+    "sha256": "3e66cb9a6a69f74949b8f37daf98a7aba745d27e95984856e2dab870e57376ba",
+    "size": 48910
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/내상황정리, 고민정리.md",
+    "sha256": "9d8aef899290012a193ecd3176e2df9e44867be9d39e735338d9d4132397deb7",
+    "size": 6806
+  },
+  {
+    "path": "06_Output/싸피지원서정리(정리하고 삭제 예정/졸프 문제와 해결.md",
+    "sha256": "a31e82dfa43058218bf08e7c65f1294cf60e470e7318283952989119fc1b5e45",
+    "size": 8327
+  },
+  {
+    "path": "06_Output/취업-회사/웅진 컴퍼스용 자소서 뽑을 내용.md",
+    "sha256": "0a2ed803c71bfb78e608d7f205841170de00227c4dee458c6e7408932dd50d5c",
+    "size": 18131
+  },
+  {
+    "path": "06_Output/취업-회사/웅진컴퍼스용 지원서.md",
+    "sha256": "2fc87e9a12faa1c8177aafab2e1a806fd6e6b168eb7284394033fe40200b3b7f",
+    "size": 3022
+  },
+  {
+    "path": "06_Output/취업-회사/웅진컴퍼스.md",
+    "sha256": "6535631ba81a73ac1ae8a7b91e3cd89f00a3faea2f453841bf66eb43034145e4",
+    "size": 2108
+  },
+  {
+    "path": "06_Output/취업-회사/회사고르는 기준(실전.md",
+    "sha256": "6d6e99cb7597715f7bdb2682d6c37f387773c41875f19bc569b5bf203f769e3f",
+    "size": 8941
+  },
+  {
+    "path": "06_Output/취업-회사/회사고르는 기준.md",
+    "sha256": "eecec5b3943d8c1472ce3c66359d64850b0d55e29511e1db5d2dd592036fc7ee",
+    "size": 13776
+  },
+  {
+    "path": "06_Output/취업-회사/지원서 작성전 경험 정리.md",
+    "sha256": "1961a72755f7ed9fb5ae0b9f6c1eec5d5f8b20b97731d5e7d6d2fa229e500350",
+    "size": 25133
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/ERD.md",
+    "sha256": "cf3adb1ac36fee751be287c62fbedc5566eb1f00f90123443312f019468a4582",
+    "size": 5359
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/과거 계획.md",
+    "sha256": "6eefaee89d91454bcfa27d3eeb4b3c92df4689f370a5ab036f89cfa95af0b985",
+    "size": 12273
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/DormMate 데이터 모델 (MVP 초안).md",
+    "sha256": "8c3699fe21464b20276c8a083257c67a460a0e83f0563136abf484857dce8e5d",
+    "size": 21914
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/졸프에서 배운것.md",
+    "sha256": "e24551bfef2c4c48db5f856db5747ce846dfc66730416b2933a6e82b662fd894",
+    "size": 1882
+  },
+  {
+    "path": "06_Output/취업-회사/회사지원서정리/지원서에 뽑아먹을 요소.md",
+    "sha256": "01c9ae481905628990501c29b39d732b9c4ff4fa7f8669f0e8a4169079506161",
+    "size": 3684
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/과거-_원본/원본_mvp계획.md",
+    "sha256": "f676c7f40de9a44037490fe40cca244b40240c8bf05207a735e4accd84e5cc69",
+    "size": 15260
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/과거-_원본/원본_{S} 기숙사 정보와 내상황.md",
+    "sha256": "539827a83c7de81da9c63325a0fe40690c37023d2393345ef0b6f901f95a2186",
+    "size": 2369
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/과거-_원본/과거 {S} 졸프 기능정리 10_11이전.md",
+    "sha256": "172ebd617d2f6bb3fe9633c6731aa394d9ac0195ef73d125b860ba234c4c91e6",
+    "size": 7858
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/과거-_원본/과거 {S} 졸프 계획.md",
+    "sha256": "40dba6d7a4d4d31ee4ee208222ec83416b69a481e2742571b2d073ca7c96e43e",
+    "size": 43777
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/과거-_원본/원본_그러나 약간의 누락이있는.md",
+    "sha256": "af5faeda837bc0d9fdfbe7870b0730473ec4cd36f2de5479fe71555c8dfa35f4",
+    "size": 28103
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/과거-_원본/DormMate 모듈별 정책 및 기능 정리본 (v1.0).md",
+    "sha256": "f4d46aafae0a65890a766cc61b26528c8beed7afa648997fc8cd769e433f766f",
+    "size": 13128
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/과거-_원본/프롬프트.md",
+    "sha256": "4563cf12b732a0a022dbb9207f59deb834680459d6314277640cfea7d337cc19",
+    "size": 33797
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/과거-_원본/졸프mvp_최종.md",
+    "sha256": "fa643daf6aa1d63f0317e5bfabb8ba51ec2b03b819a40f07efc98e89de2e925e",
+    "size": 27999
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/과거-_원본/프젝 기술문서(AI).md",
+    "sha256": "5803bf5b0b9d444a9990c782562e8dbd66e180a72cace6aaab24960ee5e10344",
+    "size": 57728
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/과거-_원본/과거 {S} 졸프_6주계획,DB.md",
+    "sha256": "5e2f4995ff9a41a8203cddc918a48df5b1250a765e4c5a0cece6413007b6f87f",
+    "size": 3991
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/과거-_원본/원본_{S} 졸프_한파일로 모든기능 최종 정리.md",
+    "sha256": "e8e89dc1d8d902bf6c4a9b294c30a6323dfc32f5f0c5933fec9e8feded1a7b60",
+    "size": 21501
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/과거-_원본/과거 {S} 졸프개발할때.md",
+    "sha256": "a85ba466aee51d1f8123e0797eaedc0243f3db02dce830c0cfb3bf5dba7a3b4c",
+    "size": 10106
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/최근/냉장고 시나리오 정리(UI).md",
+    "sha256": "03d6bc4ab2bba2d8aa7f9a7d4c6d8f27904e4bef83962a72142253169544bade",
+    "size": 19350
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/최근/해야할것.md",
+    "sha256": "d228f39e863ea54ca232d79d90b75802ad6354d5d3c985362f6420a6c2d90f33",
+    "size": 13151
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/최근/냉장고 이후 다른기능 시나리오.md",
+    "sha256": "97c7107a2f7d5078f45e679d22a5813fc59cd215e707f16c990b48f3e2b81c4c",
+    "size": 8200
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/최근/플로우2.md",
+    "sha256": "cf468331afedae73ddcb9cecbafec03ff81d2021b2cfabb3336df90a3a8cd143",
+    "size": 18922
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/최근/프롬프트 계획.md",
+    "sha256": "1979ae2307109b1776c00a3ce141c4cda817a7ee11f244c80d79aee0a522c5d5",
+    "size": 13529
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/최근/개요와 나의상황, 모든기능.md",
+    "sha256": "aa39cfb7bb827a2ce054302c30e141c39347f69682476614a7005ff133f14f5a",
+    "size": 23134
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/최근/졸프 진행.md",
+    "sha256": "0059c13cd9c90f9662b50d842c7c84633461c3f87c8e470e2bac13c896935836",
+    "size": 13148
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/최근/DormMate 프로젝트 컨텍스트 문서.md",
+    "sha256": "b3017154d67940e12043309fa1d0be8b9e37316ef25573fbb97015e36f7b6d78",
+    "size": 36181
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/최근/MVP DB.md",
+    "sha256": "5e5b54a9f62e27c6f50738146555b0f4527917834455a628c6bb372bf9f284cc",
+    "size": 28714
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/최근/알림 목록및 정책.md",
+    "sha256": "7e362b9153e95dcab62f183616c61b23044c2cb995d854e1ea2b084162492496",
+    "size": 12763
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/최근/서비스 정의.md",
+    "sha256": "4eaac9f143ab83b9a2af58332bad0a5a80f59d54eebeff4297346dc8edfeda9e",
+    "size": 7575
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/최근/계획.md",
+    "sha256": "e344a9aa7f5f725f7add9c08c260c964d4faadc631c1fc51363b11584ddab25b",
+    "size": 21718
+  },
+  {
+    "path": "06_Output/졸프(정리하고 삭제예정/최근/최종할것.md",
+    "sha256": "4893d3e69c6506f53e31a08eb9aa7a1b18aaf705ad029b36863b45611245204f",
+    "size": 13177
+  },
+  {
+    "path": "07_Archive/학교_db/데이터베이스 예상출제문제.md",
+    "sha256": "710b893df26fdca8b446354f42fb31940def665a00d52ed329b3188e9770800b",
+    "size": 43589
+  },
+  {
+    "path": "07_Archive/학교_db/데이터베이스 시험 목차.md",
+    "sha256": "f331bfb684cf7588fe9b1f4633f256f1825dd27844338f5e97e128646982d015",
+    "size": 2664
+  },
+  {
+    "path": "07_Archive/학교_db/데이터베이스 예상출제문제_중요도높음.md",
+    "sha256": "32df0ad649a5c14914f2e440c79eebb0837aa0e2363c568d87f59e5d4a2bbd84",
+    "size": 29908
+  },
+  {
+    "path": "07_Archive/이산구조론/중간답.md",
+    "sha256": "6bd0869b82fb82f65c08c72bd966fe5db6f35f953331dd536f726a01a553bf5d",
+    "size": 312
+  },
+  {
+    "path": "07_Archive/이산구조론/과제 답.md",
+    "sha256": "82c58d8642b2351706f5a5c8cd6837811fedcac945a6140ddca970c7464844f4",
+    "size": 966
+  },
+  {
+    "path": "07_Archive/이산구조론/과제.md",
+    "sha256": "6e4f8e494ffb6a7841eba419259efd4ed3a4f26770b0be0ae037883e99181fdb",
+    "size": 2585
+  },
+  {
+    "path": "07_Archive/이산구조론/중간.md",
+    "sha256": "465593e8e0c03d17d8a7ac02b381a02339f998f8c4a70e882db6c50f927f16dc",
+    "size": 1561
+  },
+  {
+    "path": "07_Archive/핵심데이터 모델링/흐름요ㅛ약2.md",
+    "sha256": "1da1f42ea7ff9529be566368928163da0c219442519da7c0a81e4fa9ed09e792",
+    "size": 2390
+  },
+  {
+    "path": "07_Archive/핵심데이터 모델링/more.md",
+    "sha256": "e0b682f913a43cfcd181a93c94a1ed1a15e4963179738c9f112496e280e5f7a7",
+    "size": 10566
+  },
+  {
+    "path": "07_Archive/핵심데이터 모델링/db_ dbms_.md",
+    "sha256": "280059d161f970a6e87977d57f6d764bdeeba947184dac53d29c9e154abe6588",
+    "size": 938
+  },
+  {
+    "path": "07_Archive/핵심데이터 모델링/전체흐름정리.md",
+    "sha256": "5d8d6196eae83fbf25be835c06ca21a7166b1482e2471f77ba97823a5a9690a4",
+    "size": 10726
+  },
+  {
+    "path": "07_Archive/핵심데이터 모델링/chat gpt rmis function.md",
+    "sha256": "ee5413f48416fe2bf5d46fba3a3e112a71f284700985a02aaf11423d8c1ebe2d",
+    "size": 8637
+  },
+  {
+    "path": "07_Archive/핵심데이터 모델링/index.md",
+    "sha256": "c0648c150da3e71dfcfaffac15e1383d5c2a4fea33ea6ad5bdba982b1fd29db2",
+    "size": 3349
+  },
+  {
+    "path": "07_Archive/핵심데이터 모델링/흐름 요약.md",
+    "sha256": "b4715abef1e257c84f65da79e432263fcd61491909b21927de08154eefa852e1",
+    "size": 2670
+  },
+  {
+    "path": "07_Archive/핵심데이터 모델링/chatgpt er,rm,rdm차이.md",
+    "sha256": "6654e2b0b5fd52cdf3360fc2f47fd43c5ab69da44ea5468bddf5e7476f395237",
+    "size": 277
+  },
+  {
+    "path": "07_Archive/운영체제/세션.md",
+    "sha256": "95f7b2d36e1fb4d44e50bffcf2eed43533378cea0f53091bfa021ede21fb0213",
+    "size": 596
+  },
+  {
+    "path": "07_Archive/운영체제/운영체제의 큰 그림.md",
+    "sha256": "b215b8e27a9d390b133ce082ba49d7e29d504ac2533f033c8d54f85193c3ad2a",
+    "size": 1742
+  },
+  {
+    "path": "07_Archive/운영체제/운영체제를 알아야 하는 이유.md",
+    "sha256": "73e21e1a61a2fc2950dc3a709ed252d0757f6385dbf9ebe3a5530cca57b2aa9e",
+    "size": 3033
+  },
+  {
+    "path": "07_Archive/운영체제/터미널.md",
+    "sha256": "2502100677dc18bc8f6d3f1603c182f5b2cc150fb1573baa1ca577b81b8436cf",
+    "size": 734
+  },
+  {
+    "path": "07_Archive/학교_네트워크프로그래밍/중간고사.md",
+    "sha256": "502530ae218a68c24c3d283088963bd0a63138217425e0503fa0ee64e8de07ca",
+    "size": 16188
+  },
+  {
+    "path": "07_Archive/학교_네트워크프로그래밍/리눅스에서 socket(AF_INET, SOCK_STREAM, 0) 호출 시 내부 동작 분석 보고서.md",
+    "sha256": "00f10c56a069c852f956c8a46cf0942c534413a38f71eca1af026b107dc8ab8d",
+    "size": 5440
+  },
+  {
+    "path": "07_Archive/학교_네트워크프로그래밍/과제.md",
+    "sha256": "4b81a61b03b49bdbe366408318515ab6578ce75aca2df965df6a784de876c733",
+    "size": 27656
+  },
+  {
+    "path": "07_Archive/학교_네트워크프로그래밍/중간.md",
+    "sha256": "a5f8e3348f7220945d0159351a370b3b16b9fb228dbdcc2bcf7148078c5e4211",
+    "size": 27778
+  },
+  {
+    "path": "07_Archive/자바의 정석/2.variable",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "size": 1
+  },
+  {
+    "path": "07_Archive/자바의 정석/11.Collections Framework.md",
+    "sha256": "f9d17196b4d2590127a2a3d187e29beb76474ef66ebbc45e928e5296defe3eaf",
+    "size": 2657
+  },
+  {
+    "path": "07_Archive/혼자서공부하는c언어/챕터 1,2,3,4(p628).md",
+    "sha256": "79a623767b08de66cb1aa36ba5f5f9cf71b0d8e4abee7a7d6a4b0b90375f2113",
+    "size": 2335
+  },
+  {
+    "path": "07_Archive/혼자서공부하는c언어/일단표준라이브러리함수정리.md",
+    "sha256": "2591f25b6cae06f0de94189244f392e54a0c5d4794f5346268020f848a947efa",
+    "size": 2106
+  },
+  {
+    "path": "07_Archive/인프런_자바와 스프링 부트로 생애 최초 서버만들기/무제 복사.md",
+    "sha256": "6366ba01f6c38e86846fc5b1477032b44508fd2c4c66d41afa5a735e47463ad5",
+    "size": 6802
+  },
+  {
+    "path": "07_Archive/인프런_자바와 스프링 부트로 생애 최초 서버만들기/자바와 스프링 부트로 생애 최초 서버만들기.md",
+    "sha256": "84ac9d264155630f2b96272c142f7a3901e83e5c59f94e75598203960903d7f8",
+    "size": 86936
+  },
+  {
+    "path": "07_Archive/인프런_자바와 스프링 부트로 생애 최초 서버만들기/요약) 자바와 스프링 부트로 생애 최초 서버만들기.md",
+    "sha256": "ccbe7832021bed4bd5498c241e402e42fd65f233b655c48bbe90b84ee7c71c09",
+    "size": 4254
+  },
+  {
+    "path": "07_Archive/computer(school)/과제 문제.md",
+    "sha256": "59e5bd9702154f57774138441ceace760113102e21e7b9679bfd4d5c4a43a70e",
+    "size": 6229
+  },
+  {
+    "path": "07_Archive/computer(school)/1장 암기할것.md",
+    "sha256": "a484a5858d25b8ee5ed8def41dc2807d08183abb06ef967a4f044cf6229a91cc",
+    "size": 2615
+  },
+  {
+    "path": "07_Archive/computer(school)/과제 토대로 개념.md",
+    "sha256": "c6d5780bc891cffe3c793e95166ae27f6d1ae67fe1c1edbc5b29f01a19cc611e",
+    "size": 3329
+  },
+  {
+    "path": "07_Archive/컴퓨터 네트워크/skt를 해킹한 악성코드(백엔드도 보안알아야한다).md",
+    "sha256": "8b89ff527a6e2dab740e5a64bcf3d5a1024b3a8fe5e79255dd65ef032d6cb7f4",
+    "size": 12879
+  },
+  {
+    "path": "07_Archive/컴퓨터 네트워크/국내 BPO 기업인 KS한국고용정보에서 대규모 개인정보 유출 사고.md",
+    "sha256": "8081374a5c1c6a8e66c4e99beef7398c54babcaf9815474680c856898aa01103",
+    "size": 400
+  },
+  {
+    "path": "07_Archive/computer(youtube)/Screenshot 2.png",
+    "sha256": "893e681bcf36e7bb9edc1e1532249cc82b524256be84a497879c0ad4852dd74d",
+    "size": 118243
+  },
+  {
+    "path": "07_Archive/computer(youtube)/Screenshot 1.png",
+    "sha256": "d455f33bdce3636ab7046edc5a3ec9064dab7ffc0ccee8cbcae410c5cf2c0988",
+    "size": 130556
+  },
+  {
+    "path": "07_Archive/computer(youtube)/변위주소지정방식.md",
+    "sha256": "1eef3244f7c665f34e913e544d0bed947911ae5032d9585f88da39e988c7c1a6",
+    "size": 1414
+  },
+  {
+    "path": "07_Archive/digitaldesign/샘플링과_양자화.md",
+    "sha256": "6fdd6f756d4d7e79b7890c0153848baa683406a538a8e9f9103fefe508bc66b7",
+    "size": 1474
+  },
+  {
+    "path": "07_Archive/digitaldesign/0장_서문.md",
+    "sha256": "a75f571e8d7254c74fc0ea842fcb6f00807a9ae946af96737e343860852b8eb9",
+    "size": 690
+  },
+  {
+    "path": "07_Archive/digitaldesign/1장_디지털시스템과_2진수.md",
+    "sha256": "e80128e711b0bad2701749f12bb2ee049da8a8feadba8fff6ea62964b720d051",
+    "size": 4273
+  },
+  {
+    "path": "07_Archive/digitaldesign/물리적처리기술.md",
+    "sha256": "54e6bd443e63380aaf1244a85f87b3e1666c4c28ea57aa5a9e31b99e413e6dd9",
+    "size": 346
+  },
+  {
+    "path": "07_Archive/JavaAlgorithmInterview/자바 알고리즘 인터뷰.md",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  },
+  {
+    "path": "07_Archive/JavaAlgorithmInterview/1_ready.md",
+    "sha256": "3ccbcf3fb2609805f90c9b7fc3d2828ca17872ba924fa75a0cceee12df68c257",
+    "size": 1351
+  },
+  {
+    "path": "07_Archive/JavaAlgorithmInterview/8_Linked_List.md",
+    "sha256": "a0aa4946fd20fbc3ff05b77a7b358f86d170150d3376b378ddb57e1e59a102c7",
+    "size": 738
+  },
+  {
+    "path": "07_Archive/JavaAlgorithmInterview/메서드참조 (점 4개).md",
+    "sha256": "d8e589cc60f95a1d06ed81a25cd1ba4ee5e8ae1280bc1bed5a42bf6eaa6f44d2",
+    "size": 1329
+  },
+  {
+    "path": "07_Archive/JavaAlgorithmInterview/암기할 메서드.md",
+    "sha256": "0e3bd46fe8a26cf2b57400b457bcdf54764296e0ed43bf73387d86251d106d87",
+    "size": 1065
+  },
+  {
+    "path": "07_Archive/JavaAlgorithmInterview/3_Kotlin.md",
+    "sha256": "5f23fdfadbf6aad97a0c46bee898ac4e660f893b037c92a8cfbad7b2a82c2a3c",
+    "size": 2543
+  },
+  {
+    "path": "07_Archive/JavaAlgorithmInterview/stream.md",
+    "sha256": "1867e40fea7446a7b9128c68b50f656ba4f2d522c9acf892fb5b753f35d51dd9",
+    "size": 3099
+  },
+  {
+    "path": "07_Archive/JavaAlgorithmInterview/컬렉션프레임워크.md",
+    "sha256": "6aa7e84bffbc36e73573f40b4cc7a4486dcc50b603711bfac738ebf5e6d173cb",
+    "size": 442
+  },
+  {
+    "path": "07_Archive/JavaAlgorithmInterview/4_Data_Type.md",
+    "sha256": "c618582378ca2813a700a1978bf7d36b6570e11a6b5dcd88c61e445c25444335",
+    "size": 2469
+  },
+  {
+    "path": "07_Archive/JavaAlgorithmInterview/2_java.md",
+    "sha256": "e6592dea7d111933960ddf49a116fecc7b9eaae9bb7b9ab1fd6a78c80fedf2a9",
+    "size": 5350
+  },
+  {
+    "path": "07_Archive/운영체제/운영체제(학교)/5장 과제.md",
+    "sha256": "e375d8bc28c1821e68252e9e26c98f2d955dc3302988fa3f4ab79eec4e731808",
+    "size": 888
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/vs.md",
+    "sha256": "29b0453b8eca31ff838c4099e47c73c1ca4fa9a59ff6a40cdf7011f9e5db4fa7",
+    "size": 307
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/Vector_class.md",
+    "sha256": "847d61ebc5ad9dcb5948a30c4f3acafe44fe7a9dc3e710aa4631f1a3a95610ea",
+    "size": 37
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/LinkedHashSet_class.md",
+    "sha256": "3ec27280354c8583d62b11dde896aef0ccc1a894500d51a28772e98c32943d16",
+    "size": 5
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/ArrayList_class.md",
+    "sha256": "f00bf6696f38392c2d761c127e2eda4edf0dbaae1e0b4f8b3e46cee0bb70b998",
+    "size": 209
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/Iterator_class.md",
+    "sha256": "97d95045ec4808f51ad5558f36b06c6e697bc6177afe1ac77d580ea0fd2c4252",
+    "size": 67
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/LinkedHashMap_class.md",
+    "sha256": "868ab02dc2132d592b6ca6875dfcf889078cd6aeb4ae6641d815c80d29a06622",
+    "size": 4
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/Stack_class.md",
+    "sha256": "e6a700959c97692faf2a5f385e5cb3bddacee87a64c751fba8ed53bebd8ccd8a",
+    "size": 429
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/ListIterator_class.md",
+    "sha256": "63f526e352c3196bf39568fbee5765be615b1bdfca729b32f198434070d7bd9a",
+    "size": 47
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/Deque_interface.md",
+    "sha256": "72c7f10b24ba19c64bd67ed90334dfca9f6a6fb74ef71163f7b6376dbc6b5611",
+    "size": 230
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/how.md",
+    "sha256": "2cbc6ae8c8c01535f4d7da520dad25ac33af417108362186263a64bbd2798d84",
+    "size": 668
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/Map_interface.md",
+    "sha256": "9977bb13b8d994839c3ec47d3d47e8f8c5070ec361987171da4926f1193292a9",
+    "size": 114
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/Hashset_class.md",
+    "sha256": "44e0a83539e6a5a3de52eac864edad72538cee065c4f337701ec747de112496b",
+    "size": 52
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/컬렉션프레임워ㅎ.md",
+    "sha256": "06a64dcfd9535b1cae70875c131069ce8cfed2dab47c898674b904a7672a3633",
+    "size": 6302
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/TreeSet_class.md",
+    "sha256": "85c051f0a7215ca78732a339371f653b6e0d7103b2d616b9e053ae4a9d514eae",
+    "size": 4
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/TreeMap_class.md",
+    "sha256": "868ab02dc2132d592b6ca6875dfcf889078cd6aeb4ae6641d815c80d29a06622",
+    "size": 4
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/List_interface.md",
+    "sha256": "e72cf60429f4ca11b371bdaa3324bef2a06cf9cc5531d85c2267aed90ddf0bf2",
+    "size": 187
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/Queue_interface.md",
+    "sha256": "9483413ea8603541fd90087862ad238ae67c8c231939a92877ffa96c8d72dcc5",
+    "size": 515
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/11flow.md",
+    "sha256": "e87eedbc5ca2623aef0964fef146a8434b3486195dd68a186798ff88bc5e7309",
+    "size": 2057
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/HashMap_class.md",
+    "sha256": "818dcbc6a76da265d687e9f1cae65dfb11c3156da718ccd93ee3670ec28d3da6",
+    "size": 193
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/Set_interface.md",
+    "sha256": "05fdec0548519ea1a8c87584a91a85a8d44541dd366f0d8d78f633f53b27ecc1",
+    "size": 94
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/Properties_class.md",
+    "sha256": "2a84f6a0ee178d6b902d7d60b468e38fcdd41e8072b09be20ee339d017186bc3",
+    "size": 5
+  },
+  {
+    "path": "07_Archive/자바의 정석/컬렉션프레임워크/LinkedList_class.md",
+    "sha256": "435c0cc16e538bc2f3b6863a5e77e7c970e15b1d0a32af001f286d43ce30b8cd",
+    "size": 285
+  },
+  {
+    "path": "07_Archive/computer(school)/C(학교)/시험대비.md",
+    "sha256": "439a88d14c853753bb5edc9d2e6a1bc8ca94154a5297d3c8b13c9d0d8c649078",
+    "size": 9684
+  },
+  {
+    "path": "07_Archive/computer(school)/C(학교)/2주차.md",
+    "sha256": "a65204eb5ca29ee09921ebf857fe7f42047798661e3c18581a007ed4e1a9c3b4",
+    "size": 663
+  },
+  {
+    "path": "07_Archive/computer(school)/C(학교)/시험대비 챗지피티와의 대화.md",
+    "sha256": "22fe04f2aca472817212607646a31f5d003fb8830373b4712e830b21d57ac5a2",
+    "size": 633
+  },
+  {
+    "path": "07_Archive/computer(school)/C(학교)/C와 자바 차이점.md",
+    "sha256": "6f8c47c566848c2dd7d28ddfc3bab61fd7f16ec8869ed7363b2de7d4d5e6e6da",
+    "size": 3752
+  },
+  {
+    "path": "07_Archive/computer(school)/C(학교)/포인터.md",
+    "sha256": "72b8b10faed6136ca0252aa8f3faac4553e67599a6a24dacf9c6d6f01d01322e",
+    "size": 3168
+  },
+  {
+    "path": "07_Archive/computer(school)/C(학교)/시험대비2.md",
+    "sha256": "613765b2f236eee4d3b6b64aba82c4a92ccbccce45711adc117be5b06c42afc5",
+    "size": 6931
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/명령어의 구조(챗 정리).md",
+    "sha256": "606b1f1b9409d025872a84c38acc93fed480b273ad1b7eb094b47373fe7bb18d",
+    "size": 6134
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/레지스터.md",
+    "sha256": "4b389c70d5df7089e75877932deed4767c72fb82bc903bd9d84664da8ed81522",
+    "size": 3821
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/anw.md",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/0과 1로 숫자를 표현하는 방법.md",
+    "sha256": "bf61f1d36c2bbe0ce43b35c9b3970167969b988d21508eec404196e79aecfb13",
+    "size": 1691
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/ALU와 제어장치.md",
+    "sha256": "89903388eee144b38d1eaa435b4c9af08073c7ba61f32182748add3d36ddf13b",
+    "size": 8827
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/명령어의 구조.md",
+    "sha256": "770ce8b8d4b432b8c930c3992eb2992bdee93086d8fd867f8003bb87b7915a31",
+    "size": 6521
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/프로그램_실행과정(레지스터중점).md",
+    "sha256": "d6ba5b9935ce6c553a87f919e7df476cb080fd981fdbf4835312f558c85e6f26",
+    "size": 1671
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/빠른 CPU를 위한 설계 기법.md",
+    "sha256": "075f67d438aa22a2d35103bee13a6fa9d9a2eae97ed09593f5e7ab978b6630ae",
+    "size": 4747
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/메모리의 주소 공간.md",
+    "sha256": "42715e8938445aec8deed33156f0f927470ce2756567b5f007dccee28337404e",
+    "size": 2252
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/0과 1로 문자를 표현하는 방법.md",
+    "sha256": "493be9fe588a7fbe3be5efc0af17e58ef04a11820877bcb581fca4efe4857fa2",
+    "size": 6903
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/명령어 사이클과 인터럽트.md",
+    "sha256": "dcfdc880e383ee8eac47014a479179bd8157e2b25a5988598b043d17af20fffa",
+    "size": 6923
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/소스코드와 명령어.md",
+    "sha256": "a5d8243f32d1094db509914303e1b973c865c7c47388e3fbd62eb10219baa9ce",
+    "size": 1948
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/레지스터(챗지피티)_강민철추가자료.md",
+    "sha256": "3f40ffcd2014588a80e90646ea3f84dbc720ce5a1f0eec7648ae697e6865d583",
+    "size": 9427
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/자료구조.md",
+    "sha256": "26f81772bcc3e767d2697f5da4dd3787d7bf08e68f8ea508b27fc8ccf484f6db",
+    "size": 113
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/저장장치계층구조와 캐시메모리.md",
+    "sha256": "be88bf0371fa574f250aeb87e4fe7da03218a1a1f5cb3e2ba6eec6abd03595ca",
+    "size": 1506
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/0과 1로 문자를 표현하는 법(정리).md",
+    "sha256": "8a985751390bb1e1df368a2028e268e82bfe2cad5036fe808ac9d2b817ce23d4",
+    "size": 4990
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/0과 1로 숫자를 표현하는 법(정리).md",
+    "sha256": "195246cd1e902e45efe783a6992fd48384638c4ca3cad08c735a3cb33c048cd6",
+    "size": 1900
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+    "sha256": "b3a1b3a9d3b41d43cea57de099ef191690e0dfbdd8c3882363d94e22a02e3036",
+    "size": 5949
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+    "sha256": "f5976a1a8a315bee000cece2a1acf6477b1536f0641336e5da0e7f37beaa2a2c",
+    "size": 2802
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/명령어 집합 구조, CISC와 RISC.md",
+    "sha256": "318530166492044f8df4c280a3cea67122a9e5faee2c6cfe8bd3a12e19776627",
+    "size": 5125
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/RAM의 특성과 종류.md",
+    "sha256": "9915fc199e1acd9d58851720f53bba0d663bc3909db02ff1ca1ae9cf200f0ae3",
+    "size": 4185
+  },
+  {
+    "path": "07_Archive/computer(youtube)/allnote/C언어의 컴파일 과정.md",
+    "sha256": "95ab40e58f72921ffe39fde4629ee1d2633402e11559a78a92bf853b02fd16e5",
+    "size": 2830
+  },
+  {
+    "path": "07_Archive/computer(youtube)/picture/2.39.59.png",
+    "sha256": "db97a756fa9687b6bc353dbf0666defb2034c97fe97257bfdfbd7b17eec83845",
+    "size": 147507
+  },
+  {
+    "path": "07_Archive/computer(youtube)/picture/8.30.21.png",
+    "sha256": "aa64b03181573782e1da9e757d63752746ff099419bcab861ede7c54573600cd",
+    "size": 58286
+  },
+  {
+    "path": "07_Archive/computer(youtube)/picture/8.29.58.png",
+    "sha256": "a2901caa0f467aae595450a523a4b156b7fae16c0264c30bfe043ee4084b0696",
+    "size": 56752
+  },
+  {
+    "path": "07_Archive/computer(youtube)/picture/Screenshot 1.png",
+    "sha256": "77254102c598de95aac3379a93145c71fa07b51a1c669bdc62ffffacb9601712",
+    "size": 123874
+  },
+  {
+    "path": "07_Archive/computer(youtube)/picture/3.22.02.png",
+    "sha256": "35ac6b06053dd5fd33dbd4b02447d45f2c1e0f4a5d5dae95acfdf54a2596e784",
+    "size": 192623
+  },
+  {
+    "path": "07_Archive/computer(youtube)/picture/8.29.33.png",
+    "sha256": "6dea509c9bd33c7ccfef768e8fa6c71eb5b17668b69cacf6e2e50ecd3a89793b",
+    "size": 59168
+  }
+]
