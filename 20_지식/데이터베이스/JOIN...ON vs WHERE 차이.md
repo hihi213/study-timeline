@@ -3,15 +3,21 @@ type: 생각조각
 status: inbox
 source: 
 creation_date: 2025-09-16
+original_title: "JOIN...ON vs WHERE 차이"
+original_path: "02_Inbox/JOIN...ON vs WHERE 차이.md"
+moved_to: "20_지식/데이터베이스/JOIN...ON vs WHERE 차이.md"
+original_paths:
+  - "02_Inbox/JOIN...ON vs WHERE 차이 1.md"
+  - "02_Inbox/JOIN...ON vs WHERE 차이.md"
 ---
 
 ## 📜 원본 맥락
-![](join%28SQL%2C%20JPQL%29.md#^srw7kc) ^0vjh51
+![](join(SQL,%20JPQL).md#^srw7kc) ^0vjh51
 
 ---
 ## 정리
 
-- `FROM`과 `JOIN`(+`ON`)을 거쳐 하나의 거대한 가상 테이블(임시 결과물)이 만들어지고, 
+- `FROM`과 `JOIN`(+`ON`)을 거쳐 하나의 거대한 가상 테이블(임시 결과물)이 만들어지고,
 	- **ON**: 테이블을 \_붙이는 순간_의 조건(조인 대상 한정).
 		- (조인 조건)**: “\_누구를 옆에 붙일까?\_”
 - `WHERE`는 이 가상 테이블을 상대로\_최종 결과_를 필터링.
@@ -67,8 +73,8 @@ WHERE t.name = 'Dev';
 
 ## **함께 보기**
 
-- [SQL 논리적 실행 순서](../../02_Inbox/SQL%20%E1%84%82%E1%85%A9%E1%86%AB%E1%84%85%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%A8%20%E1%84%89%E1%85%B5%E1%86%AF%E1%84%92%E1%85%A2%E1%86%BC%20%E1%84%89%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5.md)
-- [JPQL](../../02_Inbox/JPQL.md)
+- [SQL 논리적 실행 순서](SQL%20%EB%85%BC%EB%A6%AC%EC%A0%81%20%EC%8B%A4%ED%96%89%20%EC%88%9C%EC%84%9C.md)
+- [JPQL](../Java%C2%B7Spring/JPQL.md)
 
 | **판단 기준**                                   | **어디에 쓸까?**          |
 | ------------------------------------------- | -------------------- |
@@ -77,4 +83,3 @@ WHERE t.name = 'Dev';
 
 ---
 ## 💭 나의 추가적 생각/질문
--

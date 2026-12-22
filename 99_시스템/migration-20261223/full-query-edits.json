@@ -1,0 +1,20 @@
+[
+  {
+    "file": "20_지식/학습지도/MOC_학교.md",
+    "before": "FROM -\"99_System\"",
+    "after": "FROM -\"99_시스템\"",
+    "reason": "operational Dataview folder exclusion only"
+  },
+  {
+    "file": "20_지식/학습지도/MOC_인프런.md",
+    "before": "FROM -\"99_System\"",
+    "after": "FROM -\"99_시스템\"",
+    "reason": "operational Dataview folder exclusion only"
+  },
+  {
+    "file": "20_지식/학습지도/MOC_자격증.md",
+    "before": "FROM -\"99_System\"",
+    "after": "FROM -\"99_시스템\"",
+    "reason": "operational Dataview folder exclusion only"
+  }
+]

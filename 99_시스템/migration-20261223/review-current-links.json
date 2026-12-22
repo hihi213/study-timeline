@@ -1,0 +1,867 @@
+{
+  "missing": [
+    {
+      "source": "read_me.md",
+      "target": "[Seed] 제목",
+      "kind": "wiki"
+    },
+    {
+      "source": "read_me.md",
+      "target": "주제명 MOC",
+      "kind": "wiki"
+    },
+    {
+      "source": "read_me.md",
+      "target": "NULL",
+      "kind": "wiki"
+    },
+    {
+      "source": "read_me.md",
+      "target": "NULL",
+      "kind": "wiki"
+    },
+    {
+      "source": "90_보관/이전운영/⭐ Homepage.md",
+      "target": "02_Notes/개념노트-2025-10-07T12-04-14-119Z.md",
+      "kind": "wiki"
+    },
+    {
+      "source": "90_보관/일지/{daily} 2026.03.10.md",
+      "target": "../../../HOMEPAGE_4%EC%A3%BC%EC%B0%A8%EC%9D%B4%ED%9B%84%20%EC%B7%A8%EC%97%85%EC%A7%80%EC%9B%90.md#시간표",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/일지/{daily} 2026.03.10.md",
+      "target": "../../../HOMEPAGE_4%EC%A3%BC%EC%B0%A8%EC%9D%B4%ED%9B%84%20%EC%B7%A8%EC%97%85%EC%A7%80%EC%9B%90.md#🗓️%20[Week%201]%20뼈대%20구축%20및%20도메인%20설계",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/일지/{daily} 2026.03.19.md",
+      "target": "../../../HOMEPAGE_4%EC%A3%BC%EC%B0%A8%EC%9D%B4%ED%9B%84%20%EC%B7%A8%EC%97%85%EC%A7%80%EC%9B%90.md#시간표",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/일지/{daily} 2026.03.19.md",
+      "target": "../../../HOMEPAGE_4%EC%A3%BC%EC%B0%A8%EC%9D%B4%ED%9B%84%20%EC%B7%A8%EC%97%85%EC%A7%80%EC%9B%90.md#🗓️%20[Week%201]%20뼈대%20구축%20및%20도메인%20설계",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/프로젝트·지원서/싸피지원서정리(정리하고 삭제 예정/싸피 공식자료 정리(홈페이지, 모집설명회).md",
+      "target": "../../../99_System/images/2025_6/%EC%8B%B8%ED%94%BC%EC%A7%80%EC%9B%90%EC%84%9C%EC%A0%95%EB%A6%AC/IMG-$%7Bparent%7D/IMG-20260211170837546.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/프로젝트·지원서/싸피지원서정리(정리하고 삭제 예정/싸피 공식자료 정리(홈페이지, 모집설명회).md",
+      "target": "../../../99_System/images/2025_6/%EC%8B%B8%ED%94%BC%EC%A7%80%EC%9B%90%EC%84%9C%EC%A0%95%EB%A6%AC/IMG-$%7Bparent%7D/IMG-20260211170837682.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/프로젝트·지원서/싸피지원서정리(정리하고 삭제 예정/싸피 공식자료 정리(홈페이지, 모집설명회).md",
+      "target": "../../../99_System/images/2025_6/%EC%8B%B8%ED%94%BC%EC%A7%80%EC%9B%90%EC%84%9C%EC%A0%95%EB%A6%AC/IMG-$%7Bparent%7D/IMG-20260211170838076.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/프로젝트·지원서/싸피지원서정리(정리하고 삭제 예정/싸피 공식자료 정리(홈페이지, 모집설명회).md",
+      "target": "../../../99_System/images/2025_6/%EC%8B%B8%ED%94%BC%EC%A7%80%EC%9B%90%EC%84%9C%EC%A0%95%EB%A6%AC/IMG-$%7Bparent%7D/IMG-20260211170838263.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/프로젝트·지원서/싸피지원서정리(정리하고 삭제 예정/싸피 공식자료 정리(홈페이지, 모집설명회).md",
+      "target": "../../../99_System/images/2025_6/%EC%8B%B8%ED%94%BC%EC%A7%80%EC%9B%90%EC%84%9C%EC%A0%95%EB%A6%AC/IMG-$%7Bparent%7D/IMG-20260211170838596.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/프로젝트·지원서/싸피지원서정리(정리하고 삭제 예정/싸피 공식자료 정리(홈페이지, 모집설명회).md",
+      "target": "../../../99_System/images/2025_6/%EC%8B%B8%ED%94%BC%EC%A7%80%EC%9B%90%EC%84%9C%EC%A0%95%EB%A6%AC/IMG-$%7Bparent%7D/IMG-20260211170838862.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/프로젝트·지원서/졸프(정리하고 삭제예정/과거-_원본/과거 {S} 졸프 계획.md",
+      "target": "../00_Inbox/7주 프런트 AI 학습 패킷 (합본·보강 반영)",
+      "kind": "wiki"
+    },
+    {
+      "source": "90_보관/프로젝트·지원서/졸프(정리하고 삭제예정/과거-_원본/과거 {S} 졸프 계획.md",
+      "target": "../../../../99_System/images/2025_6/%EA%B3%BC%EA%B1%B0-%3E%EC%9B%90%EB%B3%B8/IMG-$%7Bparent%7D/IMG-20260211171443689.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/프로젝트·지원서/졸프(정리하고 삭제예정/최근/졸프 진행.md",
+      "target": "../../../02_Inbox/졸프_mvp_phase1",
+      "kind": "wiki"
+    },
+    {
+      "source": "90_보관/학습기록/정보처리기사/정처기 이론기반 문제풀이_언어편.md",
+      "target": "9, 2], [3, 4",
+      "kind": "wiki"
+    },
+    {
+      "source": "90_보관/학습기록/정보처리기사/정처기 이론기반 문제풀이_언어편.md",
+      "target": "9, 2], [3, 4",
+      "kind": "wiki"
+    },
+    {
+      "source": "90_보관/학습기록/정보처리기사/26_3회준비_정처기 싹 흩는 용_간략버전.md",
+      "target": "값",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/학습기록/정보처리기사/정처기 이론질문리스트_답변포함 수정본.md",
+      "target": "값",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/학습기록/정보처리기사/정처기 이론질문리스트_답변포함 최종.md",
+      "target": "값",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/학습기록/정보처리기사/정처기 싹 흩는 용.md",
+      "target": "값",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/학습기록/정보처리기사/정처기 이론질문리스트_답변포함 최종_아는건 제거.md",
+      "target": "값",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/학습기록/학교/알고리즘 학교수업기반(정렬 등)_신호진 1.md",
+      "target": "../../../99_System/images/2025_6/00_Inbox/IMG-$%7Bparent%7D/IMG-20251211094030436.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/학습기록/학교/알고리즘 학교수업기반(정렬 등)_신호진 1.md",
+      "target": "../../../99_System/images/2025_6/00_Inbox/IMG-$%7Bparent%7D/IMG-20251211094041040.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/학습기록/학교/알고리즘 학교수업기반(정렬 등)_신호진 1.md",
+      "target": "../../../99_System/images/2025_6/00_Inbox/IMG-$%7Bparent%7D/IMG-20251211071209490.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/학습기록/학교/알고리즘 학교수업기반(정렬 등)_신호진 1.md",
+      "target": "알고리즘%20기말시험정리(AI).md",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/학습기록/학교/학교_중간_알고리즘_문제정리.md",
+      "target": "구조체 덩어리",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/학습기록/학교/학교_중간_알고리즘_문제정리.md",
+      "target": "루트는 -1",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/학습기록/학교/알고리즘 학교수업기반(정렬 등)_신호진.md",
+      "target": "../../../99_System/images/2025_6/00_Inbox/IMG-$%7Bparent%7D/IMG-20251211094030436.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/학습기록/학교/알고리즘 학교수업기반(정렬 등)_신호진.md",
+      "target": "../../../99_System/images/2025_6/00_Inbox/IMG-$%7Bparent%7D/IMG-20251211094041040.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/학습기록/학교/알고리즘 학교수업기반(정렬 등)_신호진.md",
+      "target": "../../../99_System/images/2025_6/00_Inbox/IMG-$%7Bparent%7D/IMG-20251211071209490.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/학습기록/학교/알고리즘 학교수업기반(정렬 등)_신호진.md",
+      "target": "알고리즘%20기말시험정리(AI).md",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/학교_db/데이터베이스 예상출제문제.md",
+      "target": "[부모PK]",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/핵심데이터 모델링/more.md",
+      "target": "../../../07_Archive/%ED%95%B5%EC%8B%AC%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%AA%A8%EB%8D%B8%EB%A7%81/all_obsidian/picture_obsidian_togit/Pasted%20image%2020240216170354.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/핵심데이터 모델링/more.md",
+      "target": "'Pasted image 20240216171604.png'",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/핵심데이터 모델링/more.md",
+      "target": "../../../../../10_Attachments/pic_2025/%ED%95%B5%EC%8B%AC%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%AA%A8%EB%8D%B8%EB%A7%81/IMG-$%7Bparent%7D/IMG-20250608172709076.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/핵심데이터 모델링/more.md",
+      "target": "Pasted image 20240216172552.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/핵심데이터 모델링/more.md",
+      "target": "../../../01_daily_study/pic_2025/%ED%95%B5%EC%8B%AC%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%AA%A8%EB%8D%B8%EB%A7%81/IMG-$%7Bparent%7D/IMG-20250624121858330.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/핵심데이터 모델링/전체흐름정리.md",
+      "target": "../../../../../10_Attachments/pic_2025/%ED%95%B5%EC%8B%AC%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%AA%A8%EB%8D%B8%EB%A7%81/IMG-$%7Bparent%7D/IMG-20250608172709090.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/핵심데이터 모델링/전체흐름정리.md",
+      "target": "'Pasted image 20240216171604.png'",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/핵심데이터 모델링/전체흐름정리.md",
+      "target": "../../../../../10_Attachments/pic_2025/%ED%95%B5%EC%8B%AC%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%AA%A8%EB%8D%B8%EB%A7%81/IMG-$%7Bparent%7D/IMG-20250608172709076.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/핵심데이터 모델링/전체흐름정리.md",
+      "target": "../../../01_daily_study/pic_2025/%ED%95%B5%EC%8B%AC%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%AA%A8%EB%8D%B8%EB%A7%81/IMG-$%7Bparent%7D/IMG-20250624121858334.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/핵심데이터 모델링/전체흐름정리.md",
+      "target": "../../../01_daily_study/pic_2025/%ED%95%B5%EC%8B%AC%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%AA%A8%EB%8D%B8%EB%A7%81/IMG-$%7Bparent%7D/IMG-20250624121858330.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/운영체제/운영체제의 큰 그림.md",
+      "target": "../../../../../10_Attachments/pic_2025/%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C/IMG-$%7Bparent%7D/IMG-20250608172731558.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/운영체제/운영체제를 알아야 하는 이유.md",
+      "target": "../../../50_non_markdown/pic_2025/%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C/IMG-$%7Bparent%7D/IMG-20250623164422490.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/변위주소지정방식.md",
+      "target": "../../../../../10_Attachments/pic_2025/computer(youtube)/IMG-$%7Bparent%7D/IMG-20250608172731555.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/JavaAlgorithmInterview/2_java.md",
+      "target": "../../../../../10_Attachments/pic_2025/02_Sources/Books/2025/JavaAlgorithmInterview/2_java/IMG-2_java.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/JavaAlgorithmInterview/2_java.md",
+      "target": "../../../../../10_Attachments/pic_2025/02_Sources/Books/2025/JavaAlgorithmInterview/2_java/IMG-2_java-1.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/JavaAlgorithmInterview/2_java.md",
+      "target": "../../../../../01_daily_study/pic_2025/02_Resources/Books/2025/JavaAlgorithmInterview/2_java/IMG-2_java-2.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/자바의 정석/컬렉션프레임워크/how.md",
+      "target": "wikilinks",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/자바의 정석/컬렉션프레임워크/컬렉션프레임워ㅎ.md",
+      "target": "../../../../../../10_Attachments/pic_2025/%EC%BB%AC%EB%A0%89%EC%85%98%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC/IMG-$%7Bparent%7D/IMG-20250608172709093.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/자바의 정석/컬렉션프레임워크/컬렉션프레임워ㅎ.md",
+      "target": "../../../../../../10_Attachments/pic_2025/%EC%BB%AC%EB%A0%89%EC%85%98%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC/IMG-$%7Bparent%7D/IMG-20250608172709183.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/자바의 정석/컬렉션프레임워크/컬렉션프레임워ㅎ.md",
+      "target": "../../../../01_daily_study/pic_2025/%EC%BB%AC%EB%A0%89%EC%85%98%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC/IMG-$%7Bparent%7D/IMG-20250624121858329.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/자바의 정석/컬렉션프레임워크/컬렉션프레임워ㅎ.md",
+      "target": "../../../../01_daily_study/pic_2025/%EC%BB%AC%EB%A0%89%EC%85%98%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC/IMG-$%7Bparent%7D/IMG-20250624121858355.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/자바의 정석/컬렉션프레임워크/Queue_interface.md",
+      "target": "PriorityQuee",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/자바의 정석/컬렉션프레임워크/Queue_interface.md",
+      "target": "BlockingQueue",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(school)/C(학교)/시험대비2.md",
+      "target": "../../../../../10_Attachments/pic_2025/C(%ED%95%99%EA%B5%90)/IMG-$%7Bparent%7D/IMG-20250608172731554.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 숫자를 표현하는 방법.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731563.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 숫자를 표현하는 방법.md",
+      "target": "../../../../50_non_markdown/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250623164422486.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 숫자를 표현하는 방법.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301883.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 숫자를 표현하는 방법.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301969.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/ALU와 제어장치.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731564.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/ALU와 제어장치.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731720.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/ALU와 제어장치.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301884.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어의 구조.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731569.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/빠른 CPU를 위한 설계 기법.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731570.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/빠른 CPU를 위한 설계 기법.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731797.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/메모리의 주소 공간.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731566.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/메모리의 주소 공간.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731746.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 문자를 표현하는 방법.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731562.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 문자를 표현하는 방법.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731703.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 문자를 표현하는 방법.md",
+      "target": "../../../../07_Archive/computer(youtube)/picture/9.01.24.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 문자를 표현하는 방법.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301882.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 문자를 표현하는 방법.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301955.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 사이클과 인터럽트.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731767.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/소스코드와 명령어.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731571.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/소스코드와 명령어.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731814.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/소스코드와 명령어.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301886.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/소스코드와 명령어.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301920.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/레지스터(챗지피티)_강민철추가자료.md",
+      "target": "../../../../07_Archive/computer(youtube)/static/godbolt_arm.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/레지스터(챗지피티)_강민철추가자료.md",
+      "target": "../../../../07_Archive/computer(youtube)/static/x86.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/레지스터(챗지피티)_강민철추가자료.md",
+      "target": "../../../../07_Archive/computer(youtube)/static/godbolt_x86.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/저장장치계층구조와 캐시메모리.md",
+      "target": "../../../../../../10_Attachments/pic_2025/09_archive/IMG-$%7Bparent%7D/IMG-20250608173113304.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731575.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731851.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301887.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301921.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302023.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302032.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302075.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302099.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302110.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302129.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302174.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302186.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731567.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731752.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301885.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301918.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302001.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302006.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+      "target": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302064.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/RAM의 특성과 종류.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731565.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/RAM의 특성과 종류.md",
+      "target": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731735.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "30_원문/강의/기존Sources/{S}혼공컴 목차.md",
+      "target": "../../../05_Sources/allnote/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EA%B5%AC%EC%A1%B0%EC%9D%98%20%ED%81%B0%20%EA%B7%B8%EB%A6%BC.md",
+      "kind": "markdown"
+    },
+    {
+      "source": "30_원문/강의/기존Sources/{S} 인프런_코딩테스트allinone.md",
+      "target": "../../../../02_Inbox/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EC%8B%9C%EC%8A%A4%ED%85%9C(32%EB%B9%84%ED%8A%B8,64%EB%B9%84%ED%8A%B8)%EC%9D%84%20%EA%B5%AC%EB%B6%84%ED%95%98%EB%8A%94%20%EA%B8%B0%EC%A4%80.md#🔑%20핵심%20주소는%201바이트%20단위,%20처리는%20워드(Word)%20단위",
+      "kind": "markdown"
+    },
+    {
+      "source": "30_원문/강의/기존Inbox/시스템 프로그래밍 2026.03.12.md",
+      "target": "부모의%20설정은%20자식에게%20어떻게%20전달되고,%20왜%20거꾸로는%20안%20될까?_cd가%20별도의%20프로그램이%20아닌,%20쉘의%20내장명령어인%20이유.md#📝%20나의언어",
+      "kind": "markdown"
+    },
+    {
+      "source": "30_원문/강의/기존Inbox/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+      "target": "../../../../02_Inbox/@RequestParam(%22%E3%85%87%E3%85%87%22)%20String%20%E3%85%87%E3%85%87%20%EC%97%90%EC%84%9C%20%E3%85%87%E3%85%87%EC%9D%80%20%ED%95%AD%EC%83%81%20%EA%B0%99%EC%95%84%EC%95%BC%ED%95%98%EB%82%98%3F%20%EB%91%98%20%EC%B0%A8%EC%9D%B4%EA%B0%80%20%EB%AD%90%EC%A7%80%3F.md",
+      "kind": "markdown"
+    },
+    {
+      "source": "30_원문/강의/기존Inbox/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+      "target": "../../../02_Inbox/02_Notes/%EB%84%88%EB%8A%94%20%EC%9B%B9%EC%84%9C%EB%B2%84%EB%A5%BC%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EA%B2%8C%20%EC%95%84%EB%8B%88%EB%9D%BC,%20%EC%9B%B9%EC%84%9C%EB%B2%84%20%EC%9C%84%EC%97%90%EC%84%9C%20%EB%8F%8C%EC%95%84%EA%B0%80%EB%8A%94%20%EC%9B%B9%EC%95%B1%EC%9D%84%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EA%B2%83%EC%9D%B4%EC%95%BC.%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8%EA%B0%80%20%EB%8F%84%EC%99%80%EC%A4%98%EC%84%9C,%20%EC%9B%B9%EC%84%9C%EB%B2%84%EB%9E%91%20%EC%95%B1%EC%9D%84%20%ED%95%A8%EA%BB%98%20%EC%8B%A4%ED%96%89%ED%95%A0%20%EC%88%98%20%EC%9E%88%EC%9D%84%20%EB%BF%90%EC%9D%B4%EA%B3%A0",
+      "kind": "markdown"
+    },
+    {
+      "source": "30_원문/강의/기존Inbox/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+      "target": "../../../02_Inbox/02_Notes/Docker",
+      "kind": "markdown"
+    },
+    {
+      "source": "30_원문/강의/기존Inbox/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+      "target": "../../../02_Inbox/02_Notes/%EC%95%B1%EC%9B%B9%EC%9A%A9%EC%96%B4%EC%A0%95%EB%A6%AC",
+      "kind": "markdown"
+    },
+    {
+      "source": "30_원문/강의/기존Inbox/{S} 김영한 응용1.md",
+      "target": "../../../../02_Inbox/%EC%9E%85%EB%A0%A5%EA%B2%80%EC%A6%9D.md#12-9",
+      "kind": "markdown"
+    },
+    {
+      "source": "30_원문/강의/기존Inbox/{S} 인프런_코딩테스트allinone.md",
+      "target": "../../../../02_Inbox/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EC%8B%9C%EC%8A%A4%ED%85%9C(32%EB%B9%84%ED%8A%B8,64%EB%B9%84%ED%8A%B8)%EC%9D%84%20%EA%B5%AC%EB%B6%84%ED%95%98%EB%8A%94%20%EA%B8%B0%EC%A4%80.md#🔑%20핵심%20주소는%201바이트%20단위,%20처리는%20워드(Word)%20단위",
+      "kind": "markdown"
+    },
+    {
+      "source": "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+      "target": "../../../../02_Inbox/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EB%8A%94%20%ED%95%9C%EC%A4%84%EC%94%A9%20%EB%B2%88%EC%97%AD,%EC%8B%A4%ED%96%89%ED%95%98%EB%8A%94%20%EC%9D%B8%ED%84%B0%ED%94%84%EB%A6%AC%ED%84%B0%20%EB%B0%A9%EC%8B%9D%EC%9D%B8%EB%8D%B0%20%EC%99%9C%20%EC%A0%84%EC%B2%B4%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EA%B7%B8%EC%A0%84%EC%97%90%20%ED%95%9C%EB%B2%88%20%EC%93%B1%20%ED%9D%9D%EC%96%B4%EB%B4%90%EC%84%9C%20%ED%98%B8%EC%9D%B4%EC%8A%A4%ED%8C%85%EC%9D%B4%20%EB%B0%9C%EC%83%9D%ED%95%B4%3F.md",
+      "kind": "markdown"
+    },
+    {
+      "source": "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+      "target": "../../../../02_Inbox/%EB%9E%8C%EB%8B%A4%EC%8B%9D%EC%9D%B4%20%EB%AD%90%EA%B8%B8%EB%9E%98%20%ED%95%A8%EC%88%98%EC%B2%98%EB%9F%BC%20%EB%8F%99%EC%9E%91%ED%95%98%EC%A7%80%3F.md",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/웹·JavaScript/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_ 1.md",
+      "target": "인터프리터%20유무는%20실행파일%20생성유무와%20관련되어지나?%201.md",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/웹·JavaScript/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_.md",
+      "target": "인터프리터%20유무는%20실행파일%20생성유무와%20관련되어지나?.md",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/학습·커리어/노트쓰는법_정리한 노트에 대한 이 내용을 왜 중요하다고 생각했는지 내 생각을 제목으로 설정한다.md",
+      "target": "링크",
+      "kind": "wiki"
+    },
+    {
+      "source": "20_지식/학습·커리어/노트쓰는법_정리한 노트에 대한 이 내용을 왜 중요하다고 생각했는지 내 생각을 제목으로 설정한다.md",
+      "target": "쌍대괄호",
+      "kind": "wiki"
+    },
+    {
+      "source": "20_지식/개발도구/빌드와 실행하는 방법들.md",
+      "target": "../../01_Sources/%7B%7D%EC%8A%A4%ED%94%84%EB%A7%81%20%EC%9E%85%EB%AC%B8%20-%20%EC%BD%94%EB%93%9C%EB%A1%9C%20%EB%B0%B0%EC%9A%B0%EB%8A%94%20%EC%8A%A4%ED%94%84%EB%A7%81%20%EB%B6%80%ED%8A%B8,%20%EC%9B%B9%20MVC,%20DB%20%EC%A0%91%EA%B7%BC%20%EA%B8%B0%EC%88%A0#^10-070391823",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^ar2qgy",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다.md",
+      "target": "엔티티와%20Bean의%20차이(+DTO%20vs%20값).md",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/임베디드 값타입과 ENUM의 차이.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^25yu6q",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/야매로 이해한 주인의 개념.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^ar2qgy",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/입력검증.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^ffsoex",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/JPA와 PostgreSQL의 역할 분담.md",
+      "target": "../../01_Sources/%7BS%7D%20%EC%A1%B8%ED%94%84-%2010%EC%A3%BC%EA%B3%84%ED%9A%8D%20%EC%83%81%EC%84%B8#^e2xutc",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/스프링빈생명주기와 유효성검증.md",
+      "target": "../../02_Inbox/01_Sources/%7BS%7D%200%EC%A3%BC%EC%B0%A8%20%EC%83%81%EC%84%B8.md#^0s7iwp",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/매서드에 배열로 받되 몇개 받을지 지정안해도 되는 문법_가변인자.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^4h4frx",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/JPA 쓰기,테스트시 =트랜잭션 필수.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^ar2qgy",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/모든건 빈에 등록해 스프링부트가 관리하게 하는게 아니였다.md",
+      "target": "엔티티와%20Bean의%20차이(+DTO%20vs%20값).md",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/어노테이션 헷갈림 정리 1.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^v8jsql",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/@Inheritance(strategy = …).md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^25yu6q",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/어노테이션 헷갈림 정리.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^v8jsql",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/assertThat(actual).isEqualTo(expected)란.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^ar2qgy",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/람다정리.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^gseyqr",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/JPQL.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^4h4frx",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/향상된 for문(for-each)루프.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^4h4frx",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/김영한 활용1에서의 흐름.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^gseyqr",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/@Transactional(readOnly)를 키면 일어나는일.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^h0d1r6",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/Java·Spring/의존성주입방식비교.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^uf5eur",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/데이터베이스/동적쿼리개발.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^gseyqr",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/데이터베이스/DB테이블의 index.md",
+      "target": "../../02_Inbox/01_Sources/%7BS%7D%20%EC%A1%B8%ED%94%84%20MVP1_ver2(%EC%9C%A0%EC%A0%80%20%EB%83%89%EC%9E%A5%EA%B3%A0)%20DB%20%EB%B6%84%EC%84%9D.md#^qwwkv7",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/데이터베이스/데이터베이스에서의 표현vs 객체에서의 표현.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^n7wzoy",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/CS·운영체제/함수와 메서드의 차이.md",
+      "target": "../../10_Attachments/pic_2025/09_archive/IMG-$%7Bparent%7D/IMG-20250608173113304.png",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/CS·운영체제/객체를 생성할때 생성시점을 메서드화해서 생성시점을 단일화 하자.md",
+      "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^4h4frx",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/CS·운영체제/인터프리터 유무는 실행파일 생성유무와 관련되어지나_ 1.md",
+      "target": "자바스크립트는%20한줄씩%20번역,실행하는%20인터프리터%20방식인데%20왜%20전체%20코드를%20그전에%20한번%20쓱%20흝어봐서%20호이스팅이%20발생해?%201.md#^6ps97s",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/CS·운영체제/인터프리터 유무는 실행파일 생성유무와 관련되어지나_.md",
+      "target": "자바스크립트는%20한줄씩%20번역,실행하는%20인터프리터%20방식인데%20왜%20전체%20코드를%20그전에%20한번%20쓱%20흝어봐서%20호이스팅이%20발생해?.md#^6ps97s",
+      "kind": "markdown"
+    },
+    {
+      "source": "20_지식/CS·운영체제/보수와 1과 0으로 수를 표현하는법.md",
+      "target": "../../../../../10_Attachments/pic_2025/%EB%94%94%EC%A7%80%ED%84%B8%EB%85%BC%EB%A6%AC%EC%84%A4%EA%B3%84(%ED%95%99%EA%B5%90)/IMG-$%7Bparent%7D/IMG-20250608172731557.png",
+      "kind": "markdown"
+    }
+  ],
+  "ambiguous": [],
+  "missing_block_ids": [
+    {
+      "source": "30_원문/강의/기존Sources/학교리눅스시스템09-05.md",
+      "target": "../%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%ED%95%99%EA%B5%90_%EB%A6%AC%EB%88%85%EC%8A%A4%EC%8B%9C%EC%8A%A4%ED%85%9C(%EC%8B%A0%ED%98%B8%EC%A7%84).md#^nn4fdb",
+      "resolved": "30_원문/강의/기존Inbox/{S} 학교_리눅스시스템(신호진).md",
+      "already_absent_before_full_move": true,
+      "matching_block_definition_candidates": []
+    },
+    {
+      "source": "30_원문/강의/기존Sources/학교데이터베이스09-05.md",
+      "target": "../%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%ED%95%99%EA%B5%90_%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4(%EA%B3%A0%ED%98%81%EC%A7%84).md#^exlohg",
+      "resolved": "30_원문/강의/기존Inbox/{S} 학교_데이터베이스(고혁진).md",
+      "already_absent_before_full_move": true,
+      "matching_block_definition_candidates": []
+    },
+    {
+      "source": "20_지식/웹·JavaScript/localStorage.md",
+      "target": "../../30_%EC%9B%90%EB%AC%B8/%EA%B0%95%EC%9D%98/%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%EC%9D%B8%ED%94%84%EB%9F%B0%20%EA%B7%B8%EB%A6%B0%EC%BD%94%EB%94%A9%2052%EC%8B%9C%EA%B0%84%20%ED%92%80%EC%8A%A4%ED%83%9D+%20Gemini.md#^2h279a",
+      "resolved": "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+      "already_absent_before_full_move": true,
+      "matching_block_definition_candidates": []
+    },
+    {
+      "source": "20_지식/웹·JavaScript/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_ 1.md",
+      "target": "../../30_%EC%9B%90%EB%AC%B8/%EA%B0%95%EC%9D%98/%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%EC%9D%B8%ED%94%84%EB%9F%B0%20%EA%B7%B8%EB%A6%B0%EC%BD%94%EB%94%A9%2052%EC%8B%9C%EA%B0%84%20%ED%92%80%EC%8A%A4%ED%83%9D+%20Gemini.md#^sflg2x",
+      "resolved": "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+      "already_absent_before_full_move": true,
+      "matching_block_definition_candidates": []
+    },
+    {
+      "source": "20_지식/웹·JavaScript/Node.js공부하기전.md",
+      "target": "../../30_%EC%9B%90%EB%AC%B8/%EA%B0%95%EC%9D%98/%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%EC%9D%B8%ED%94%84%EB%9F%B0%20%EA%B7%B8%EB%A6%B0%EC%BD%94%EB%94%A9%2052%EC%8B%9C%EA%B0%84%20%ED%92%80%EC%8A%A4%ED%83%9D+%20Gemini.md#^t99hd6",
+      "resolved": "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+      "already_absent_before_full_move": true,
+      "matching_block_definition_candidates": []
+    },
+    {
+      "source": "20_지식/웹·JavaScript/소비하는일반패턴과,소비하지 않는 전방탐색.md",
+      "target": "%EC%A0%95%EA%B7%9C%EC%8B%9D.md#^kpwt5e",
+      "resolved": "20_지식/웹·JavaScript/정규식.md",
+      "already_absent_before_full_move": true,
+      "matching_block_definition_candidates": []
+    },
+    {
+      "source": "20_지식/웹·JavaScript/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_.md",
+      "target": "../../30_%EC%9B%90%EB%AC%B8/%EA%B0%95%EC%9D%98/%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%EC%9D%B8%ED%94%84%EB%9F%B0%20%EA%B7%B8%EB%A6%B0%EC%BD%94%EB%94%A9%2052%EC%8B%9C%EA%B0%84%20%ED%92%80%EC%8A%A4%ED%83%9D+%20Gemini.md#^sflg2x",
+      "resolved": "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+      "already_absent_before_full_move": true,
+      "matching_block_definition_candidates": []
+    },
+    {
+      "source": "20_지식/Python/파이썬 코딩용 문법정리.md",
+      "target": "30_원문/강의/기존Inbox/{S} 인프런_코딩테스트allinone.md#^k5gnws",
+      "resolved": "30_원문/강의/기존Inbox/{S} 인프런_코딩테스트allinone.md",
+      "already_absent_before_full_move": true,
+      "matching_block_definition_candidates": []
+    },
+    {
+      "source": "20_지식/Java·Spring/다대다매핑구현(JoinTable).md",
+      "target": "%EC%96%B4%EB%85%B8%ED%85%8C%EC%9D%B4%EC%85%98%20%EC%B4%9D%EC%A0%95%EB%A6%AC(GPT).md#^lcdriv",
+      "resolved": "20_지식/Java·Spring/어노테이션 총정리(GPT).md",
+      "already_absent_before_full_move": true,
+      "matching_block_definition_candidates": []
+    },
+    {
+      "source": "20_지식/Java·Spring/핸들러매핑.md",
+      "target": "%EC%96%B4%EB%85%B8%ED%85%8C%EC%9D%B4%EC%85%98%20%EC%B4%9D%EC%A0%95%EB%A6%AC(GPT).md#^8308g9",
+      "resolved": "20_지식/Java·Spring/어노테이션 총정리(GPT).md",
+      "already_absent_before_full_move": true,
+      "matching_block_definition_candidates": []
+    },
+    {
+      "source": "20_지식/Java·Spring/JPA EntityManager 치트시트.md",
+      "target": "JPQL.md#^dp9w89",
+      "resolved": "20_지식/Java·Spring/JPQL.md",
+      "already_absent_before_full_move": true,
+      "matching_block_definition_candidates": []
+    },
+    {
+      "source": "20_지식/CS·운영체제/람다식이 뭐길래 함수처럼 동작하지_.md",
+      "target": "../../30_%EC%9B%90%EB%AC%B8/%EA%B0%95%EC%9D%98/%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%EC%9D%B8%ED%94%84%EB%9F%B0%20%EA%B7%B8%EB%A6%B0%EC%BD%94%EB%94%A9%2052%EC%8B%9C%EA%B0%84%20%ED%92%80%EC%8A%A4%ED%83%9D+%20Gemini.md#^h34lit",
+      "resolved": "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+      "already_absent_before_full_move": true,
+      "matching_block_definition_candidates": []
+    },
+    {
+      "source": "20_지식/CS·운영체제/헤더파일안의 extern 변수의 의미.md",
+      "target": "../../30_%EC%9B%90%EB%AC%B8/%EA%B0%95%EC%9D%98/%EA%B8%B0%EC%A1%B4Inbox/%EC%8B%9C%EC%8A%A4%ED%85%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%202026.03.12.md#^4063da",
+      "resolved": "30_원문/강의/기존Inbox/시스템 프로그래밍 2026.03.12.md",
+      "already_absent_before_full_move": true,
+      "matching_block_definition_candidates": []
+    },
+    {
+      "source": "20_지식/CS·운영체제/컴퓨터 시스템(32비트,64비트)을 구분하는 기준 1.md",
+      "target": "20_지식/CS·운영체제/엔디언(Endianness)과 PC의 채택 이유 1.md#^7g8smw",
+      "resolved": "20_지식/CS·운영체제/엔디언(Endianness)과 PC의 채택 이유 1.md",
+      "already_absent_before_full_move": true,
+      "matching_block_definition_candidates": []
+    },
+    {
+      "source": "20_지식/CS·운영체제/컴퓨터 시스템(32비트,64비트)을 구분하는 기준.md",
+      "target": "20_지식/CS·운영체제/엔디언(Endianness)과 PC의 채택 이유.md#^7g8smw",
+      "resolved": "20_지식/CS·운영체제/엔디언(Endianness)과 PC의 채택 이유.md",
+      "already_absent_before_full_move": true,
+      "matching_block_definition_candidates": []
+    }
+  ]
+}

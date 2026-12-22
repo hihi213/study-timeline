@@ -1,0 +1,12 @@
+{
+  "config_paths_exist": true,
+  "automatic_linter_disabled": true,
+  "quickadd_mock_tests": [
+    "cancel",
+    "invalid-title",
+    "provenance",
+    "pdf",
+    "existing-file"
+  ],
+  "gui_creation_test": false
+}

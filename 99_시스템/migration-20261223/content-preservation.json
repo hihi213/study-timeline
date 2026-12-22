@@ -1,0 +1,5766 @@
+{
+  "scope": "Visible Markdown records in original full backup; no study files modified",
+  "original_records": 719,
+  "counts": {
+    "operating_document_updated": 1,
+    "byte_identical": 664,
+    "link_destinations_only": 29,
+    "copy_link_labels_only": 21,
+    "other_changes_review": 2,
+    "unicode_or_terminal_newline_only": 2
+  },
+  "records": [
+    {
+      "original": "read_me.md",
+      "current": "read_me.md",
+      "mapped": false,
+      "status": "operating_document_updated",
+      "original_bytes": 17622,
+      "current_bytes": 18800
+    },
+    {
+      "original": "HOMEPAGE_4주차이후 취업지원.md",
+      "current": "HOMEPAGE_4주차이후 취업지원.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 10399,
+      "current_bytes": 10399
+    },
+    {
+      "original": "⭐ Homepage.md",
+      "current": "⭐ Homepage.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1751,
+      "current_bytes": 1751
+    },
+    {
+      "original": "04_INDEX(MOC)/MOC_자소서.md",
+      "current": "04_INDEX(MOC)/MOC_자소서.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 430,
+      "current_bytes": 430
+    },
+    {
+      "original": "04_INDEX(MOC)/MOC_학교.md",
+      "current": "04_INDEX(MOC)/MOC_학교.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1166,
+      "current_bytes": 1166
+    },
+    {
+      "original": "04_INDEX(MOC)/MOC_인프런.md",
+      "current": "04_INDEX(MOC)/MOC_인프런.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2252,
+      "current_bytes": 2252
+    },
+    {
+      "original": "04_INDEX(MOC)/MOC_자격증.md",
+      "current": "04_INDEX(MOC)/MOC_자격증.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1406,
+      "current_bytes": 1406
+    },
+    {
+      "original": "07_Archive/JavaAlgorithmInterview/자바 알고리즘 인터뷰.md",
+      "current": "07_Archive/JavaAlgorithmInterview/자바 알고리즘 인터뷰.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 0,
+      "current_bytes": 0
+    },
+    {
+      "original": "07_Archive/JavaAlgorithmInterview/1_ready.md",
+      "current": "07_Archive/JavaAlgorithmInterview/1_ready.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1351,
+      "current_bytes": 1351
+    },
+    {
+      "original": "07_Archive/JavaAlgorithmInterview/8_Linked_List.md",
+      "current": "07_Archive/JavaAlgorithmInterview/8_Linked_List.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 738,
+      "current_bytes": 738
+    },
+    {
+      "original": "07_Archive/JavaAlgorithmInterview/메서드참조 (점 4개).md",
+      "current": "07_Archive/JavaAlgorithmInterview/메서드참조 (점 4개).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1329,
+      "current_bytes": 1329
+    },
+    {
+      "original": "07_Archive/JavaAlgorithmInterview/암기할 메서드.md",
+      "current": "07_Archive/JavaAlgorithmInterview/암기할 메서드.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1065,
+      "current_bytes": 1065
+    },
+    {
+      "original": "07_Archive/JavaAlgorithmInterview/3_Kotlin.md",
+      "current": "07_Archive/JavaAlgorithmInterview/3_Kotlin.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2543,
+      "current_bytes": 2543
+    },
+    {
+      "original": "07_Archive/JavaAlgorithmInterview/stream.md",
+      "current": "07_Archive/JavaAlgorithmInterview/stream.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3099,
+      "current_bytes": 3099
+    },
+    {
+      "original": "07_Archive/JavaAlgorithmInterview/컬렉션프레임워크.md",
+      "current": "07_Archive/JavaAlgorithmInterview/컬렉션프레임워크.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 442,
+      "current_bytes": 442
+    },
+    {
+      "original": "07_Archive/JavaAlgorithmInterview/4_Data_Type.md",
+      "current": "07_Archive/JavaAlgorithmInterview/4_Data_Type.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2469,
+      "current_bytes": 2469
+    },
+    {
+      "original": "07_Archive/JavaAlgorithmInterview/2_java.md",
+      "current": "07_Archive/JavaAlgorithmInterview/2_java.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5350,
+      "current_bytes": 5350
+    },
+    {
+      "original": "07_Archive/digitaldesign/샘플링과_양자화.md",
+      "current": "07_Archive/digitaldesign/샘플링과_양자화.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1474,
+      "current_bytes": 1474
+    },
+    {
+      "original": "07_Archive/digitaldesign/0장_서문.md",
+      "current": "07_Archive/digitaldesign/0장_서문.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 690,
+      "current_bytes": 690
+    },
+    {
+      "original": "07_Archive/digitaldesign/1장_디지털시스템과_2진수.md",
+      "current": "07_Archive/digitaldesign/1장_디지털시스템과_2진수.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4273,
+      "current_bytes": 4273
+    },
+    {
+      "original": "07_Archive/digitaldesign/물리적처리기술.md",
+      "current": "07_Archive/digitaldesign/물리적처리기술.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 346,
+      "current_bytes": 346
+    },
+    {
+      "original": "07_Archive/computer(youtube)/변위주소지정방식.md",
+      "current": "07_Archive/computer(youtube)/변위주소지정방식.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1414,
+      "current_bytes": 1414
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/명령어의 구조(챗 정리).md",
+      "current": "07_Archive/computer(youtube)/allnote/명령어의 구조(챗 정리).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6134,
+      "current_bytes": 6134
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/레지스터.md",
+      "current": "07_Archive/computer(youtube)/allnote/레지스터.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3821,
+      "current_bytes": 3821
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/anw.md",
+      "current": "07_Archive/computer(youtube)/allnote/anw.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 0,
+      "current_bytes": 0
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/0과 1로 숫자를 표현하는 방법.md",
+      "current": "07_Archive/computer(youtube)/allnote/0과 1로 숫자를 표현하는 방법.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1691,
+      "current_bytes": 1691
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/ALU와 제어장치.md",
+      "current": "07_Archive/computer(youtube)/allnote/ALU와 제어장치.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8827,
+      "current_bytes": 8827
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/명령어의 구조.md",
+      "current": "07_Archive/computer(youtube)/allnote/명령어의 구조.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6521,
+      "current_bytes": 6521
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/프로그램_실행과정(레지스터중점).md",
+      "current": "07_Archive/computer(youtube)/allnote/프로그램_실행과정(레지스터중점).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1671,
+      "current_bytes": 1671
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/빠른 CPU를 위한 설계 기법.md",
+      "current": "07_Archive/computer(youtube)/allnote/빠른 CPU를 위한 설계 기법.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4747,
+      "current_bytes": 4747
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/메모리의 주소 공간.md",
+      "current": "07_Archive/computer(youtube)/allnote/메모리의 주소 공간.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2252,
+      "current_bytes": 2252
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/0과 1로 문자를 표현하는 방법.md",
+      "current": "07_Archive/computer(youtube)/allnote/0과 1로 문자를 표현하는 방법.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6903,
+      "current_bytes": 6903
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/명령어 사이클과 인터럽트.md",
+      "current": "07_Archive/computer(youtube)/allnote/명령어 사이클과 인터럽트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6923,
+      "current_bytes": 6923
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/소스코드와 명령어.md",
+      "current": "07_Archive/computer(youtube)/allnote/소스코드와 명령어.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1948,
+      "current_bytes": 1948
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/레지스터(챗지피티)_강민철추가자료.md",
+      "current": "07_Archive/computer(youtube)/allnote/레지스터(챗지피티)_강민철추가자료.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 9427,
+      "current_bytes": 9427
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/자료구조.md",
+      "current": "07_Archive/computer(youtube)/allnote/자료구조.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 113,
+      "current_bytes": 113
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/저장장치계층구조와 캐시메모리.md",
+      "current": "07_Archive/computer(youtube)/allnote/저장장치계층구조와 캐시메모리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1506,
+      "current_bytes": 1506
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/0과 1로 문자를 표현하는 법(정리).md",
+      "current": "07_Archive/computer(youtube)/allnote/0과 1로 문자를 표현하는 법(정리).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4990,
+      "current_bytes": 4990
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/0과 1로 숫자를 표현하는 법(정리).md",
+      "current": "07_Archive/computer(youtube)/allnote/0과 1로 숫자를 표현하는 법(정리).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1900,
+      "current_bytes": 1900
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "current": "07_Archive/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5949,
+      "current_bytes": 5949
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+      "current": "07_Archive/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2802,
+      "current_bytes": 2802
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/명령어 집합 구조, CISC와 RISC.md",
+      "current": "07_Archive/computer(youtube)/allnote/명령어 집합 구조, CISC와 RISC.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5125,
+      "current_bytes": 5125
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/RAM의 특성과 종류.md",
+      "current": "07_Archive/computer(youtube)/allnote/RAM의 특성과 종류.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4185,
+      "current_bytes": 4185
+    },
+    {
+      "original": "07_Archive/computer(youtube)/allnote/C언어의 컴파일 과정.md",
+      "current": "07_Archive/computer(youtube)/allnote/C언어의 컴파일 과정.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2830,
+      "current_bytes": 2830
+    },
+    {
+      "original": "07_Archive/컴퓨터 네트워크/skt를 해킹한 악성코드(백엔드도 보안알아야한다).md",
+      "current": "07_Archive/컴퓨터 네트워크/skt를 해킹한 악성코드(백엔드도 보안알아야한다).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 12879,
+      "current_bytes": 12879
+    },
+    {
+      "original": "07_Archive/컴퓨터 네트워크/국내 BPO 기업인 KS한국고용정보에서 대규모 개인정보 유출 사고.md",
+      "current": "07_Archive/컴퓨터 네트워크/국내 BPO 기업인 KS한국고용정보에서 대규모 개인정보 유출 사고.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 400,
+      "current_bytes": 400
+    },
+    {
+      "original": "07_Archive/computer(school)/과제 문제.md",
+      "current": "07_Archive/computer(school)/과제 문제.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6229,
+      "current_bytes": 6229
+    },
+    {
+      "original": "07_Archive/computer(school)/1장 암기할것.md",
+      "current": "07_Archive/computer(school)/1장 암기할것.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2615,
+      "current_bytes": 2615
+    },
+    {
+      "original": "07_Archive/computer(school)/과제 토대로 개념.md",
+      "current": "07_Archive/computer(school)/과제 토대로 개념.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3329,
+      "current_bytes": 3329
+    },
+    {
+      "original": "07_Archive/computer(school)/C(학교)/시험대비.md",
+      "current": "07_Archive/computer(school)/C(학교)/시험대비.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 9684,
+      "current_bytes": 9684
+    },
+    {
+      "original": "07_Archive/computer(school)/C(학교)/2주차.md",
+      "current": "07_Archive/computer(school)/C(학교)/2주차.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 663,
+      "current_bytes": 663
+    },
+    {
+      "original": "07_Archive/computer(school)/C(학교)/시험대비 챗지피티와의 대화.md",
+      "current": "07_Archive/computer(school)/C(학교)/시험대비 챗지피티와의 대화.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 633,
+      "current_bytes": 633
+    },
+    {
+      "original": "07_Archive/computer(school)/C(학교)/C와 자바 차이점.md",
+      "current": "07_Archive/computer(school)/C(학교)/C와 자바 차이점.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3752,
+      "current_bytes": 3752
+    },
+    {
+      "original": "07_Archive/computer(school)/C(학교)/포인터.md",
+      "current": "07_Archive/computer(school)/C(학교)/포인터.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3168,
+      "current_bytes": 3168
+    },
+    {
+      "original": "07_Archive/computer(school)/C(학교)/시험대비2.md",
+      "current": "07_Archive/computer(school)/C(학교)/시험대비2.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6931,
+      "current_bytes": 6931
+    },
+    {
+      "original": "07_Archive/인프런_자바와 스프링 부트로 생애 최초 서버만들기/무제 복사.md",
+      "current": "07_Archive/인프런_자바와 스프링 부트로 생애 최초 서버만들기/무제 복사.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6802,
+      "current_bytes": 6802
+    },
+    {
+      "original": "07_Archive/인프런_자바와 스프링 부트로 생애 최초 서버만들기/자바와 스프링 부트로 생애 최초 서버만들기.md",
+      "current": "07_Archive/인프런_자바와 스프링 부트로 생애 최초 서버만들기/자바와 스프링 부트로 생애 최초 서버만들기.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 86936,
+      "current_bytes": 86936
+    },
+    {
+      "original": "07_Archive/인프런_자바와 스프링 부트로 생애 최초 서버만들기/요약) 자바와 스프링 부트로 생애 최초 서버만들기.md",
+      "current": "07_Archive/인프런_자바와 스프링 부트로 생애 최초 서버만들기/요약) 자바와 스프링 부트로 생애 최초 서버만들기.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4254,
+      "current_bytes": 4254
+    },
+    {
+      "original": "07_Archive/혼자서공부하는c언어/챕터 1,2,3,4(p628).md",
+      "current": "07_Archive/혼자서공부하는c언어/챕터 1,2,3,4(p628).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2335,
+      "current_bytes": 2335
+    },
+    {
+      "original": "07_Archive/혼자서공부하는c언어/일단표준라이브러리함수정리.md",
+      "current": "07_Archive/혼자서공부하는c언어/일단표준라이브러리함수정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2106,
+      "current_bytes": 2106
+    },
+    {
+      "original": "07_Archive/자바의 정석/11.Collections Framework.md",
+      "current": "07_Archive/자바의 정석/11.Collections Framework.md",
+      "mapped": false,
+      "status": "link_destinations_only",
+      "original_bytes": 2657,
+      "current_bytes": 3383
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/vs.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/vs.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 307,
+      "current_bytes": 307
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/Vector_class.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/Vector_class.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 37,
+      "current_bytes": 37
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/LinkedHashSet_class.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/LinkedHashSet_class.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5,
+      "current_bytes": 5
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/ArrayList_class.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/ArrayList_class.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 209,
+      "current_bytes": 209
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/Iterator_class.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/Iterator_class.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 67,
+      "current_bytes": 67
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/LinkedHashMap_class.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/TreeMap_class.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 4,
+      "current_bytes": 4
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/Stack_class.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/Stack_class.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 429,
+      "current_bytes": 429
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/ListIterator_class.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/ListIterator_class.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 47,
+      "current_bytes": 47
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/Deque_interface.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/Deque_interface.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 230,
+      "current_bytes": 230
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/how.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/how.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 668,
+      "current_bytes": 668
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/Map_interface.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/Map_interface.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 114,
+      "current_bytes": 114
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/Hashset_class.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/Hashset_class.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 52,
+      "current_bytes": 52
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/컬렉션프레임워ㅎ.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/컬렉션프레임워ㅎ.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6302,
+      "current_bytes": 6302
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/TreeSet_class.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/TreeSet_class.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4,
+      "current_bytes": 4
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/TreeMap_class.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/TreeMap_class.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4,
+      "current_bytes": 4
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/List_interface.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/List_interface.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 187,
+      "current_bytes": 187
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/Queue_interface.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/Queue_interface.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 515,
+      "current_bytes": 515
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/11flow.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/11flow.md",
+      "mapped": false,
+      "status": "link_destinations_only",
+      "original_bytes": 2057,
+      "current_bytes": 2051
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/HashMap_class.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/HashMap_class.md",
+      "mapped": false,
+      "status": "link_destinations_only",
+      "original_bytes": 193,
+      "current_bytes": 187
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/Set_interface.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/Set_interface.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 94,
+      "current_bytes": 94
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/Properties_class.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/Properties_class.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5,
+      "current_bytes": 5
+    },
+    {
+      "original": "07_Archive/자바의 정석/컬렉션프레임워크/LinkedList_class.md",
+      "current": "07_Archive/자바의 정석/컬렉션프레임워크/LinkedList_class.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 285,
+      "current_bytes": 285
+    },
+    {
+      "original": "07_Archive/학교_네트워크프로그래밍/중간고사.md",
+      "current": "07_Archive/학교_네트워크프로그래밍/중간고사.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 16188,
+      "current_bytes": 16188
+    },
+    {
+      "original": "07_Archive/학교_네트워크프로그래밍/리눅스에서 socket(AF_INET, SOCK_STREAM, 0) 호출 시 내부 동작 분석 보고서.md",
+      "current": "07_Archive/학교_네트워크프로그래밍/리눅스에서 socket(AF_INET, SOCK_STREAM, 0) 호출 시 내부 동작 분석 보고서.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5440,
+      "current_bytes": 5440
+    },
+    {
+      "original": "07_Archive/학교_네트워크프로그래밍/과제.md",
+      "current": "07_Archive/학교_네트워크프로그래밍/과제.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 27656,
+      "current_bytes": 27656
+    },
+    {
+      "original": "07_Archive/학교_네트워크프로그래밍/중간.md",
+      "current": "07_Archive/학교_네트워크프로그래밍/중간.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 27778,
+      "current_bytes": 27778
+    },
+    {
+      "original": "07_Archive/운영체제/세션.md",
+      "current": "07_Archive/운영체제/세션.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 596,
+      "current_bytes": 596
+    },
+    {
+      "original": "07_Archive/운영체제/운영체제의 큰 그림.md",
+      "current": "07_Archive/운영체제/운영체제의 큰 그림.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1742,
+      "current_bytes": 1742
+    },
+    {
+      "original": "07_Archive/운영체제/운영체제를 알아야 하는 이유.md",
+      "current": "07_Archive/운영체제/운영체제를 알아야 하는 이유.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3033,
+      "current_bytes": 3033
+    },
+    {
+      "original": "07_Archive/운영체제/터미널.md",
+      "current": "07_Archive/운영체제/터미널.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 734,
+      "current_bytes": 734
+    },
+    {
+      "original": "07_Archive/운영체제/운영체제(학교)/5장 과제.md",
+      "current": "07_Archive/운영체제/운영체제(학교)/5장 과제.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 888,
+      "current_bytes": 888
+    },
+    {
+      "original": "07_Archive/핵심데이터 모델링/흐름요ㅛ약2.md",
+      "current": "07_Archive/핵심데이터 모델링/흐름요ㅛ약2.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2390,
+      "current_bytes": 2390
+    },
+    {
+      "original": "07_Archive/핵심데이터 모델링/more.md",
+      "current": "07_Archive/핵심데이터 모델링/more.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 10566,
+      "current_bytes": 10566
+    },
+    {
+      "original": "07_Archive/핵심데이터 모델링/db_ dbms_.md",
+      "current": "07_Archive/핵심데이터 모델링/db_ dbms_.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 938,
+      "current_bytes": 938
+    },
+    {
+      "original": "07_Archive/핵심데이터 모델링/전체흐름정리.md",
+      "current": "07_Archive/핵심데이터 모델링/전체흐름정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 10726,
+      "current_bytes": 10726
+    },
+    {
+      "original": "07_Archive/핵심데이터 모델링/chat gpt rmis function.md",
+      "current": "07_Archive/핵심데이터 모델링/chat gpt rmis function.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8637,
+      "current_bytes": 8637
+    },
+    {
+      "original": "07_Archive/핵심데이터 모델링/index.md",
+      "current": "07_Archive/핵심데이터 모델링/index.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3349,
+      "current_bytes": 3349
+    },
+    {
+      "original": "07_Archive/핵심데이터 모델링/흐름 요약.md",
+      "current": "07_Archive/핵심데이터 모델링/흐름 요약.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2670,
+      "current_bytes": 2670
+    },
+    {
+      "original": "07_Archive/핵심데이터 모델링/chatgpt er,rm,rdm차이.md",
+      "current": "07_Archive/핵심데이터 모델링/chatgpt er,rm,rdm차이.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 277,
+      "current_bytes": 277
+    },
+    {
+      "original": "07_Archive/이산구조론/중간답.md",
+      "current": "07_Archive/이산구조론/중간답.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 312,
+      "current_bytes": 312
+    },
+    {
+      "original": "07_Archive/이산구조론/과제 답.md",
+      "current": "07_Archive/이산구조론/과제 답.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 966,
+      "current_bytes": 966
+    },
+    {
+      "original": "07_Archive/이산구조론/과제.md",
+      "current": "07_Archive/이산구조론/과제.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2585,
+      "current_bytes": 2585
+    },
+    {
+      "original": "07_Archive/이산구조론/중간.md",
+      "current": "07_Archive/이산구조론/중간.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1561,
+      "current_bytes": 1561
+    },
+    {
+      "original": "07_Archive/학교_db/데이터베이스 예상출제문제.md",
+      "current": "07_Archive/학교_db/데이터베이스 예상출제문제.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 43589,
+      "current_bytes": 43589
+    },
+    {
+      "original": "07_Archive/학교_db/데이터베이스 시험 목차.md",
+      "current": "07_Archive/학교_db/데이터베이스 시험 목차.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2664,
+      "current_bytes": 2664
+    },
+    {
+      "original": "07_Archive/학교_db/데이터베이스 예상출제문제_중요도높음.md",
+      "current": "07_Archive/학교_db/데이터베이스 예상출제문제_중요도높음.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 29908,
+      "current_bytes": 29908
+    },
+    {
+      "original": "02_Inbox/Oracle(PL,SQL) 변수 선언 부분에 사용할 수 있는 변수의 종류 1.md",
+      "current": "02_Inbox/Oracle(PL,SQL) 변수 선언 부분에 사용할 수 있는 변수의 종류.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 6155,
+      "current_bytes": 6153
+    },
+    {
+      "original": "02_Inbox/향상된 for문.md",
+      "current": "02_Inbox/향상된 for문.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 211,
+      "current_bytes": 211
+    },
+    {
+      "original": "02_Inbox/[Seed] 리눅스 정리1.md",
+      "current": "02_Inbox/리눅스 정리1.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 148,
+      "current_bytes": 148
+    },
+    {
+      "original": "02_Inbox/C언어의 구조체에서 깊은복사를 원한다면, 포인터로 선언해라.md",
+      "current": "02_Inbox/C언어의 구조체에서 깊은복사를 원한다면, 포인터로 선언해라 1.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 6169,
+      "current_bytes": 6169
+    },
+    {
+      "original": "02_Inbox/스프링부트프로젝트생성.md",
+      "current": "02_Inbox/스프링부트프로젝트생성.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3708,
+      "current_bytes": 3708
+    },
+    {
+      "original": "02_Inbox/알고리즘_정렬_선택,삽입,버블,쉘.md",
+      "current": "02_Inbox/알고리즘_정렬_선택,삽입,버블,쉘.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4439,
+      "current_bytes": 4439
+    },
+    {
+      "original": "02_Inbox/JPA cascade ,orphanRemoval 1.md",
+      "current": "20_지식/Java·Spring/JPA cascade ,orphanRemoval.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 8292,
+      "current_bytes": 9712
+    },
+    {
+      "original": "02_Inbox/코테 유형최소정리.md",
+      "current": "02_Inbox/코테 유형최소정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 50191,
+      "current_bytes": 50191
+    },
+    {
+      "original": "02_Inbox/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다.md",
+      "current": "02_Inbox/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 7727,
+      "current_bytes": 7727
+    },
+    {
+      "original": "02_Inbox/임베디드 값타입과 ENUM의 차이.md",
+      "current": "02_Inbox/임베디드 값타입과 ENUM의 차이.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 385,
+      "current_bytes": 385
+    },
+    {
+      "original": "02_Inbox/누가 Promise를받나 (메서드체이닝).md",
+      "current": "02_Inbox/누가 Promise를받나 (메서드체이닝).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2214,
+      "current_bytes": 2214
+    },
+    {
+      "original": "02_Inbox/파이썬,자바,C에서의 해시테이블구현의 차이 1.md",
+      "current": "02_Inbox/파이썬,자바,C에서의 해시테이블구현의 차이.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 9940,
+      "current_bytes": 9940
+    },
+    {
+      "original": "02_Inbox/무제 4.md",
+      "current": "02_Inbox/무제 4.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5198,
+      "current_bytes": 5198
+    },
+    {
+      "original": "02_Inbox/JPA EntityManager 치트시트 1.md",
+      "current": "02_Inbox/JPA EntityManager 치트시트.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 17881,
+      "current_bytes": 17871
+    },
+    {
+      "original": "02_Inbox/파이썬 코딩용 문법정리.md",
+      "current": "02_Inbox/파이썬 코딩용 문법정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 43284,
+      "current_bytes": 43284
+    },
+    {
+      "original": "02_Inbox/DB보안 기말 정제.md",
+      "current": "02_Inbox/DB보안 기말 정제.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 28538,
+      "current_bytes": 28538
+    },
+    {
+      "original": "02_Inbox/assertThat(actual).isEqualTo(expected)란 1.md",
+      "current": "02_Inbox/assertThat(actual).isEqualTo(expected)란.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3206,
+      "current_bytes": 3206
+    },
+    {
+      "original": "02_Inbox/야매로 이해한 주인의 개념.md",
+      "current": "02_Inbox/야매로 이해한 주인의 개념.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4415,
+      "current_bytes": 4415
+    },
+    {
+      "original": "02_Inbox/오픈클로가 직접 컴퓨터를 제어해 os를 대체하는가_ 1.md",
+      "current": "02_Inbox/오픈클로가 직접 컴퓨터를 제어해 os를 대체하는가_.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3026,
+      "current_bytes": 3026
+    },
+    {
+      "original": "02_Inbox/객체 출력시 주의할점.md",
+      "current": "02_Inbox/객체 출력시 주의할점.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2082,
+      "current_bytes": 2082
+    },
+    {
+      "original": "02_Inbox/코딩테스트 유용한 패턴 1.md",
+      "current": "02_Inbox/코딩테스트 유용한 패턴.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 916,
+      "current_bytes": 914
+    },
+    {
+      "original": "02_Inbox/{S} 동적 메모리 할당.md",
+      "current": "02_Inbox/{S} 동적 메모리 할당.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 14173,
+      "current_bytes": 14173
+    },
+    {
+      "original": "02_Inbox/무제.md",
+      "current": "02_Inbox/무제.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1156,
+      "current_bytes": 1156
+    },
+    {
+      "original": "02_Inbox/RestAPi.md",
+      "current": "02_Inbox/RestAPi.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 260,
+      "current_bytes": 260
+    },
+    {
+      "original": "02_Inbox/중간정리_리눅스시스템(학교) 1.md",
+      "current": "02_Inbox/중간정리_리눅스시스템(학교).md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 15563,
+      "current_bytes": 15563
+    },
+    {
+      "original": "02_Inbox/자료구조의 Key와 JCA key의 차이.md",
+      "current": "02_Inbox/자료구조의 Key와 JCA key의 차이.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3725,
+      "current_bytes": 3725
+    },
+    {
+      "original": "02_Inbox/ORACLE의 제약, 프로시저, 함수, 뷰, 인덱스, 암호화, 트리거 총정리 1.md",
+      "current": "02_Inbox/ORACLE의 제약, 프로시저, 함수, 뷰, 인덱스, 암호화, 트리거 총정리.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 24996,
+      "current_bytes": 24990
+    },
+    {
+      "original": "02_Inbox/{S} 김영한_자바기초.md",
+      "current": "02_Inbox/{S} 김영한_자바기초.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 333,
+      "current_bytes": 333
+    },
+    {
+      "original": "02_Inbox/db보안 기말 1.md",
+      "current": "02_Inbox/db보안 기말.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 60910,
+      "current_bytes": 60910
+    },
+    {
+      "original": "02_Inbox/JPA_업데이트·동기화_흐름(persist_remove_flush_commit) 1.md",
+      "current": "02_Inbox/JPA_업데이트·동기화_흐름(persist_remove_flush_commit).md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 5382,
+      "current_bytes": 5382
+    },
+    {
+      "original": "02_Inbox/시스템 프로그래밍 2026.03.12.md",
+      "current": "02_Inbox/시스템 프로그래밍 2026.03.12.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 36887,
+      "current_bytes": 36887
+    },
+    {
+      "original": "02_Inbox/Hashmap은 왜 해시라는 중간절차를 둘까_.md",
+      "current": "02_Inbox/Hashmap은 왜 해시라는 중간절차를 둘까_.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 11198,
+      "current_bytes": 11198
+    },
+    {
+      "original": "02_Inbox/[Seed] 첫번째프로젝트.md",
+      "current": "02_Inbox/첫번째프로젝트.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3582,
+      "current_bytes": 3582
+    },
+    {
+      "original": "02_Inbox/시프 모든 문제 정리.md",
+      "current": "02_Inbox/시프 모든 문제 정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 26396,
+      "current_bytes": 26396
+    },
+    {
+      "original": "02_Inbox/[Seed] SSAFY 에세이 작성 이렇게 해보세요!.md",
+      "current": "02_Inbox/[Seed] SSAFY 에세이 작성 이렇게 해보세요!.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 13553,
+      "current_bytes": 13553
+    },
+    {
+      "original": "02_Inbox/수원대 아이디어톤 제출용.md",
+      "current": "02_Inbox/수원대 아이디어톤 제출용.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8712,
+      "current_bytes": 8712
+    },
+    {
+      "original": "02_Inbox/노트쓰는법_정리한 노트에 대한 이 내용을 왜 중요하다고 생각했는지 내 생각을 제목으로 설정한다 1.md",
+      "current": "02_Inbox/노트쓰는법_정리한 노트에 대한 이 내용을 왜 중요하다고 생각했는지 내 생각을 제목으로 설정한다.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 21371,
+      "current_bytes": 21371
+    },
+    {
+      "original": "02_Inbox/@RequestParam(_ㅇㅇ_) String ㅇㅇ 에서 ㅇㅇ은 항상 같아야하나_ 둘 차이가 뭐지_ 1.md",
+      "current": "02_Inbox/@RequestParam(_ㅇㅇ_) String ㅇㅇ 에서 ㅇㅇ은 항상 같아야하나_ 둘 차이가 뭐지_.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 1037,
+      "current_bytes": 1037
+    },
+    {
+      "original": "02_Inbox/JVM 메모리 힙(heap)은 트리 자료구조 heap의 구현이 아니다 1.md",
+      "current": "02_Inbox/JVM 메모리 힙(heap)은 트리 자료구조 heap의 구현이 아니다.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 5969,
+      "current_bytes": 5969
+    },
+    {
+      "original": "02_Inbox/jsx, 자바스크립트객체, DOM, 가상DOM를 구별해보자 그리고 전체동작흐름.md",
+      "current": "02_Inbox/jsx, 자바스크립트객체, DOM, 가상DOM를 구별해보자 그리고 전체동작흐름.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3301,
+      "current_bytes": 3301
+    },
+    {
+      "original": "02_Inbox/다대다매핑구현(JoinTable).md",
+      "current": "02_Inbox/다대다매핑구현(JoinTable).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2589,
+      "current_bytes": 2589
+    },
+    {
+      "original": "02_Inbox/학교 DB벼락치기(실습)-gpt 1.md",
+      "current": "02_Inbox/학교 DB벼락치기(실습)-gpt.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 23256,
+      "current_bytes": 23256
+    },
+    {
+      "original": "02_Inbox/배열의 효율적탐색_투포인터.md",
+      "current": "02_Inbox/배열의 효율적탐색_투포인터.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2124,
+      "current_bytes": 2124
+    },
+    {
+      "original": "02_Inbox/정처기 25년 1회차 1.md",
+      "current": "02_Inbox/정처기 25년 1회차.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 113412,
+      "current_bytes": 113412
+    },
+    {
+      "original": "02_Inbox/목적파일과 실행파일의 차이와 명령어와 Makefile 빌드 시스템.md",
+      "current": "02_Inbox/목적파일과 실행파일의 차이와 명령어와 Makefile 빌드 시스템.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5885,
+      "current_bytes": 5885
+    },
+    {
+      "original": "02_Inbox/첫번째프로젝트.md",
+      "current": "02_Inbox/첫번째프로젝트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3582,
+      "current_bytes": 3582
+    },
+    {
+      "original": "02_Inbox/수원대 아이디어톤.md",
+      "current": "02_Inbox/수원대 아이디어톤.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8740,
+      "current_bytes": 8740
+    },
+    {
+      "original": "02_Inbox/비동기와 동기의 차이.md",
+      "current": "02_Inbox/비동기와 동기의 차이.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 843,
+      "current_bytes": 843
+    },
+    {
+      "original": "02_Inbox/시스템프로그래밍 중간고사.md",
+      "current": "02_Inbox/시스템프로그래밍 중간고사.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 67196,
+      "current_bytes": 67196
+    },
+    {
+      "original": "02_Inbox/주입받을 멤버변수선언 1.md",
+      "current": "02_Inbox/주입받을 멤버변수선언.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 4997,
+      "current_bytes": 4981
+    },
+    {
+      "original": "02_Inbox/메모리는 스스로 할당 해제가 되는공간, 할당해제를 개발자가 하는공간 이렇게 나누어진것 1.md",
+      "current": "02_Inbox/메모리는 스스로 할당 해제가 되는공간, 할당해제를 개발자가 하는공간 이렇게 나누어진것 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 194,
+      "current_bytes": 194
+    },
+    {
+      "original": "02_Inbox/분포도.md",
+      "current": "02_Inbox/분포도.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2250,
+      "current_bytes": 2250
+    },
+    {
+      "original": "02_Inbox/시스템 프로그래밍 2026.04.09.md",
+      "current": "02_Inbox/시스템 프로그래밍 2026.04.09.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1454,
+      "current_bytes": 1454
+    },
+    {
+      "original": "02_Inbox/인증 1.md",
+      "current": "02_Inbox/인증.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 16267,
+      "current_bytes": 16249
+    },
+    {
+      "original": "02_Inbox/클래스 생성후 관계와 어노테이션 붙이기 1.md",
+      "current": "02_Inbox/클래스 생성후 관계와 어노테이션 붙이기.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 5115,
+      "current_bytes": 5115
+    },
+    {
+      "original": "02_Inbox/6장을 건너뛰어도되는이유와 최소한의 개념정리.md",
+      "current": "02_Inbox/6장을 건너뛰어도되는이유와 최소한의 개념정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3080,
+      "current_bytes": 3080
+    },
+    {
+      "original": "02_Inbox/JPA 연관관계 기초.md",
+      "current": "02_Inbox/JPA 연관관계 기초.md",
+      "mapped": false,
+      "status": "link_destinations_only",
+      "original_bytes": 16171,
+      "current_bytes": 16597
+    },
+    {
+      "original": "02_Inbox/입력검증.md",
+      "current": "02_Inbox/입력검증.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4774,
+      "current_bytes": 4774
+    },
+    {
+      "original": "02_Inbox/JPA 쓰기,테스트시 =트랜잭션 필수 1.md",
+      "current": "02_Inbox/JPA 쓰기,테스트시 =트랜잭션 필수.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 2227,
+      "current_bytes": 2227
+    },
+    {
+      "original": "02_Inbox/정처기 25년 2회차.md",
+      "current": "02_Inbox/정처기 25년 2회차.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 49525,
+      "current_bytes": 49525
+    },
+    {
+      "original": "02_Inbox/인텔리제이 단축키 1.md",
+      "current": "02_Inbox/인텔리제이 단축키.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3481,
+      "current_bytes": 3481
+    },
+    {
+      "original": "02_Inbox/mermaid 문법.md",
+      "current": "02_Inbox/mermaid 문법.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3901,
+      "current_bytes": 3901
+    },
+    {
+      "original": "02_Inbox/객체를 생성할때 생성시점을 메서드화해서 생성시점을 단일화 하자 1.md",
+      "current": "02_Inbox/객체를 생성할때 생성시점을 메서드화해서 생성시점을 단일화 하자.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3061,
+      "current_bytes": 3061
+    },
+    {
+      "original": "02_Inbox/오픈클로가 직접 컴퓨터를 제어해 os를 대체하는가_.md",
+      "current": "02_Inbox/오픈클로가 직접 컴퓨터를 제어해 os를 대체하는가_.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3026,
+      "current_bytes": 3026
+    },
+    {
+      "original": "02_Inbox/배열의 효율적탐색_투포인터 1.md",
+      "current": "02_Inbox/배열의 효율적탐색_투포인터.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 2124,
+      "current_bytes": 2124
+    },
+    {
+      "original": "02_Inbox/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+      "current": "02_Inbox/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 15613,
+      "current_bytes": 15613
+    },
+    {
+      "original": "02_Inbox/JPA와 PostgreSQL의 역할 분담.md",
+      "current": "02_Inbox/JPA와 PostgreSQL의 역할 분담.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1134,
+      "current_bytes": 1134
+    },
+    {
+      "original": "02_Inbox/동적쿼리개발 1.md",
+      "current": "02_Inbox/동적쿼리개발.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 5554,
+      "current_bytes": 5554
+    },
+    {
+      "original": "02_Inbox/어노테이션 총정리(GPT) 1.md",
+      "current": "02_Inbox/어노테이션 총정리(GPT).md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 39019,
+      "current_bytes": 39013
+    },
+    {
+      "original": "02_Inbox/{S} 브랜치+커밋규약.md",
+      "current": "02_Inbox/{S} 브랜치+커밋규약.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3146,
+      "current_bytes": 3146
+    },
+    {
+      "original": "02_Inbox/리눅스명령어와 개념정리 1.md",
+      "current": "02_Inbox/리눅스명령어와 개념정리.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 51254,
+      "current_bytes": 51254
+    },
+    {
+      "original": "02_Inbox/핸들러매핑.md",
+      "current": "02_Inbox/핸들러매핑.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2189,
+      "current_bytes": 2189
+    },
+    {
+      "original": "02_Inbox/임베디드 값타입과 ENUM의 차이 1.md",
+      "current": "02_Inbox/임베디드 값타입과 ENUM의 차이.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 385,
+      "current_bytes": 385
+    },
+    {
+      "original": "02_Inbox/숫자단위를 암기하자.md",
+      "current": "02_Inbox/숫자단위를 암기하자.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 727,
+      "current_bytes": 727
+    },
+    {
+      "original": "02_Inbox/Stream 정리 1.md",
+      "current": "02_Inbox/Stream 정리.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 23212,
+      "current_bytes": 23206
+    },
+    {
+      "original": "02_Inbox/무제 1.md",
+      "current": "02_Inbox/무제 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1156,
+      "current_bytes": 1156
+    },
+    {
+      "original": "02_Inbox/리눅스 정리2 1.md",
+      "current": "02_Inbox/리눅스 정리2.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 39899,
+      "current_bytes": 39899
+    },
+    {
+      "original": "02_Inbox/주입받을 멤버변수선언.md",
+      "current": "02_Inbox/주입받을 멤버변수선언.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4981,
+      "current_bytes": 4981
+    },
+    {
+      "original": "02_Inbox/JPA 연관관계 실무 가이드 (성능, 안티패턴, 운영 팁) 1.md",
+      "current": "02_Inbox/JPA 연관관계 실무 가이드 (성능, 안티패턴, 운영 팁).md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 6658,
+      "current_bytes": 6764
+    },
+    {
+      "original": "02_Inbox/정규식 1.md",
+      "current": "02_Inbox/정규식.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 5775,
+      "current_bytes": 5769
+    },
+    {
+      "original": "02_Inbox/{S} 김영한 응용1.md",
+      "current": "02_Inbox/{S} 김영한 응용1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 11562,
+      "current_bytes": 11562
+    },
+    {
+      "original": "02_Inbox/향상된 for문(for-each)루프 1.md",
+      "current": "02_Inbox/향상된 for문(for-each)루프.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 2352,
+      "current_bytes": 2352
+    },
+    {
+      "original": "02_Inbox/DB테이블의 index 1.md",
+      "current": "02_Inbox/DB테이블의 index.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 702,
+      "current_bytes": 702
+    },
+    {
+      "original": "02_Inbox/ip vs mac.md",
+      "current": "02_Inbox/ip vs mac 1.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 2836,
+      "current_bytes": 2836
+    },
+    {
+      "original": "02_Inbox/{S} 면접을 위한 cs 공부계획.md",
+      "current": "02_Inbox/{S} 면접을 위한 cs 공부계획.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 9647,
+      "current_bytes": 9647
+    },
+    {
+      "original": "02_Inbox/[Seed] 숫자단위를 암기하자.md",
+      "current": "02_Inbox/숫자단위를 암기하자.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 727,
+      "current_bytes": 727
+    },
+    {
+      "original": "02_Inbox/JoinTable이 생성하는 연결테이블이 엔티티가 아닌이유 1.md",
+      "current": "02_Inbox/JoinTable이 생성하는 연결테이블이 엔티티가 아닌이유.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 3035,
+      "current_bytes": 3025
+    },
+    {
+      "original": "02_Inbox/함수와 메서드의 차이.md",
+      "current": "02_Inbox/함수와 메서드의 차이.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4533,
+      "current_bytes": 4533
+    },
+    {
+      "original": "02_Inbox/실무_모든 명단 배열과 한 명 뺀 배열을 주고 그 한 명을 찾아라 1.md",
+      "current": "02_Inbox/실무_모든 명단 배열과 한 명 뺀 배열을 주고 그 한 명을 찾아라.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 5011,
+      "current_bytes": 5011
+    },
+    {
+      "original": "02_Inbox/인증.md",
+      "current": "02_Inbox/인증.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 16249,
+      "current_bytes": 16249
+    },
+    {
+      "original": "02_Inbox/스프링test정리 1.md",
+      "current": "02_Inbox/스프링test정리.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 5879,
+      "current_bytes": 5879
+    },
+    {
+      "original": "02_Inbox/java와 스프링컨트롤러, 리액트에서의 return의 차이 1.md",
+      "current": "02_Inbox/java와 스프링컨트롤러, 리액트에서의 return의 차이.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 2090,
+      "current_bytes": 2084
+    },
+    {
+      "original": "02_Inbox/자바스크립트의 NULL NAN undefined.md",
+      "current": "02_Inbox/자바스크립트의 NULL NAN undefined 1.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3270,
+      "current_bytes": 3270
+    },
+    {
+      "original": "02_Inbox/자바에선 프록시와 aspect으로 파이썬의 데코레이터_함수에 기능추가을 구현한다. 1.md",
+      "current": "02_Inbox/자바에선 프록시와 aspect으로 파이썬의 데코레이터_함수에 기능추가을 구현한다..md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3869,
+      "current_bytes": 3869
+    },
+    {
+      "original": "02_Inbox/시프 문제정리.md",
+      "current": "02_Inbox/시프 문제정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 28058,
+      "current_bytes": 28058
+    },
+    {
+      "original": "02_Inbox/데이터베이스에서의 표현vs 객체에서의 표현 1.md",
+      "current": "02_Inbox/데이터베이스에서의 표현vs 객체에서의 표현.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 2502,
+      "current_bytes": 2498
+    },
+    {
+      "original": "02_Inbox/정처기 이론기반 문제풀이_이론편.md",
+      "current": "02_Inbox/정처기 이론기반 문제풀이_이론편.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 790,
+      "current_bytes": 790
+    },
+    {
+      "original": "02_Inbox/알고리즘 학교수업기반(정렬 등)_신호진 1.md",
+      "current": "02_Inbox/알고리즘 학교수업기반(정렬 등)_신호진 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 114022,
+      "current_bytes": 114022
+    },
+    {
+      "original": "02_Inbox/파이썬 코딩테스트 로직 모음 1.md",
+      "current": "02_Inbox/파이썬 코딩테스트 로직 모음.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 4100,
+      "current_bytes": 4100
+    },
+    {
+      "original": "02_Inbox/리눅스 파일시스템 구조.md",
+      "current": "02_Inbox/리눅스 파일시스템 구조 1.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 43826,
+      "current_bytes": 43826
+    },
+    {
+      "original": "02_Inbox/헬스체크와 요청로그 1.md",
+      "current": "02_Inbox/헬스체크와 요청로그.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 18030,
+      "current_bytes": 18030
+    },
+    {
+      "original": "02_Inbox/등록 API 작성논리.md",
+      "current": "02_Inbox/등록 API 작성논리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 11072,
+      "current_bytes": 11072
+    },
+    {
+      "original": "02_Inbox/자바와 파이썬의 동작본질차이 1.md",
+      "current": "02_Inbox/자바와 파이썬의 동작본질차이.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 15431,
+      "current_bytes": 15431
+    },
+    {
+      "original": "02_Inbox/첫프로젝트실크송ver1의 개선 1.md",
+      "current": "02_Inbox/첫프로젝트실크송ver1의 개선.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 22920,
+      "current_bytes": 22920
+    },
+    {
+      "original": "02_Inbox/객체를 생성할때 생성시점을 메서드화해서 생성시점을 단일화 하자.md",
+      "current": "02_Inbox/객체를 생성할때 생성시점을 메서드화해서 생성시점을 단일화 하자.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3061,
+      "current_bytes": 3061
+    },
+    {
+      "original": "02_Inbox/코딩테스트 유용한 패턴.md",
+      "current": "02_Inbox/코딩테스트 유용한 패턴.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 914,
+      "current_bytes": 914
+    },
+    {
+      "original": "02_Inbox/리눅스 파일시스템 구조 1.md",
+      "current": "02_Inbox/리눅스 파일시스템 구조 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 43826,
+      "current_bytes": 43826
+    },
+    {
+      "original": "02_Inbox/첫프로젝트실크송ver1의 개선.md",
+      "current": "02_Inbox/첫프로젝트실크송ver1의 개선.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 22920,
+      "current_bytes": 22920
+    },
+    {
+      "original": "02_Inbox/스프링빈생명주기와 유효성검증.md",
+      "current": "02_Inbox/스프링빈생명주기와 유효성검증.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4234,
+      "current_bytes": 4234
+    },
+    {
+      "original": "02_Inbox/SQL 논리적 실행 순서.md",
+      "current": "02_Inbox/SQL 논리적 실행 순서.md",
+      "mapped": false,
+      "status": "link_destinations_only",
+      "original_bytes": 10400,
+      "current_bytes": 10510
+    },
+    {
+      "original": "02_Inbox/자바 알고리즘 정리(최종).md",
+      "current": "02_Inbox/자바 알고리즘 정리(최종).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 43516,
+      "current_bytes": 43516
+    },
+    {
+      "original": "02_Inbox/논리적인 경로, 통로, 연결의 의미 1.md",
+      "current": "02_Inbox/논리적인 경로, 통로, 연결의 의미.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 751,
+      "current_bytes": 751
+    },
+    {
+      "original": "02_Inbox/JPA 연관관계 매핑 전략.md",
+      "current": "02_Inbox/JPA 연관관계 매핑 전략.md",
+      "mapped": false,
+      "status": "link_destinations_only",
+      "original_bytes": 5937,
+      "current_bytes": 6201
+    },
+    {
+      "original": "02_Inbox/시스템콜을 안쓰고 라이브러리를 쓰는이유.md",
+      "current": "02_Inbox/시스템콜을 안쓰고 라이브러리를 쓰는이유.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1599,
+      "current_bytes": 1599
+    },
+    {
+      "original": "02_Inbox/자바의 프록시 생성과 상속.md",
+      "current": "02_Inbox/자바의 프록시 생성과 상속.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4721,
+      "current_bytes": 4721
+    },
+    {
+      "original": "02_Inbox/매서드에 배열로 받되 몇개 받을지 지정안해도 되는 문법_가변인자.md",
+      "current": "02_Inbox/매서드에 배열로 받되 몇개 받을지 지정안해도 되는 문법_가변인자.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5180,
+      "current_bytes": 5180
+    },
+    {
+      "original": "02_Inbox/ip vs mac 1.md",
+      "current": "02_Inbox/ip vs mac 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2836,
+      "current_bytes": 2836
+    },
+    {
+      "original": "02_Inbox/SQL 논리적 실행 순서 1.md",
+      "current": "02_Inbox/SQL 논리적 실행 순서.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 10412,
+      "current_bytes": 10510
+    },
+    {
+      "original": "02_Inbox/학교_중간_알고리즘_문제정리.md",
+      "current": "02_Inbox/학교_중간_알고리즘_문제정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 77009,
+      "current_bytes": 77009
+    },
+    {
+      "original": "02_Inbox/실무_모든 명단 배열과 한 명 뺀 배열을 주고 그 한 명을 찾아라.md",
+      "current": "02_Inbox/실무_모든 명단 배열과 한 명 뺀 배열을 주고 그 한 명을 찾아라.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5011,
+      "current_bytes": 5011
+    },
+    {
+      "original": "02_Inbox/시스템 프로그래밍 2026.04.17.md",
+      "current": "02_Inbox/시스템 프로그래밍 2026.04.17.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 12263,
+      "current_bytes": 12263
+    },
+    {
+      "original": "02_Inbox/ip주소와 서브넷마스크와 유효주소구하기 정리.md",
+      "current": "02_Inbox/ip주소와 서브넷마스크와 유효주소구하기 정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3863,
+      "current_bytes": 3863
+    },
+    {
+      "original": "02_Inbox/객체 출력시 주의할점 1.md",
+      "current": "02_Inbox/객체 출력시 주의할점.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 2082,
+      "current_bytes": 2082
+    },
+    {
+      "original": "02_Inbox/람다식이 뭐길래 함수처럼 동작하지_.md",
+      "current": "02_Inbox/람다식이 뭐길래 함수처럼 동작하지_.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3979,
+      "current_bytes": 3979
+    },
+    {
+      "original": "02_Inbox/정처기 이론기반 문제풀이_언어편.md",
+      "current": "02_Inbox/정처기 이론기반 문제풀이_언어편.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 32317,
+      "current_bytes": 32317
+    },
+    {
+      "original": "02_Inbox/순환 복잡도.md",
+      "current": "02_Inbox/순환 복잡도.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3384,
+      "current_bytes": 3384
+    },
+    {
+      "original": "02_Inbox/그놈의'메모장에적은글이파일저장이될때 일어나는일' 1.md",
+      "current": "02_Inbox/그놈의'메모장에적은글이파일저장이될때 일어나는일'.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 6178,
+      "current_bytes": 6178
+    },
+    {
+      "original": "02_Inbox/YML의 문자열과 KEY의 차이 1.md",
+      "current": "02_Inbox/YML의 문자열과 KEY의 차이.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 6054,
+      "current_bytes": 6050
+    },
+    {
+      "original": "02_Inbox/어노테이션 총정리(GPT).md",
+      "current": "02_Inbox/어노테이션 총정리(GPT).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 39013,
+      "current_bytes": 39013
+    },
+    {
+      "original": "02_Inbox/RestAPi 1.md",
+      "current": "02_Inbox/RestAPi.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 264,
+      "current_bytes": 260
+    },
+    {
+      "original": "02_Inbox/리눅스 예상문제 15(정리완) 1.md",
+      "current": "02_Inbox/리눅스 예상문제 15(정리완).md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 18123,
+      "current_bytes": 18123
+    },
+    {
+      "original": "02_Inbox/26_3회준비_정처기 싹 흩는 용_간략버전.md",
+      "current": "02_Inbox/26_3회준비_정처기 싹 흩는 용_간략버전.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 286929,
+      "current_bytes": 286929
+    },
+    {
+      "original": "02_Inbox/JPA vs 자바에서의 동일성 차이와 극복(영속성컨텍스트) 1.md",
+      "current": "02_Inbox/JPA vs 자바에서의 동일성 차이와 극복(영속성컨텍스트).md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 9567,
+      "current_bytes": 9567
+    },
+    {
+      "original": "02_Inbox/단축키정리.md",
+      "current": "02_Inbox/단축키정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 251,
+      "current_bytes": 251
+    },
+    {
+      "original": "02_Inbox/[Seed] 자바 알고리즘 정리(최종).md",
+      "current": "02_Inbox/자바 알고리즘 정리(최종).md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 43516,
+      "current_bytes": 43516
+    },
+    {
+      "original": "02_Inbox/데이터베이스 기말 시험한장본.md",
+      "current": "02_Inbox/데이터베이스 기말 시험한장본.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8478,
+      "current_bytes": 8478
+    },
+    {
+      "original": "02_Inbox/JPA 업데이트 전략 Dirty Checking vs Merge 1.md",
+      "current": "02_Inbox/JPA 업데이트 전략 Dirty Checking vs Merge.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 4456,
+      "current_bytes": 4454
+    },
+    {
+      "original": "02_Inbox/for, while 언제쓸까.md",
+      "current": "02_Inbox/for, while 언제쓸까.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3273,
+      "current_bytes": 3273
+    },
+    {
+      "original": "02_Inbox/환경변수 양식과, 프로그램끼리의 통신양식인 JSON.md",
+      "current": "02_Inbox/환경변수 양식과, 프로그램끼리의 통신양식인 JSON.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1869,
+      "current_bytes": 1869
+    },
+    {
+      "original": "02_Inbox/[Seed] 헷갈리는 main() 나중에 고민할것.md",
+      "current": "02_Inbox/헷갈리는 main() 나중에 고민할것.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 458,
+      "current_bytes": 458
+    },
+    {
+      "original": "02_Inbox/정규식.md",
+      "current": "02_Inbox/정규식.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5769,
+      "current_bytes": 5769
+    },
+    {
+      "original": "02_Inbox/작명 총정리.md",
+      "current": "02_Inbox/작명 총정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6410,
+      "current_bytes": 6410
+    },
+    {
+      "original": "02_Inbox/{S} 학교_리눅스시스템(신호진).md",
+      "current": "02_Inbox/{S} 학교_리눅스시스템(신호진).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 28245,
+      "current_bytes": 28245
+    },
+    {
+      "original": "02_Inbox/의존성주입 1.md",
+      "current": "02_Inbox/의존성주입.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 5723,
+      "current_bytes": 5719
+    },
+    {
+      "original": "02_Inbox/JPA 쓰기,테스트시 =트랜잭션 필수.md",
+      "current": "02_Inbox/JPA 쓰기,테스트시 =트랜잭션 필수.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2227,
+      "current_bytes": 2227
+    },
+    {
+      "original": "02_Inbox/헬스체크와 요청로그.md",
+      "current": "02_Inbox/헬스체크와 요청로그.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 18030,
+      "current_bytes": 18030
+    },
+    {
+      "original": "02_Inbox/엔디언(Endianness)과 PC의 채택 이유 1.md",
+      "current": "02_Inbox/엔디언(Endianness)과 PC의 채택 이유 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3615,
+      "current_bytes": 3615
+    },
+    {
+      "original": "02_Inbox/논리적인 경로, 통로, 연결의 의미.md",
+      "current": "02_Inbox/논리적인 경로, 통로, 연결의 의미.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 751,
+      "current_bytes": 751
+    },
+    {
+      "original": "02_Inbox/정처기 이론질문리스트_답변포함 수정본.md",
+      "current": "02_Inbox/정처기 이론질문리스트_답변포함 수정본.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 279578,
+      "current_bytes": 279578
+    },
+    {
+      "original": "02_Inbox/JPA 업데이트 전략 Dirty Checking vs Merge.md",
+      "current": "02_Inbox/JPA 업데이트 전략 Dirty Checking vs Merge.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4454,
+      "current_bytes": 4454
+    },
+    {
+      "original": "02_Inbox/데이터베이스 설계 중간고사.md",
+      "current": "02_Inbox/데이터베이스 설계 중간고사.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 67521,
+      "current_bytes": 67521
+    },
+    {
+      "original": "02_Inbox/우선순위 유형정리.md",
+      "current": "02_Inbox/우선순위 유형정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 14859,
+      "current_bytes": 14859
+    },
+    {
+      "original": "02_Inbox/mermaid 문법 1.md",
+      "current": "02_Inbox/mermaid 문법.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3901,
+      "current_bytes": 3901
+    },
+    {
+      "original": "02_Inbox/java와 스프링컨트롤러, 리액트에서의 return의 차이.md",
+      "current": "02_Inbox/java와 스프링컨트롤러, 리액트에서의 return의 차이.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2084,
+      "current_bytes": 2084
+    },
+    {
+      "original": "02_Inbox/db보안 최종기말 문법만 콜아웃 1.md",
+      "current": "02_Inbox/db보안 최종기말 문법만 콜아웃.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 19673,
+      "current_bytes": 19673
+    },
+    {
+      "original": "02_Inbox/[Seed] 노베이스 상태에서 개발 프로젝트 만드는법.md",
+      "current": "02_Inbox/노베이스 상태에서 개발 프로젝트 만드는법.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 4446,
+      "current_bytes": 4446
+    },
+    {
+      "original": "02_Inbox/시프 강의정리.md",
+      "current": "02_Inbox/시프 강의정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6324,
+      "current_bytes": 6324
+    },
+    {
+      "original": "02_Inbox/JPA 연관관계 기초 1.md",
+      "current": "02_Inbox/JPA 연관관계 기초.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 16191,
+      "current_bytes": 16597
+    },
+    {
+      "original": "02_Inbox/모든건 빈에 등록해 스프링부트가 관리하게 하는게 아니였다.md",
+      "current": "02_Inbox/모든건 빈에 등록해 스프링부트가 관리하게 하는게 아니였다.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3892,
+      "current_bytes": 3892
+    },
+    {
+      "original": "02_Inbox/파이썬의 sort()는 삽입정렬+ 합병정렬의 결합이다..md",
+      "current": "02_Inbox/파이썬의 sort()는 삽입정렬+ 합병정렬의 결합이다..md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3355,
+      "current_bytes": 3355
+    },
+    {
+      "original": "02_Inbox/무제 10.md",
+      "current": "02_Inbox/무제 10.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8476,
+      "current_bytes": 8476
+    },
+    {
+      "original": "02_Inbox/람다식이 뭐길래 함수처럼 동작하지_ 1.md",
+      "current": "02_Inbox/람다식이 뭐길래 함수처럼 동작하지_.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3979,
+      "current_bytes": 3979
+    },
+    {
+      "original": "02_Inbox/라이브러리 함수의 에러처리.md",
+      "current": "02_Inbox/라이브러리 함수의 에러처리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6053,
+      "current_bytes": 6053
+    },
+    {
+      "original": "02_Inbox/학교 DB벼락치기(실습)-gemni 1.md",
+      "current": "02_Inbox/학교 DB벼락치기(실습)-gemni.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 27250,
+      "current_bytes": 27250
+    },
+    {
+      "original": "02_Inbox/인터프리터 유무는 실행파일 생성유무와 관련되어지나_ 1.md",
+      "current": "02_Inbox/인터프리터 유무는 실행파일 생성유무와 관련되어지나_ 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 973,
+      "current_bytes": 973
+    },
+    {
+      "original": "02_Inbox/스택과 큐을 언제쓰냐, 쓰는 공통적 이유와 그 차이.md",
+      "current": "02_Inbox/스택과 큐을 언제쓰냐, 쓰는 공통적 이유와 그 차이.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 12073,
+      "current_bytes": 12073
+    },
+    {
+      "original": "02_Inbox/어노테이션 헷갈림 정리 1.md",
+      "current": "02_Inbox/어노테이션 헷갈림 정리 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6743,
+      "current_bytes": 6743
+    },
+    {
+      "original": "02_Inbox/AI 활용 MOEL Korea Coursera.md",
+      "current": "02_Inbox/AI 활용 MOEL Korea Coursera.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 15648,
+      "current_bytes": 15648
+    },
+    {
+      "original": "02_Inbox/@RequestParam(_ㅇㅇ_) String ㅇㅇ 에서 ㅇㅇ은 항상 같아야하나_ 둘 차이가 뭐지_.md",
+      "current": "02_Inbox/@RequestParam(_ㅇㅇ_) String ㅇㅇ 에서 ㅇㅇ은 항상 같아야하나_ 둘 차이가 뭐지_.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1037,
+      "current_bytes": 1037
+    },
+    {
+      "original": "02_Inbox/docker-compose.yml작성 1.md",
+      "current": "02_Inbox/docker-compose.yml작성.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 4835,
+      "current_bytes": 4835
+    },
+    {
+      "original": "02_Inbox/테이블과 데이터 그리고 조작.md",
+      "current": "02_Inbox/테이블과 데이터 그리고 조작.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3270,
+      "current_bytes": 3270
+    },
+    {
+      "original": "02_Inbox/timestamp_자동시간기록.md",
+      "current": "02_Inbox/timestamp_자동시간기록.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 14590,
+      "current_bytes": 14590
+    },
+    {
+      "original": "02_Inbox/학교 DB 벼락치키이론 1.md",
+      "current": "02_Inbox/학교 DB 벼락치키이론.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 11388,
+      "current_bytes": 11388
+    },
+    {
+      "original": "02_Inbox/DBMS 심층 분석_ 엔진 메커니즘과 SQL 최적화.md",
+      "current": "02_Inbox/DBMS 심층 분석_ 엔진 메커니즘과 SQL 최적화.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 9026,
+      "current_bytes": 9026
+    },
+    {
+      "original": "02_Inbox/학교 DB벼락치기(실습)-gemni.md",
+      "current": "02_Inbox/학교 DB벼락치기(실습)-gemni.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 27250,
+      "current_bytes": 27250
+    },
+    {
+      "original": "02_Inbox/JPA_업데이트·동기화_흐름(persist_remove_flush_commit).md",
+      "current": "02_Inbox/JPA_업데이트·동기화_흐름(persist_remove_flush_commit).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5382,
+      "current_bytes": 5382
+    },
+    {
+      "original": "02_Inbox/Redis 인프라 위임 1.md",
+      "current": "02_Inbox/Redis 인프라 위임.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 4084,
+      "current_bytes": 4084
+    },
+    {
+      "original": "02_Inbox/파이썬 알고리즘.md",
+      "current": "02_Inbox/파이썬 알고리즘.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 30065,
+      "current_bytes": 30065
+    },
+    {
+      "original": "02_Inbox/OpenApi골격 1.md",
+      "current": "02_Inbox/OpenApi골격.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 18747,
+      "current_bytes": 18741
+    },
+    {
+      "original": "02_Inbox/단축키정리 1.md",
+      "current": "02_Inbox/단축키정리.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 251,
+      "current_bytes": 251
+    },
+    {
+      "original": "02_Inbox/HTML 속성이나 DOM 프로퍼티를 사용할 때vs addEventListener쓸때의 이벤트의 이름이 다르다.md",
+      "current": "02_Inbox/HTML 속성이나 DOM 프로퍼티를 사용할 때vs addEventListener쓸때의 이벤트의 이름이 다르다.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1518,
+      "current_bytes": 1518
+    },
+    {
+      "original": "02_Inbox/시스템 프로그래밍 2026.03.19.md",
+      "current": "02_Inbox/시스템 프로그래밍 2026.03.19.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 17542,
+      "current_bytes": 17542
+    },
+    {
+      "original": "02_Inbox/정보처리기사 실기 언어정리.md",
+      "current": "02_Inbox/정보처리기사 실기 언어정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 31192,
+      "current_bytes": 31192
+    },
+    {
+      "original": "02_Inbox/@Bean과 @Component의 차이.md",
+      "current": "02_Inbox/@Bean과 @Component의 차이.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 549,
+      "current_bytes": 549
+    },
+    {
+      "original": "02_Inbox/'자바'에서의 NULL의 의미와 다른언어에서의 의미 차이.md",
+      "current": "02_Inbox/'자바'에서의 NULL의 의미와 다른언어에서의 의미 차이.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3115,
+      "current_bytes": 3115
+    },
+    {
+      "original": "02_Inbox/[Seed] 리눅스 기말 명령어흐름정리.md",
+      "current": "02_Inbox/리눅스 기말 명령어흐름정리.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 58872,
+      "current_bytes": 58872
+    },
+    {
+      "original": "02_Inbox/커널은 stat 구조체에 파일 정보를 담는다..md",
+      "current": "02_Inbox/커널은 stat 구조체에 파일 정보를 담는다..md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5274,
+      "current_bytes": 5274
+    },
+    {
+      "original": "02_Inbox/정보처리기사 실기 이론정리(일단 이것시험장에서).md",
+      "current": "02_Inbox/정보처리기사 실기 이론정리(일단 이것시험장에서).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 70088,
+      "current_bytes": 70088
+    },
+    {
+      "original": "02_Inbox/완성본 최종정리에 더 넣을것.md",
+      "current": "02_Inbox/완성본 최종정리에 더 넣을것.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 9755,
+      "current_bytes": 9755
+    },
+    {
+      "original": "02_Inbox/DBMS 심층 분석_ 엔진 메커니즘과 SQL 최적화 1.md",
+      "current": "02_Inbox/DBMS 심층 분석_ 엔진 메커니즘과 SQL 최적화.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 9028,
+      "current_bytes": 9026
+    },
+    {
+      "original": "02_Inbox/C언어의 구조체에서 깊은복사를 원한다면, 포인터로 선언해라 1.md",
+      "current": "02_Inbox/C언어의 구조체에서 깊은복사를 원한다면, 포인터로 선언해라 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6169,
+      "current_bytes": 6169
+    },
+    {
+      "original": "02_Inbox/헤더파일안의 extern 변수의 의미.md",
+      "current": "02_Inbox/헤더파일안의 extern 변수의 의미.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5419,
+      "current_bytes": 5419
+    },
+    {
+      "original": "02_Inbox/자바스크립트의 NULL NAN undefined 1.md",
+      "current": "02_Inbox/자바스크립트의 NULL NAN undefined 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3270,
+      "current_bytes": 3270
+    },
+    {
+      "original": "02_Inbox/localStorage.md",
+      "current": "02_Inbox/localStorage.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2596,
+      "current_bytes": 2596
+    },
+    {
+      "original": "02_Inbox/{S} 학교_알고리즘(신호진)_정리본.md",
+      "current": "02_Inbox/{S} 학교_알고리즘(신호진)_정리본.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 13394,
+      "current_bytes": 13394
+    },
+    {
+      "original": "02_Inbox/{S}웹 개발자가 봐야할 단 한장의 지도_널널한개발자+ai.md",
+      "current": "02_Inbox/{S}웹 개발자가 봐야할 단 한장의 지도_널널한개발자+ai.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 19186,
+      "current_bytes": 19186
+    },
+    {
+      "original": "02_Inbox/알고리즘_정렬_선택,삽입,버블,쉘 1.md",
+      "current": "02_Inbox/알고리즘_정렬_선택,삽입,버블,쉘.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 4439,
+      "current_bytes": 4439
+    },
+    {
+      "original": "02_Inbox/jsx, 자바스크립트객체, DOM, 가상DOM를 구별해보자 그리고 전체동작흐름 1.md",
+      "current": "02_Inbox/jsx, 자바스크립트객체, DOM, 가상DOM를 구별해보자 그리고 전체동작흐름.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 3305,
+      "current_bytes": 3301
+    },
+    {
+      "original": "02_Inbox/인텔리제이 단축키.md",
+      "current": "02_Inbox/인텔리제이 단축키.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3481,
+      "current_bytes": 3481
+    },
+    {
+      "original": "02_Inbox/인프런_비전공자도 이해할수있는 DB 설계 입문_실전.md",
+      "current": "02_Inbox/인프런_비전공자도 이해할수있는 DB 설계 입문_실전.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 10344,
+      "current_bytes": 10344
+    },
+    {
+      "original": "02_Inbox/파이썬 코딩테스트 로직 모음.md",
+      "current": "02_Inbox/파이썬 코딩테스트 로직 모음.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4100,
+      "current_bytes": 4100
+    },
+    {
+      "original": "02_Inbox/리눅스 기말 명령어흐름정리.md",
+      "current": "02_Inbox/리눅스 기말 명령어흐름정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 58872,
+      "current_bytes": 58872
+    },
+    {
+      "original": "02_Inbox/리눅스 정리2.md",
+      "current": "02_Inbox/리눅스 정리2.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 39899,
+      "current_bytes": 39899
+    },
+    {
+      "original": "02_Inbox/동적쿼리개발.md",
+      "current": "02_Inbox/동적쿼리개발.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5554,
+      "current_bytes": 5554
+    },
+    {
+      "original": "02_Inbox/학교_중간_알고리즘_문제정리 1.md",
+      "current": "02_Inbox/학교_중간_알고리즘_문제정리.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 77009,
+      "current_bytes": 77009
+    },
+    {
+      "original": "02_Inbox/자바에선 프록시와 aspect으로 파이썬의 데코레이터_함수에 기능추가을 구현한다..md",
+      "current": "02_Inbox/자바에선 프록시와 aspect으로 파이썬의 데코레이터_함수에 기능추가을 구현한다..md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3869,
+      "current_bytes": 3869
+    },
+    {
+      "original": "02_Inbox/docker-compose.yml작성.md",
+      "current": "02_Inbox/docker-compose.yml작성.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4835,
+      "current_bytes": 4835
+    },
+    {
+      "original": "02_Inbox/[Seed] 이거하나로종결_스프링기반풀스택무료강의.md",
+      "current": "02_Inbox/이거하나로종결_스프링기반풀스택무료강의.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 1817,
+      "current_bytes": 1817
+    },
+    {
+      "original": "02_Inbox/학교 DB 벼락치키이론.md",
+      "current": "02_Inbox/학교 DB 벼락치키이론.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 11388,
+      "current_bytes": 11388
+    },
+    {
+      "original": "02_Inbox/[Seed] (체화 ㄱ)제네릭의 역할 (JAVA).md",
+      "current": "02_Inbox/[Seed] (체화 ㄱ)제네릭의 역할 (JAVA).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 19733,
+      "current_bytes": 19733
+    },
+    {
+      "original": "02_Inbox/{S} 입사하고 공부할것.md",
+      "current": "02_Inbox/{S} 입사하고 공부할것.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 680,
+      "current_bytes": 680
+    },
+    {
+      "original": "02_Inbox/정처기 이론질문리스트_답변포함 최종.md",
+      "current": "02_Inbox/정처기 이론질문리스트_답변포함 최종.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 274527,
+      "current_bytes": 274527
+    },
+    {
+      "original": "02_Inbox/김영한 활용1에서의 흐름 1.md",
+      "current": "02_Inbox/김영한 활용1에서의 흐름.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 8421,
+      "current_bytes": 8421
+    },
+    {
+      "original": "02_Inbox/@Inheritance(strategy = …).md",
+      "current": "02_Inbox/@Inheritance(strategy = …).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3647,
+      "current_bytes": 3647
+    },
+    {
+      "original": "02_Inbox/[Seed] 인프런_비전공자도 이해할수있는 DB 설계 입문_실전.md",
+      "current": "02_Inbox/인프런_비전공자도 이해할수있는 DB 설계 입문_실전.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 10344,
+      "current_bytes": 10344
+    },
+    {
+      "original": "02_Inbox/자바스크립트-addEventListener 1.md",
+      "current": "02_Inbox/자바스크립트-addEventListener.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 6020,
+      "current_bytes": 6014
+    },
+    {
+      "original": "02_Inbox/c언어에서 printf와 scanf가 요구하는것과 작동방식.md",
+      "current": "02_Inbox/c언어에서 printf와 scanf가 요구하는것과 작동방식.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4400,
+      "current_bytes": 4400
+    },
+    {
+      "original": "02_Inbox/컴퓨터 시스템(32비트,64비트)을 구분하는 기준 1.md",
+      "current": "02_Inbox/컴퓨터 시스템(32비트,64비트)을 구분하는 기준 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 7805,
+      "current_bytes": 7805
+    },
+    {
+      "original": "02_Inbox/데이터베이스 모아둠.md",
+      "current": "02_Inbox/데이터베이스 모아둠.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 41376,
+      "current_bytes": 41376
+    },
+    {
+      "original": "02_Inbox/데베설계 중간 최종.md",
+      "current": "02_Inbox/데베설계 중간 최종.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 7706,
+      "current_bytes": 7706
+    },
+    {
+      "original": "02_Inbox/스프링빈생명주기와 유효성검증 1.md",
+      "current": "02_Inbox/스프링빈생명주기와 유효성검증.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 4234,
+      "current_bytes": 4234
+    },
+    {
+      "original": "02_Inbox/{S} 메모리(gemini).md",
+      "current": "02_Inbox/{S} 메모리(gemini).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 17805,
+      "current_bytes": 17805
+    },
+    {
+      "original": "02_Inbox/엔디언(Endianness)과 PC의 채택 이유.md",
+      "current": "02_Inbox/엔디언(Endianness)과 PC의 채택 이유.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3626,
+      "current_bytes": 3626
+    },
+    {
+      "original": "02_Inbox/부모의 설정은 자식에게 어떻게 전달되고, 왜 거꾸로는 안 될까__cd가 별도의 프로그램이 아닌, 쉘의 내장명령어인 이유.md",
+      "current": "02_Inbox/부모의 설정은 자식에게 어떻게 전달되고, 왜 거꾸로는 안 될까__cd가 별도의 프로그램이 아닌, 쉘의 내장명령어인 이유.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5030,
+      "current_bytes": 5030
+    },
+    {
+      "original": "02_Inbox/리눅스 모든명령어 정리 1.md",
+      "current": "02_Inbox/리눅스 모든명령어 정리.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 9358,
+      "current_bytes": 9358
+    },
+    {
+      "original": "02_Inbox/수원대 아이디어톤_알고리즘.md",
+      "current": "02_Inbox/수원대 아이디어톤_알고리즘.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3355,
+      "current_bytes": 3355
+    },
+    {
+      "original": "02_Inbox/무제 8.md",
+      "current": "02_Inbox/무제 8.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 7598,
+      "current_bytes": 7598
+    },
+    {
+      "original": "02_Inbox/정처기 싹 흩는 용.md",
+      "current": "02_Inbox/정처기 싹 흩는 용.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 281464,
+      "current_bytes": 281464
+    },
+    {
+      "original": "02_Inbox/정처기 25년 3회차.md",
+      "current": "02_Inbox/정처기 25년 3회차.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 65131,
+      "current_bytes": 65131
+    },
+    {
+      "original": "02_Inbox/메모리는 스스로 할당 해제가 되는공간, 할당해제를 개발자가 하는공간 이렇게 나누어진것.md",
+      "current": "02_Inbox/메모리는 스스로 할당 해제가 되는공간, 할당해제를 개발자가 하는공간 이렇게 나누어진것.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 198,
+      "current_bytes": 198
+    },
+    {
+      "original": "02_Inbox/JOIN...ON vs WHERE 차이.md",
+      "current": "20_지식/데이터베이스/JOIN...ON vs WHERE 차이.md",
+      "mapped": true,
+      "status": "other_changes_review",
+      "original_bytes": 3459,
+      "current_bytes": 3637
+    },
+    {
+      "original": "02_Inbox/스프링, DB 설정파일정리.md",
+      "current": "02_Inbox/스프링, DB 설정파일정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4350,
+      "current_bytes": 4350
+    },
+    {
+      "original": "02_Inbox/람다정리 1.md",
+      "current": "02_Inbox/람다정리.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 4803,
+      "current_bytes": 4803
+    },
+    {
+      "original": "02_Inbox/헷갈리는 main() 나중에 고민할것.md",
+      "current": "02_Inbox/헷갈리는 main() 나중에 고민할것.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 458,
+      "current_bytes": 458
+    },
+    {
+      "original": "02_Inbox/JPA 연관관계 매핑 전략 1.md",
+      "current": "02_Inbox/JPA 연관관계 매핑 전략.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 5969,
+      "current_bytes": 6201
+    },
+    {
+      "original": "02_Inbox/어노테이션 헷갈림 정리.md",
+      "current": "02_Inbox/어노테이션 헷갈림 정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6744,
+      "current_bytes": 6744
+    },
+    {
+      "original": "02_Inbox/JSON메소드모두정리.md",
+      "current": "02_Inbox/JSON메소드모두정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2804,
+      "current_bytes": 2804
+    },
+    {
+      "original": "02_Inbox/localStorage 1.md",
+      "current": "02_Inbox/localStorage.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 2596,
+      "current_bytes": 2596
+    },
+    {
+      "original": "02_Inbox/파이썬 코딩용 문법정리 1.md",
+      "current": "02_Inbox/파이썬 코딩용 문법정리.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 43294,
+      "current_bytes": 43284
+    },
+    {
+      "original": "02_Inbox/c언어에서 문자열 선언과 저장_포인터는 문자열의 첫글자의 시작주소를 저장한다..md",
+      "current": "02_Inbox/c언어에서 문자열 선언과 저장_포인터는 문자열의 첫글자의 시작주소를 저장한다..md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2868,
+      "current_bytes": 2868
+    },
+    {
+      "original": "02_Inbox/JOIN...ON vs WHERE 차이 1.md",
+      "current": "20_지식/데이터베이스/JOIN...ON vs WHERE 차이.md",
+      "mapped": true,
+      "status": "other_changes_review",
+      "original_bytes": 3475,
+      "current_bytes": 3637
+    },
+    {
+      "original": "02_Inbox/정처기 몰랐던것.md",
+      "current": "02_Inbox/정처기 몰랐던것.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1030,
+      "current_bytes": 1030
+    },
+    {
+      "original": "02_Inbox/Hashmap은 왜 해시라는 중간절차를 둘까_ 1.md",
+      "current": "02_Inbox/Hashmap은 왜 해시라는 중간절차를 둘까_.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 11198,
+      "current_bytes": 11198
+    },
+    {
+      "original": "02_Inbox/[Seed] 리눅스 기말시험정리(학교에서볼것).md",
+      "current": "02_Inbox/리눅스 기말시험정리(학교에서볼것).md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 40040,
+      "current_bytes": 40040
+    },
+    {
+      "original": "02_Inbox/입력검증 1.md",
+      "current": "02_Inbox/입력검증.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 4774,
+      "current_bytes": 4774
+    },
+    {
+      "original": "02_Inbox/리눅스 정리1.md",
+      "current": "02_Inbox/리눅스 정리1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 148,
+      "current_bytes": 148
+    },
+    {
+      "original": "02_Inbox/인프런_database_쉬운코딩.md",
+      "current": "02_Inbox/인프런_database_쉬운코딩.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3820,
+      "current_bytes": 3820
+    },
+    {
+      "original": "02_Inbox/클래스 생성후 관계와 어노테이션 붙이기.md",
+      "current": "02_Inbox/클래스 생성후 관계와 어노테이션 붙이기.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5115,
+      "current_bytes": 5115
+    },
+    {
+      "original": "02_Inbox/JPA와 PostgreSQL의 역할 분담 1.md",
+      "current": "02_Inbox/JPA와 PostgreSQL의 역할 분담.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 1134,
+      "current_bytes": 1134
+    },
+    {
+      "original": "02_Inbox/정리하고 삭제할것.md",
+      "current": "02_Inbox/정리하고 삭제할것.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 13650,
+      "current_bytes": 13650
+    },
+    {
+      "original": "02_Inbox/Stream 정리.md",
+      "current": "02_Inbox/Stream 정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 23206,
+      "current_bytes": 23206
+    },
+    {
+      "original": "02_Inbox/@Inheritance(strategy = …) 1.md",
+      "current": "02_Inbox/@Inheritance(strategy = …).md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3647,
+      "current_bytes": 3647
+    },
+    {
+      "original": "02_Inbox/assertThat(actual).isEqualTo(expected)란.md",
+      "current": "02_Inbox/assertThat(actual).isEqualTo(expected)란.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3206,
+      "current_bytes": 3206
+    },
+    {
+      "original": "02_Inbox/졸프_환경설정을 하며.md",
+      "current": "02_Inbox/졸프_환경설정을 하며.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8194,
+      "current_bytes": 8194
+    },
+    {
+      "original": "02_Inbox/OpenApi골격.md",
+      "current": "02_Inbox/OpenApi골격.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 18741,
+      "current_bytes": 18741
+    },
+    {
+      "original": "02_Inbox/리눅스 예상문제 15(정리완).md",
+      "current": "02_Inbox/리눅스 예상문제 15(정리완).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 18123,
+      "current_bytes": 18123
+    },
+    {
+      "original": "02_Inbox/람다정리.md",
+      "current": "02_Inbox/람다정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4803,
+      "current_bytes": 4803
+    },
+    {
+      "original": "02_Inbox/전가산기는 반가산기 2개를 합친것이다..md",
+      "current": "02_Inbox/전가산기는 반가산기 2개를 합친것이다..md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 388,
+      "current_bytes": 388
+    },
+    {
+      "original": "02_Inbox/C언어와 자바가 배열 접근을 처리하는 방식의 차이 배열인덱스를 벗어났을때 1.md",
+      "current": "02_Inbox/C언어와 자바가 배열 접근을 처리하는 방식의 차이 배열인덱스를 벗어났을때 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4975,
+      "current_bytes": 4975
+    },
+    {
+      "original": "02_Inbox/JPA 연관관계 실무 가이드 (성능, 안티패턴, 운영 팁).md",
+      "current": "02_Inbox/JPA 연관관계 실무 가이드 (성능, 안티패턴, 운영 팁).md",
+      "mapped": false,
+      "status": "link_destinations_only",
+      "original_bytes": 6638,
+      "current_bytes": 6764
+    },
+    {
+      "original": "02_Inbox/소비하는일반패턴과,소비하지 않는 전방탐색 1.md",
+      "current": "02_Inbox/소비하는일반패턴과,소비하지 않는 전방탐색.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 1353,
+      "current_bytes": 1349
+    },
+    {
+      "original": "02_Inbox/Redis 인프라 위임.md",
+      "current": "02_Inbox/Redis 인프라 위임.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4084,
+      "current_bytes": 4084
+    },
+    {
+      "original": "02_Inbox/정보처리기사 실기 벼락치기 특강.md",
+      "current": "02_Inbox/정보처리기사 실기 벼락치기 특강.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 20430,
+      "current_bytes": 20430
+    },
+    {
+      "original": "02_Inbox/누가 Promise를받나 (메서드체이닝) 1.md",
+      "current": "02_Inbox/누가 Promise를받나 (메서드체이닝).md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 2214,
+      "current_bytes": 2214
+    },
+    {
+      "original": "02_Inbox/자료구조의 Key와 JCA key의 차이 1.md",
+      "current": "02_Inbox/자료구조의 Key와 JCA key의 차이.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 3729,
+      "current_bytes": 3725
+    },
+    {
+      "original": "02_Inbox/{S} 학교_보안DB.md",
+      "current": "02_Inbox/{S} 학교_보안DB.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 34916,
+      "current_bytes": 34916
+    },
+    {
+      "original": "02_Inbox/정처기 25년 2회차 1.md",
+      "current": "02_Inbox/정처기 25년 2회차.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 49525,
+      "current_bytes": 49525
+    },
+    {
+      "original": "02_Inbox/정처기 25년 3회차 1.md",
+      "current": "02_Inbox/정처기 25년 3회차.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 65131,
+      "current_bytes": 65131
+    },
+    {
+      "original": "02_Inbox/공부할것 1.md",
+      "current": "02_Inbox/공부할것.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 58262,
+      "current_bytes": 58262
+    },
+    {
+      "original": "02_Inbox/코딩테스트 시간복잡도 1.md",
+      "current": "02_Inbox/코딩테스트 시간복잡도 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8392,
+      "current_bytes": 8392
+    },
+    {
+      "original": "02_Inbox/C언어와 자바가 배열 접근을 처리하는 방식의 차이 배열인덱스를 벗어났을때.md",
+      "current": "02_Inbox/C언어와 자바가 배열 접근을 처리하는 방식의 차이 배열인덱스를 벗어났을때 1.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 4975,
+      "current_bytes": 4975
+    },
+    {
+      "original": "02_Inbox/컴퓨터 시스템 3계층 및 플랫폼 인터페이스(ISA, System Call).md",
+      "current": "02_Inbox/컴퓨터 시스템 3계층 및 플랫폼 인터페이스(ISA, System Call).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4612,
+      "current_bytes": 4612
+    },
+    {
+      "original": "02_Inbox/HTTP와 API의 관계.md",
+      "current": "02_Inbox/HTTP와 API의 관계.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2391,
+      "current_bytes": 2391
+    },
+    {
+      "original": "02_Inbox/for, while 언제쓸까 1.md",
+      "current": "02_Inbox/for, while 언제쓸까.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3273,
+      "current_bytes": 3273
+    },
+    {
+      "original": "02_Inbox/JPQL.md",
+      "current": "02_Inbox/JPQL.md",
+      "mapped": false,
+      "status": "link_destinations_only",
+      "original_bytes": 9514,
+      "current_bytes": 9660
+    },
+    {
+      "original": "02_Inbox/향상된 for문(for-each)루프.md",
+      "current": "02_Inbox/향상된 for문(for-each)루프.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2352,
+      "current_bytes": 2352
+    },
+    {
+      "original": "02_Inbox/DB보안 기말 정제 1.md",
+      "current": "02_Inbox/DB보안 기말 정제.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 28544,
+      "current_bytes": 28538
+    },
+    {
+      "original": "02_Inbox/JPA vs 자바에서의 동일성 차이와 극복(영속성컨텍스트).md",
+      "current": "02_Inbox/JPA vs 자바에서의 동일성 차이와 극복(영속성컨텍스트).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 9567,
+      "current_bytes": 9567
+    },
+    {
+      "original": "02_Inbox/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다 1.md",
+      "current": "02_Inbox/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 7733,
+      "current_bytes": 7727
+    },
+    {
+      "original": "02_Inbox/김영한 활용1에서의 흐름.md",
+      "current": "02_Inbox/김영한 활용1에서의 흐름.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8421,
+      "current_bytes": 8421
+    },
+    {
+      "original": "02_Inbox/이름을 얻으려면 커널이 관리하는 숫자를 키(Key)로 사용하여 시스템 파일에서 매핑된 문자열을 찾아와야 한다..md",
+      "current": "02_Inbox/이름을 얻으려면 커널이 관리하는 숫자를 키(Key)로 사용하여 시스템 파일에서 매핑된 문자열을 찾아와야 한다..md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3217,
+      "current_bytes": 3217
+    },
+    {
+      "original": "02_Inbox/HTTP와 API의 관계 1.md",
+      "current": "02_Inbox/HTTP와 API의 관계.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 2391,
+      "current_bytes": 2391
+    },
+    {
+      "original": "02_Inbox/무제 9.md",
+      "current": "02_Inbox/무제 9.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 17317,
+      "current_bytes": 17317
+    },
+    {
+      "original": "02_Inbox/정처기 25년 1회차.md",
+      "current": "02_Inbox/정처기 25년 1회차.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 113412,
+      "current_bytes": 113412
+    },
+    {
+      "original": "02_Inbox/코테 필수 10 정리.md",
+      "current": "02_Inbox/코테 필수 10 정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 59569,
+      "current_bytes": 59569
+    },
+    {
+      "original": "02_Inbox/스택과 큐을 언제쓰냐, 쓰는 공통적 이유와 그 차이 1.md",
+      "current": "02_Inbox/스택과 큐을 언제쓰냐, 쓰는 공통적 이유와 그 차이.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 12073,
+      "current_bytes": 12073
+    },
+    {
+      "original": "02_Inbox/의존성주입방식비교 1.md",
+      "current": "02_Inbox/의존성주입방식비교.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 4037,
+      "current_bytes": 4031
+    },
+    {
+      "original": "02_Inbox/정처기 이론질문리스트_답변포함 최종_아는건 제거.md",
+      "current": "02_Inbox/정처기 이론질문리스트_답변포함 최종_아는건 제거.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 281335,
+      "current_bytes": 281335
+    },
+    {
+      "original": "02_Inbox/데이터베이스 설계 시험범위정리.md",
+      "current": "02_Inbox/데이터베이스 설계 시험범위정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6827,
+      "current_bytes": 6827
+    },
+    {
+      "original": "02_Inbox/@Bean과 @Component의 차이 1.md",
+      "current": "02_Inbox/@Bean과 @Component의 차이.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 553,
+      "current_bytes": 549
+    },
+    {
+      "original": "02_Inbox/@Transactional(readOnly)를 키면 일어나는일 1.md",
+      "current": "02_Inbox/@Transactional(readOnly)를 키면 일어나는일.md",
+      "mapped": true,
+      "status": "unicode_or_terminal_newline_only",
+      "original_bytes": 5881,
+      "current_bytes": 5880
+    },
+    {
+      "original": "02_Inbox/컴퓨터 시스템 3계층 및 플랫폼 인터페이스(ISA, System Call) 1.md",
+      "current": "02_Inbox/컴퓨터 시스템 3계층 및 플랫폼 인터페이스(ISA, System Call).md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 4612,
+      "current_bytes": 4612
+    },
+    {
+      "original": "02_Inbox/다대다매핑구현(JoinTable) 1.md",
+      "current": "02_Inbox/다대다매핑구현(JoinTable).md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 2599,
+      "current_bytes": 2589
+    },
+    {
+      "original": "02_Inbox/정처기 실기 등급별 목차 분리.md",
+      "current": "02_Inbox/정처기 실기 등급별 목차 분리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 7796,
+      "current_bytes": 7796
+    },
+    {
+      "original": "02_Inbox/스프링test정리.md",
+      "current": "02_Inbox/스프링test정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5879,
+      "current_bytes": 5879
+    },
+    {
+      "original": "02_Inbox/{S} 인프런_코딩테스트allinone.md",
+      "current": "02_Inbox/{S} 인프런_코딩테스트allinone.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 17111,
+      "current_bytes": 17111
+    },
+    {
+      "original": "02_Inbox/다익스트라vs벨만포드.md",
+      "current": "02_Inbox/다익스트라vs벨만포드.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 20740,
+      "current_bytes": 20740
+    },
+    {
+      "original": "02_Inbox/스프링 도메인 주도 설계 걍 싹다 용어 정리함 1.md",
+      "current": "02_Inbox/스프링 도메인 주도 설계 걍 싹다 용어 정리함.md",
+      "mapped": true,
+      "status": "unicode_or_terminal_newline_only",
+      "original_bytes": 15074,
+      "current_bytes": 15069
+    },
+    {
+      "original": "02_Inbox/dockercompose설정 1.md",
+      "current": "02_Inbox/dockercompose설정.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 21162,
+      "current_bytes": 21162
+    },
+    {
+      "original": "02_Inbox/인터프리터 유무는 실행파일 생성유무와 관련되어지나_.md",
+      "current": "02_Inbox/인터프리터 유무는 실행파일 생성유무와 관련되어지나_.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 969,
+      "current_bytes": 969
+    },
+    {
+      "original": "02_Inbox/timestamp_자동시간기록 1.md",
+      "current": "02_Inbox/timestamp_자동시간기록.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 14590,
+      "current_bytes": 14590
+    },
+    {
+      "original": "02_Inbox/매서드에 배열로 받되 몇개 받을지 지정안해도 되는 문법_가변인자 1.md",
+      "current": "02_Inbox/매서드에 배열로 받되 몇개 받을지 지정안해도 되는 문법_가변인자.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 5180,
+      "current_bytes": 5180
+    },
+    {
+      "original": "02_Inbox/자바와 파이썬의 동작본질차이.md",
+      "current": "02_Inbox/자바와 파이썬의 동작본질차이.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 15431,
+      "current_bytes": 15431
+    },
+    {
+      "original": "02_Inbox/노트쓰는법_정리한 노트에 대한 이 내용을 왜 중요하다고 생각했는지 내 생각을 제목으로 설정한다.md",
+      "current": "02_Inbox/노트쓰는법_정리한 노트에 대한 이 내용을 왜 중요하다고 생각했는지 내 생각을 제목으로 설정한다.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 21371,
+      "current_bytes": 21371
+    },
+    {
+      "original": "02_Inbox/스프링부트프로젝트생성 1.md",
+      "current": "02_Inbox/스프링부트프로젝트생성.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3708,
+      "current_bytes": 3708
+    },
+    {
+      "original": "02_Inbox/빌드와 실행하는 방법들 1.md",
+      "current": "02_Inbox/빌드와 실행하는 방법들.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 1761,
+      "current_bytes": 1761
+    },
+    {
+      "original": "02_Inbox/다익스트라vs벨만포드 1.md",
+      "current": "02_Inbox/다익스트라vs벨만포드.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 20740,
+      "current_bytes": 20740
+    },
+    {
+      "original": "02_Inbox/의존성주입.md",
+      "current": "02_Inbox/의존성주입.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5719,
+      "current_bytes": 5719
+    },
+    {
+      "original": "02_Inbox/학교 DB벼락치기(실습)-gpt.md",
+      "current": "02_Inbox/학교 DB벼락치기(실습)-gpt.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 23256,
+      "current_bytes": 23256
+    },
+    {
+      "original": "02_Inbox/대규모언어모델이 문장을 일괄처리할수있는이유.md",
+      "current": "02_Inbox/대규모언어모델이 문장을 일괄처리할수있는이유.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 9157,
+      "current_bytes": 9157
+    },
+    {
+      "original": "02_Inbox/파이썬,자바,C에서의 해시테이블구현의 차이.md",
+      "current": "02_Inbox/파이썬,자바,C에서의 해시테이블구현의 차이.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 9940,
+      "current_bytes": 9940
+    },
+    {
+      "original": "02_Inbox/중간연습문제_리눅스 1.md",
+      "current": "02_Inbox/중간연습문제_리눅스.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 10363,
+      "current_bytes": 10363
+    },
+    {
+      "original": "02_Inbox/무제 2.md",
+      "current": "02_Inbox/무제 2.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 855,
+      "current_bytes": 855
+    },
+    {
+      "original": "02_Inbox/리눅스 모든명령어 정리.md",
+      "current": "02_Inbox/리눅스 모든명령어 정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 9358,
+      "current_bytes": 9358
+    },
+    {
+      "original": "02_Inbox/병렬과병행의 동시성차이 1.md",
+      "current": "02_Inbox/병렬과병행의 동시성차이 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3303,
+      "current_bytes": 3303
+    },
+    {
+      "original": "02_Inbox/야매로 이해한 주인의 개념 1.md",
+      "current": "02_Inbox/야매로 이해한 주인의 개념.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 4415,
+      "current_bytes": 4415
+    },
+    {
+      "original": "02_Inbox/알고리즘 학교수업기반(정렬 등)_신호진.md",
+      "current": "02_Inbox/알고리즘 학교수업기반(정렬 등)_신호진.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 114024,
+      "current_bytes": 114024
+    },
+    {
+      "original": "02_Inbox/세션과 토큰_로그인상태를 유지하는 방법.md",
+      "current": "02_Inbox/세션과 토큰_로그인상태를 유지하는 방법.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 31118,
+      "current_bytes": 31118
+    },
+    {
+      "original": "02_Inbox/이거하나로종결_스프링기반풀스택무료강의.md",
+      "current": "02_Inbox/이거하나로종결_스프링기반풀스택무료강의.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1817,
+      "current_bytes": 1817
+    },
+    {
+      "original": "02_Inbox/인프라 기동 흐름과 docker-compose와 application의 차이.md",
+      "current": "02_Inbox/인프라 기동 흐름과 docker-compose와 application의 차이.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8092,
+      "current_bytes": 8092
+    },
+    {
+      "original": "02_Inbox/@Transactional(readOnly)를 키면 일어나는일.md",
+      "current": "02_Inbox/@Transactional(readOnly)를 키면 일어나는일.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5880,
+      "current_bytes": 5880
+    },
+    {
+      "original": "02_Inbox/리눅스 기말시험정리(학교에서볼것).md",
+      "current": "02_Inbox/리눅스 기말시험정리(학교에서볼것).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 40040,
+      "current_bytes": 40040
+    },
+    {
+      "original": "02_Inbox/[Seed] 데이터 모델링_모델링 예제 (ER다이어그램,관계 데이터 모델).md",
+      "current": "02_Inbox/데이터 모델링_모델링 예제 (ER다이어그램,관계 데이터 모델).md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 6767,
+      "current_bytes": 6767
+    },
+    {
+      "original": "02_Inbox/보수와 1과 0으로 수를 표현하는법.md",
+      "current": "02_Inbox/보수와 1과 0으로 수를 표현하는법.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 15941,
+      "current_bytes": 15941
+    },
+    {
+      "original": "02_Inbox/리눅스명령어와 개념정리.md",
+      "current": "02_Inbox/리눅스명령어와 개념정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 51254,
+      "current_bytes": 51254
+    },
+    {
+      "original": "02_Inbox/모든건 빈에 등록해 스프링부트가 관리하게 하는게 아니였다 1.md",
+      "current": "02_Inbox/모든건 빈에 등록해 스프링부트가 관리하게 하는게 아니였다.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 3896,
+      "current_bytes": 3892
+    },
+    {
+      "original": "02_Inbox/JPQL 1.md",
+      "current": "02_Inbox/JPQL.md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 9532,
+      "current_bytes": 9660
+    },
+    {
+      "original": "02_Inbox/정처기 실기 공부전략.md",
+      "current": "02_Inbox/정처기 실기 공부전략.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8225,
+      "current_bytes": 8225
+    },
+    {
+      "original": "02_Inbox/데이터베이스 기말 개념정리본.md",
+      "current": "02_Inbox/데이터베이스 기말 개념정리본.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4670,
+      "current_bytes": 4670
+    },
+    {
+      "original": "02_Inbox/오라클 DDL,DML정리 1.md",
+      "current": "02_Inbox/오라클 DDL,DML정리.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 8126,
+      "current_bytes": 8124
+    },
+    {
+      "original": "02_Inbox/Oracle(PL,SQL) 변수 선언 부분에 사용할 수 있는 변수의 종류.md",
+      "current": "02_Inbox/Oracle(PL,SQL) 변수 선언 부분에 사용할 수 있는 변수의 종류.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6153,
+      "current_bytes": 6153
+    },
+    {
+      "original": "02_Inbox/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_ 1.md",
+      "current": "02_Inbox/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_ 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2076,
+      "current_bytes": 2076
+    },
+    {
+      "original": "02_Inbox/6장을 건너뛰어도되는이유와 최소한의 개념정리 1.md",
+      "current": "02_Inbox/6장을 건너뛰어도되는이유와 최소한의 개념정리.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3080,
+      "current_bytes": 3080
+    },
+    {
+      "original": "02_Inbox/JPA EntityManager 치트시트.md",
+      "current": "02_Inbox/JPA EntityManager 치트시트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 17871,
+      "current_bytes": 17871
+    },
+    {
+      "original": "02_Inbox/데이터베이스 기말 개념정리본 1.md",
+      "current": "02_Inbox/데이터베이스 기말 개념정리본.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 4670,
+      "current_bytes": 4670
+    },
+    {
+      "original": "02_Inbox/자바스크립트-addEventListener.md",
+      "current": "02_Inbox/자바스크립트-addEventListener.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6014,
+      "current_bytes": 6014
+    },
+    {
+      "original": "02_Inbox/vi 명령과 사용.md",
+      "current": "02_Inbox/vi 명령과 사용.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3826,
+      "current_bytes": 3826
+    },
+    {
+      "original": "02_Inbox/정처기 팁+ 틀린문제.md",
+      "current": "02_Inbox/정처기 팁+ 틀린문제.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 7734,
+      "current_bytes": 7734
+    },
+    {
+      "original": "02_Inbox/계획.md",
+      "current": "02_Inbox/계획.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 7327,
+      "current_bytes": 7327
+    },
+    {
+      "original": "02_Inbox/YML의 문자열과 KEY의 차이.md",
+      "current": "02_Inbox/YML의 문자열과 KEY의 차이.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6050,
+      "current_bytes": 6050
+    },
+    {
+      "original": "02_Inbox/Node.js공부하기전.md",
+      "current": "02_Inbox/Node.js공부하기전.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4984,
+      "current_bytes": 4984
+    },
+    {
+      "original": "02_Inbox/정보처리기사 C언어.md",
+      "current": "02_Inbox/정보처리기사 C언어.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3562,
+      "current_bytes": 3562
+    },
+    {
+      "original": "02_Inbox/데이터베이스 기말 시험한장본 1.md",
+      "current": "02_Inbox/데이터베이스 기말 시험한장본.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 8478,
+      "current_bytes": 8478
+    },
+    {
+      "original": "02_Inbox/그놈의'메모장에적은글이파일저장이될때 일어나는일'.md",
+      "current": "02_Inbox/그놈의'메모장에적은글이파일저장이될때 일어나는일'.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6178,
+      "current_bytes": 6178
+    },
+    {
+      "original": "02_Inbox/join(SQL, JPQL) 1.md",
+      "current": "20_지식/데이터베이스/join(SQL, JPQL).md",
+      "mapped": true,
+      "status": "copy_link_labels_only",
+      "original_bytes": 5750,
+      "current_bytes": 5785
+    },
+    {
+      "original": "02_Inbox/SSAFY 에세이 작성 이렇게 해보세요!.md",
+      "current": "02_Inbox/SSAFY 에세이 작성 이렇게 해보세요!.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 13553,
+      "current_bytes": 13553
+    },
+    {
+      "original": "02_Inbox/리눅스 파이프(Pipe) 및 가상 메모리·파일 시스템 메커니즘 총정리.md",
+      "current": "02_Inbox/리눅스 파이프(Pipe) 및 가상 메모리·파일 시스템 메커니즘 총정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 7755,
+      "current_bytes": 7755
+    },
+    {
+      "original": "02_Inbox/정처기 이론질문리스트.md",
+      "current": "02_Inbox/정처기 이론질문리스트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 57648,
+      "current_bytes": 57648
+    },
+    {
+      "original": "02_Inbox/JSON메소드모두정리 1.md",
+      "current": "02_Inbox/JSON메소드모두정리.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 2804,
+      "current_bytes": 2804
+    },
+    {
+      "original": "02_Inbox/ORACLE의 제약, 프로시저, 함수, 뷰, 인덱스, 암호화, 트리거 총정리.md",
+      "current": "02_Inbox/ORACLE의 제약, 프로시저, 함수, 뷰, 인덱스, 암호화, 트리거 총정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 24990,
+      "current_bytes": 24990
+    },
+    {
+      "original": "02_Inbox/소비하는일반패턴과,소비하지 않는 전방탐색.md",
+      "current": "02_Inbox/소비하는일반패턴과,소비하지 않는 전방탐색.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1349,
+      "current_bytes": 1349
+    },
+    {
+      "original": "02_Inbox/entitymanager.find와 createQuery로 구현한 findall의 차이 1.md",
+      "current": "02_Inbox/entitymanager.find와 createQuery로 구현한 findall의 차이.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 5674,
+      "current_bytes": 5670
+    },
+    {
+      "original": "02_Inbox/{S} 학교_알고리즘(신호진).md",
+      "current": "02_Inbox/{S} 학교_알고리즘(신호진).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 40259,
+      "current_bytes": 40259
+    },
+    {
+      "original": "02_Inbox/HTML 속성이나 DOM 프로퍼티를 사용할 때vs addEventListener쓸때의 이벤트의 이름이 다르다 1.md",
+      "current": "02_Inbox/HTML 속성이나 DOM 프로퍼티를 사용할 때vs addEventListener쓸때의 이벤트의 이름이 다르다.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 1522,
+      "current_bytes": 1518
+    },
+    {
+      "original": "02_Inbox/정리하고 삭제할것 1.md",
+      "current": "02_Inbox/정리하고 삭제할것.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 13650,
+      "current_bytes": 13650
+    },
+    {
+      "original": "02_Inbox/DB테이블의 index.md",
+      "current": "02_Inbox/DB테이블의 index.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 702,
+      "current_bytes": 702
+    },
+    {
+      "original": "02_Inbox/db보안 최종기말 문법만 콜아웃.md",
+      "current": "02_Inbox/db보안 최종기말 문법만 콜아웃.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 19673,
+      "current_bytes": 19673
+    },
+    {
+      "original": "02_Inbox/작명 총정리 1.md",
+      "current": "02_Inbox/작명 총정리.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 6410,
+      "current_bytes": 6410
+    },
+    {
+      "original": "02_Inbox/노베이스 상태에서 개발 프로젝트 만드는법.md",
+      "current": "02_Inbox/노베이스 상태에서 개발 프로젝트 만드는법.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4446,
+      "current_bytes": 4446
+    },
+    {
+      "original": "02_Inbox/[Seed] 인프런_database_쉬운코딩.md",
+      "current": "02_Inbox/인프런_database_쉬운코딩.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3820,
+      "current_bytes": 3820
+    },
+    {
+      "original": "02_Inbox/join(SQL, JPQL).md",
+      "current": "20_지식/데이터베이스/join(SQL, JPQL).md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 5740,
+      "current_bytes": 5785
+    },
+    {
+      "original": "02_Inbox/entitymanager.find와 createQuery로 구현한 findall의 차이.md",
+      "current": "02_Inbox/entitymanager.find와 createQuery로 구현한 findall의 차이.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5670,
+      "current_bytes": 5670
+    },
+    {
+      "original": "02_Inbox/파이썬의 sort()는 삽입정렬+ 합병정렬의 결합이다. 1.md",
+      "current": "02_Inbox/파이썬의 sort()는 삽입정렬+ 합병정렬의 결합이다..md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3355,
+      "current_bytes": 3355
+    },
+    {
+      "original": "02_Inbox/빌드와 실행하는 방법들.md",
+      "current": "02_Inbox/빌드와 실행하는 방법들.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1761,
+      "current_bytes": 1761
+    },
+    {
+      "original": "02_Inbox/무제 7.md",
+      "current": "02_Inbox/무제 7.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 790,
+      "current_bytes": 790
+    },
+    {
+      "original": "02_Inbox/코딩테스트 시간복잡도.md",
+      "current": "02_Inbox/코딩테스트 시간복잡도.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6834,
+      "current_bytes": 6834
+    },
+    {
+      "original": "02_Inbox/(체화 ㄱ)제네릭의 역할 (JAVA).md",
+      "current": "02_Inbox/(체화 ㄱ)제네릭의 역할 (JAVA).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 19733,
+      "current_bytes": 19733
+    },
+    {
+      "original": "02_Inbox/이미지 컨테이너 포트연결 불륨 정리.md",
+      "current": "02_Inbox/이미지 컨테이너 포트연결 불륨 정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1499,
+      "current_bytes": 1499
+    },
+    {
+      "original": "02_Inbox/Node.js공부하기전 1.md",
+      "current": "02_Inbox/Node.js공부하기전.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 4984,
+      "current_bytes": 4984
+    },
+    {
+      "original": "02_Inbox/Mac 개발자 이사 가이드.md",
+      "current": "02_Inbox/Mac 개발자 이사 가이드.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3929,
+      "current_bytes": 3929
+    },
+    {
+      "original": "02_Inbox/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_.md",
+      "current": "02_Inbox/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2070,
+      "current_bytes": 2070
+    },
+    {
+      "original": "02_Inbox/인프라 기동 흐름과 docker-compose와 application의 차이 1.md",
+      "current": "02_Inbox/인프라 기동 흐름과 docker-compose와 application의 차이.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 8092,
+      "current_bytes": 8092
+    },
+    {
+      "original": "02_Inbox/[Seed] 향상된 for문.md",
+      "current": "02_Inbox/향상된 for문.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 211,
+      "current_bytes": 211
+    },
+    {
+      "original": "02_Inbox/큐 구현.md",
+      "current": "02_Inbox/큐 구현.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2008,
+      "current_bytes": 2008
+    },
+    {
+      "original": "02_Inbox/핸들러매핑 1.md",
+      "current": "02_Inbox/핸들러매핑.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 2193,
+      "current_bytes": 2189
+    },
+    {
+      "original": "02_Inbox/정보처리기사 실기 26년도 1회차.md",
+      "current": "02_Inbox/정보처리기사 실기 26년도 1회차.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 10634,
+      "current_bytes": 10634
+    },
+    {
+      "original": "02_Inbox/정처기 이론질문리스트_답변포함 원본.md",
+      "current": "02_Inbox/정처기 이론질문리스트_답변포함 원본.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 171496,
+      "current_bytes": 171496
+    },
+    {
+      "original": "02_Inbox/JoinTable이 생성하는 연결테이블이 엔티티가 아닌이유.md",
+      "current": "02_Inbox/JoinTable이 생성하는 연결테이블이 엔티티가 아닌이유.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3025,
+      "current_bytes": 3025
+    },
+    {
+      "original": "02_Inbox/오라클 DDL,DML정리.md",
+      "current": "02_Inbox/오라클 DDL,DML정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8124,
+      "current_bytes": 8124
+    },
+    {
+      "original": "02_Inbox/중간연습문제_리눅스.md",
+      "current": "02_Inbox/중간연습문제_리눅스.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 10363,
+      "current_bytes": 10363
+    },
+    {
+      "original": "02_Inbox/공부할것.md",
+      "current": "02_Inbox/공부할것.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 58262,
+      "current_bytes": 58262
+    },
+    {
+      "original": "02_Inbox/JVM 메모리 힙(heap)은 트리 자료구조 heap의 구현이 아니다.md",
+      "current": "02_Inbox/JVM 메모리 힙(heap)은 트리 자료구조 heap의 구현이 아니다.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5969,
+      "current_bytes": 5969
+    },
+    {
+      "original": "02_Inbox/학교 DB 중간 문제 7.md",
+      "current": "02_Inbox/학교 DB 중간 문제 7.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 10476,
+      "current_bytes": 10476
+    },
+    {
+      "original": "02_Inbox/병렬과병행의 동시성차이.md",
+      "current": "02_Inbox/병렬과병행의 동시성차이 1.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3303,
+      "current_bytes": 3303
+    },
+    {
+      "original": "02_Inbox/정처기 출력할 다음.md",
+      "current": "02_Inbox/정처기 출력할 다음.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 21066,
+      "current_bytes": 21066
+    },
+    {
+      "original": "02_Inbox/데이터베이스에서의 표현vs 객체에서의 표현.md",
+      "current": "02_Inbox/데이터베이스에서의 표현vs 객체에서의 표현.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2498,
+      "current_bytes": 2498
+    },
+    {
+      "original": "02_Inbox/[Seed] 파이썬 알고리즘.md",
+      "current": "02_Inbox/파이썬 알고리즘.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 30065,
+      "current_bytes": 30065
+    },
+    {
+      "original": "02_Inbox/{S} 학교_데이터베이스(고혁진).md",
+      "current": "02_Inbox/{S} 학교_데이터베이스(고혁진).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 12194,
+      "current_bytes": 12194
+    },
+    {
+      "original": "02_Inbox/컴퓨터 시스템(32비트,64비트)을 구분하는 기준.md",
+      "current": "02_Inbox/컴퓨터 시스템(32비트,64비트)을 구분하는 기준.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 7803,
+      "current_bytes": 7803
+    },
+    {
+      "original": "02_Inbox/정처기 기출+핵심요약 정리본.md",
+      "current": "02_Inbox/정처기 기출+핵심요약 정리본.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 19360,
+      "current_bytes": 19360
+    },
+    {
+      "original": "02_Inbox/데이터 모델링_모델링 예제 (ER다이어그램,관계 데이터 모델).md",
+      "current": "02_Inbox/데이터 모델링_모델링 예제 (ER다이어그램,관계 데이터 모델).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6767,
+      "current_bytes": 6767
+    },
+    {
+      "original": "02_Inbox/dockercompose설정.md",
+      "current": "02_Inbox/dockercompose설정.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 21162,
+      "current_bytes": 21162
+    },
+    {
+      "original": "02_Inbox/db보안 기말.md",
+      "current": "02_Inbox/db보안 기말.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 60910,
+      "current_bytes": 60910
+    },
+    {
+      "original": "02_Inbox/JPA cascade ,orphanRemoval.md",
+      "current": "20_지식/Java·Spring/JPA cascade ,orphanRemoval.md",
+      "mapped": true,
+      "status": "link_destinations_only",
+      "original_bytes": 8254,
+      "current_bytes": 9712
+    },
+    {
+      "original": "02_Inbox/HTTP 상태코드.md",
+      "current": "02_Inbox/HTTP 상태코드.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5392,
+      "current_bytes": 5392
+    },
+    {
+      "original": "02_Inbox/스프링 도메인 주도 설계 걍 싹다 용어 정리함.md",
+      "current": "02_Inbox/스프링 도메인 주도 설계 걍 싹다 용어 정리함.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 15069,
+      "current_bytes": 15069
+    },
+    {
+      "original": "02_Inbox/의존성주입방식비교.md",
+      "current": "02_Inbox/의존성주입방식비교.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4031,
+      "current_bytes": 4031
+    },
+    {
+      "original": "02_Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+      "current": "02_Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 117993,
+      "current_bytes": 117993
+    },
+    {
+      "original": "02_Inbox/중간정리_리눅스시스템(학교).md",
+      "current": "02_Inbox/중간정리_리눅스시스템(학교).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 15563,
+      "current_bytes": 15563
+    },
+    {
+      "original": "02_Inbox/[Seed] 함수와 메서드의 차이.md",
+      "current": "02_Inbox/[Seed] 함수와 메서드의 차이.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4533,
+      "current_bytes": 4533
+    },
+    {
+      "original": "02_Inbox/c++_민코딩.md",
+      "current": "02_Inbox/c++_민코딩.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 80425,
+      "current_bytes": 80425
+    },
+    {
+      "original": "01_Daily/{daily} 2026.03.10.md",
+      "current": "01_Daily/{daily} 2026.03.10.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 629,
+      "current_bytes": 629
+    },
+    {
+      "original": "01_Daily/{daily} 2026.03.19.md",
+      "current": "01_Daily/{daily} 2026.03.19.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 686,
+      "current_bytes": 686
+    },
+    {
+      "original": "프롬프트 작성기/무제 4.md",
+      "current": "프롬프트 작성기/무제 4.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 19128,
+      "current_bytes": 19128
+    },
+    {
+      "original": "프롬프트 작성기/알고리즘 최종 ver2.md",
+      "current": "프롬프트 작성기/알고리즘 최종 ver2.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5863,
+      "current_bytes": 5863
+    },
+    {
+      "original": "프롬프트 작성기/요청_db보안.md",
+      "current": "프롬프트 작성기/요청_db보안.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 145660,
+      "current_bytes": 145660
+    },
+    {
+      "original": "프롬프트 작성기/dormmate ai 프롬프트.md",
+      "current": "프롬프트 작성기/dormmate ai 프롬프트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 9300,
+      "current_bytes": 9300
+    },
+    {
+      "original": "프롬프트 작성기/db보안 최종.md",
+      "current": "프롬프트 작성기/db보안 최종.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6920,
+      "current_bytes": 6920
+    },
+    {
+      "original": "프롬프트 작성기/녹음본과 ai의 실제 생성결과(원본).md",
+      "current": "프롬프트 작성기/녹음본과 ai의 실제 생성결과(원본).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2060,
+      "current_bytes": 2060
+    },
+    {
+      "original": "프롬프트 작성기/무제 5.md",
+      "current": "프롬프트 작성기/무제 5.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8309,
+      "current_bytes": 8309
+    },
+    {
+      "original": "프롬프트 작성기/New프롬프트생성위한 질문.md",
+      "current": "프롬프트 작성기/New프롬프트생성위한 질문.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 53860,
+      "current_bytes": 53860
+    },
+    {
+      "original": "프롬프트 작성기/리눅스 프롬프트.md",
+      "current": "프롬프트 작성기/리눅스 프롬프트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6208,
+      "current_bytes": 6208
+    },
+    {
+      "original": "프롬프트 작성기/요청_알고리즘.md",
+      "current": "프롬프트 작성기/요청_알고리즘.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 14579,
+      "current_bytes": 14579
+    },
+    {
+      "original": "프롬프트 작성기/알고리즘.md",
+      "current": "프롬프트 작성기/알고리즘.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6056,
+      "current_bytes": 6056
+    },
+    {
+      "original": "프롬프트 작성기/프롬프트 변화.md",
+      "current": "프롬프트 작성기/프롬프트 변화.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 9437,
+      "current_bytes": 9437
+    },
+    {
+      "original": "프롬프트 작성기/최조오옹-알고리즘버전(수정더 필여).md",
+      "current": "프롬프트 작성기/최조오옹-알고리즘버전(수정더 필여).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4781,
+      "current_bytes": 4781
+    },
+    {
+      "original": "프롬프트 작성기/리마스터 프롬프트.md",
+      "current": "프롬프트 작성기/리마스터 프롬프트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4108,
+      "current_bytes": 4108
+    },
+    {
+      "original": "프롬프트 작성기/최조오옹-db보안.md",
+      "current": "프롬프트 작성기/최조오옹-db보안.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5287,
+      "current_bytes": 5287
+    },
+    {
+      "original": "프롬프트 작성기/보안최종 ver2.md",
+      "current": "프롬프트 작성기/보안최종 ver2.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6208,
+      "current_bytes": 6208
+    },
+    {
+      "original": "프롬프트 작성기/new 리눅스 프롬프트.md",
+      "current": "프롬프트 작성기/new 리눅스 프롬프트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3762,
+      "current_bytes": 3762
+    },
+    {
+      "original": "프롬프트 작성기/녹음본과 실제 ai의 생성결과.md",
+      "current": "프롬프트 작성기/녹음본과 실제 ai의 생성결과.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3834,
+      "current_bytes": 3834
+    },
+    {
+      "original": "프롬프트 작성기/db.md",
+      "current": "프롬프트 작성기/db.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 96537,
+      "current_bytes": 96537
+    },
+    {
+      "original": "프롬프트 작성기/최종 알고리즘.md",
+      "current": "프롬프트 작성기/최종 알고리즘.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 11447,
+      "current_bytes": 11447
+    },
+    {
+      "original": "프롬프트 작성기/무제 2.md",
+      "current": "프롬프트 작성기/무제 2.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 7091,
+      "current_bytes": 7091
+    },
+    {
+      "original": "프롬프트 작성기/리눅스 최종 ver2.md",
+      "current": "프롬프트 작성기/리눅스 최종 ver2.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6492,
+      "current_bytes": 6492
+    },
+    {
+      "original": "프롬프트 작성기/요청_리눅스.md",
+      "current": "프롬프트 작성기/요청_리눅스.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 178935,
+      "current_bytes": 178935
+    },
+    {
+      "original": "프롬프트 작성기/최종리눅스.md",
+      "current": "프롬프트 작성기/최종리눅스.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 9860,
+      "current_bytes": 9860
+    },
+    {
+      "original": "프롬프트 작성기/리눅스 최종 ver3.md",
+      "current": "프롬프트 작성기/리눅스 최종 ver3.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6847,
+      "current_bytes": 6847
+    },
+    {
+      "original": "프롬프트 작성기/프롬프트 코어.md",
+      "current": "프롬프트 작성기/프롬프트 코어.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3711,
+      "current_bytes": 3711
+    },
+    {
+      "original": "프롬프트 작성기/무제 3.md",
+      "current": "프롬프트 작성기/무제 3.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5396,
+      "current_bytes": 5396
+    },
+    {
+      "original": "프롬프트 작성기/프롬프트(삭제할것).md",
+      "current": "프롬프트 작성기/프롬프트(삭제할것).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8196,
+      "current_bytes": 8196
+    },
+    {
+      "original": "06_Output/무제.md",
+      "current": "06_Output/무제.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 0,
+      "current_bytes": 0
+    },
+    {
+      "original": "06_Output/수원대 아이디어톤 제출용.md",
+      "current": "06_Output/수원대 아이디어톤 제출용.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 19920,
+      "current_bytes": 19920
+    },
+    {
+      "original": "06_Output/ai 활용 수기 3차.md",
+      "current": "06_Output/ai 활용 수기 3차.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 20323,
+      "current_bytes": 20323
+    },
+    {
+      "original": "06_Output/카카오 최최종.md",
+      "current": "06_Output/카카오 최최종.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 13112,
+      "current_bytes": 13112
+    },
+    {
+      "original": "06_Output/장학금지원서_청학장학회.md",
+      "current": "06_Output/장학금지원서_청학장학회.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6033,
+      "current_bytes": 6033
+    },
+    {
+      "original": "06_Output/무제 1.md",
+      "current": "06_Output/무제 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 0,
+      "current_bytes": 0
+    },
+    {
+      "original": "06_Output/카카오 지원.md",
+      "current": "06_Output/카카오 지원.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2654,
+      "current_bytes": 2654
+    },
+    {
+      "original": "06_Output/학교_DB보안_자바SWING프로젝트.md",
+      "current": "06_Output/학교_DB보안_자바SWING프로젝트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1363,
+      "current_bytes": 1363
+    },
+    {
+      "original": "06_Output/카카오 1.md",
+      "current": "06_Output/카카오 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2806,
+      "current_bytes": 2806
+    },
+    {
+      "original": "06_Output/카카오 최종.md",
+      "current": "06_Output/카카오 최종.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 9770,
+      "current_bytes": 9770
+    },
+    {
+      "original": "06_Output/무신사 무진장 1단계(콘티형태).md",
+      "current": "06_Output/무신사 무진장 1단계(콘티형태).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 62038,
+      "current_bytes": 62038
+    },
+    {
+      "original": "06_Output/장학금지원서_드림재단.md",
+      "current": "06_Output/장학금지원서_드림재단.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5578,
+      "current_bytes": 5578
+    },
+    {
+      "original": "06_Output/DB보안 기말 과제프로젝트_도서관리시스템.md",
+      "current": "06_Output/DB보안 기말 과제프로젝트_도서관리시스템.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 16233,
+      "current_bytes": 16233
+    },
+    {
+      "original": "06_Output/ai 활용 수기 4차.md",
+      "current": "06_Output/ai 활용 수기 4차.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 18178,
+      "current_bytes": 18178
+    },
+    {
+      "original": "06_Output/DB보안과제_컴퓨터sw_21017112_김승현.md",
+      "current": "06_Output/DB보안과제_컴퓨터sw_21017112_김승현.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 36168,
+      "current_bytes": 36168
+    },
+    {
+      "original": "06_Output/ai 활용 수기 최동.md",
+      "current": "06_Output/ai 활용 수기 최동.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 20138,
+      "current_bytes": 20138
+    },
+    {
+      "original": "06_Output/DB보안과제_컴퓨터sw_21017112_김승현(초안).md",
+      "current": "06_Output/DB보안과제_컴퓨터sw_21017112_김승현(초안).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 7270,
+      "current_bytes": 7270
+    },
+    {
+      "original": "06_Output/무신사 무진장 1단계 담백버전.md",
+      "current": "06_Output/무신사 무진장 1단계 담백버전.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 12849,
+      "current_bytes": 12849
+    },
+    {
+      "original": "06_Output/무제 2.md",
+      "current": "06_Output/무제 2.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 21679,
+      "current_bytes": 21679
+    },
+    {
+      "original": "06_Output/무신사 무진장.md",
+      "current": "06_Output/무신사 무진장.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4496,
+      "current_bytes": 4496
+    },
+    {
+      "original": "06_Output/카카오2.md",
+      "current": "06_Output/카카오2.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4092,
+      "current_bytes": 4092
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/ERD.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/ERD.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5359,
+      "current_bytes": 5359
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/과거 계획.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/과거 계획.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 12273,
+      "current_bytes": 12273
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/DormMate 데이터 모델 (MVP 초안).md",
+      "current": "06_Output/졸프(정리하고 삭제예정/DormMate 데이터 모델 (MVP 초안).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 21914,
+      "current_bytes": 21914
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/졸프에서 배운것.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/졸프에서 배운것.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1882,
+      "current_bytes": 1882
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/최근/냉장고 시나리오 정리(UI).md",
+      "current": "06_Output/졸프(정리하고 삭제예정/최근/냉장고 시나리오 정리(UI).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 19350,
+      "current_bytes": 19350
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/최근/해야할것.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/최근/해야할것.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 13151,
+      "current_bytes": 13151
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/최근/냉장고 이후 다른기능 시나리오.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/최근/냉장고 이후 다른기능 시나리오.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8200,
+      "current_bytes": 8200
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/최근/플로우2.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/최근/플로우2.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 18922,
+      "current_bytes": 18922
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/최근/프롬프트 계획.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/최근/프롬프트 계획.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 13529,
+      "current_bytes": 13529
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/최근/개요와 나의상황, 모든기능.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/최근/개요와 나의상황, 모든기능.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 23134,
+      "current_bytes": 23134
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/최근/졸프 진행.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/최근/졸프 진행.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 13148,
+      "current_bytes": 13148
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/최근/DormMate 프로젝트 컨텍스트 문서.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/최근/DormMate 프로젝트 컨텍스트 문서.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 36181,
+      "current_bytes": 36181
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/최근/MVP DB.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/최근/MVP DB.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 28714,
+      "current_bytes": 28714
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/최근/알림 목록및 정책.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/최근/알림 목록및 정책.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 12763,
+      "current_bytes": 12763
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/최근/서비스 정의.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/최근/서비스 정의.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 7575,
+      "current_bytes": 7575
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/최근/계획.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/최근/계획.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 21718,
+      "current_bytes": 21718
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/최근/최종할것.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/최근/최종할것.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 13177,
+      "current_bytes": 13177
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/과거-_원본/원본_mvp계획.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/과거-_원본/원본_mvp계획.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 15260,
+      "current_bytes": 15260
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/과거-_원본/원본_{S} 기숙사 정보와 내상황.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/과거-_원본/원본_{S} 기숙사 정보와 내상황.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2369,
+      "current_bytes": 2369
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/과거-_원본/과거 {S} 졸프 기능정리 10_11이전.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/과거-_원본/과거 {S} 졸프 기능정리 10_11이전.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 7858,
+      "current_bytes": 7858
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/과거-_원본/과거 {S} 졸프 계획.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/과거-_원본/과거 {S} 졸프 계획.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 43777,
+      "current_bytes": 43777
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/과거-_원본/원본_그러나 약간의 누락이있는.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/과거-_원본/원본_그러나 약간의 누락이있는.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 28103,
+      "current_bytes": 28103
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/과거-_원본/DormMate 모듈별 정책 및 기능 정리본 (v1.0).md",
+      "current": "06_Output/졸프(정리하고 삭제예정/과거-_원본/DormMate 모듈별 정책 및 기능 정리본 (v1.0).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 13128,
+      "current_bytes": 13128
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/과거-_원본/프롬프트.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/과거-_원본/프롬프트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 33797,
+      "current_bytes": 33797
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/과거-_원본/졸프mvp_최종.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/과거-_원본/졸프mvp_최종.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 27999,
+      "current_bytes": 27999
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/과거-_원본/프젝 기술문서(AI).md",
+      "current": "06_Output/졸프(정리하고 삭제예정/과거-_원본/프젝 기술문서(AI).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 57728,
+      "current_bytes": 57728
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/과거-_원본/과거 {S} 졸프_6주계획,DB.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/과거-_원본/과거 {S} 졸프_6주계획,DB.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3991,
+      "current_bytes": 3991
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/과거-_원본/원본_{S} 졸프_한파일로 모든기능 최종 정리.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/과거-_원본/원본_{S} 졸프_한파일로 모든기능 최종 정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 21501,
+      "current_bytes": 21501
+    },
+    {
+      "original": "06_Output/졸프(정리하고 삭제예정/과거-_원본/과거 {S} 졸프개발할때.md",
+      "current": "06_Output/졸프(정리하고 삭제예정/과거-_원본/과거 {S} 졸프개발할때.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 10106,
+      "current_bytes": 10106
+    },
+    {
+      "original": "06_Output/취업-회사/웅진 컴퍼스용 자소서 뽑을 내용.md",
+      "current": "06_Output/취업-회사/웅진 컴퍼스용 자소서 뽑을 내용.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 18131,
+      "current_bytes": 18131
+    },
+    {
+      "original": "06_Output/취업-회사/웅진컴퍼스용 지원서.md",
+      "current": "06_Output/취업-회사/웅진컴퍼스용 지원서.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3022,
+      "current_bytes": 3022
+    },
+    {
+      "original": "06_Output/취업-회사/웅진컴퍼스.md",
+      "current": "06_Output/취업-회사/웅진컴퍼스.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2108,
+      "current_bytes": 2108
+    },
+    {
+      "original": "06_Output/취업-회사/회사고르는 기준(실전.md",
+      "current": "06_Output/취업-회사/회사고르는 기준(실전.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8941,
+      "current_bytes": 8941
+    },
+    {
+      "original": "06_Output/취업-회사/회사고르는 기준.md",
+      "current": "06_Output/취업-회사/회사고르는 기준.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 13776,
+      "current_bytes": 13776
+    },
+    {
+      "original": "06_Output/취업-회사/지원서 작성전 경험 정리.md",
+      "current": "06_Output/취업-회사/지원서 작성전 경험 정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 25133,
+      "current_bytes": 25133
+    },
+    {
+      "original": "06_Output/취업-회사/회사지원서정리/지원서에 뽑아먹을 요소.md",
+      "current": "06_Output/취업-회사/회사지원서정리/지원서에 뽑아먹을 요소.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3684,
+      "current_bytes": 3684
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 자소서 날것(폐기).md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 자소서 날것(폐기).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 62749,
+      "current_bytes": 62749
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 자소서 정제.md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 자소서 정제.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 18521,
+      "current_bytes": 18521
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/무제.md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/무제.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 0,
+      "current_bytes": 0
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 면접.md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 면접.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3773,
+      "current_bytes": 3773
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 비공식 팁.md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 비공식 팁.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1224,
+      "current_bytes": 1224
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/졸프계획.md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/졸프계획.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5866,
+      "current_bytes": 5866
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/학부연구생면접대비용으로 여태공부한것.md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/학부연구생면접대비용으로 여태공부한것.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1360,
+      "current_bytes": 1360
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/내 상황정리.md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/내 상황정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 10699,
+      "current_bytes": 10699
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 자소서 정제최종.md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 자소서 정제최종.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 13324,
+      "current_bytes": 13324
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피준비-알고리즘.md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피준비-알고리즘.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 7643,
+      "current_bytes": 7643
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/지원서 뽑아먹을 요소 정리.md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/지원서 뽑아먹을 요소 정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 14088,
+      "current_bytes": 14088
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 계획.md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 계획.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6714,
+      "current_bytes": 6714
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 공식자료 정리(홈페이지, 모집설명회).md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 공식자료 정리(홈페이지, 모집설명회).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 11957,
+      "current_bytes": 11957
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 자소서 날것.md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 자소서 날것.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 14603,
+      "current_bytes": 14603
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 자소서 팁.md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/싸피 자소서 팁.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 48910,
+      "current_bytes": 48910
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/내상황정리, 고민정리.md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/내상황정리, 고민정리.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6806,
+      "current_bytes": 6806
+    },
+    {
+      "original": "06_Output/싸피지원서정리(정리하고 삭제 예정/졸프 문제와 해결.md",
+      "current": "06_Output/싸피지원서정리(정리하고 삭제 예정/졸프 문제와 해결.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8327,
+      "current_bytes": 8327
+    },
+    {
+      "original": "05_Sources/학교데이터베이스09-19.md",
+      "current": "05_Sources/학교데이터베이스09-19.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 42682,
+      "current_bytes": 42682
+    },
+    {
+      "original": "05_Sources/코테 유형최소정리.md",
+      "current": "02_Inbox/코테 유형최소정리.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 50191,
+      "current_bytes": 50191
+    },
+    {
+      "original": "05_Sources/{S} 동적 메모리 할당.md",
+      "current": "02_Inbox/{S} 동적 메모리 할당.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 14173,
+      "current_bytes": 14173
+    },
+    {
+      "original": "05_Sources/학교알고리즘11-27.md",
+      "current": "05_Sources/학교알고리즘11-27.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 25223,
+      "current_bytes": 25223
+    },
+    {
+      "original": "05_Sources/{S} 김영한_자바기초.md",
+      "current": "02_Inbox/{S} 김영한_자바기초.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 333,
+      "current_bytes": 333
+    },
+    {
+      "original": "05_Sources/학교알고리즘11-13.md",
+      "current": "05_Sources/학교알고리즘11-13.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 23417,
+      "current_bytes": 23417
+    },
+    {
+      "original": "05_Sources/학교리눅스시스템10-10.md",
+      "current": "05_Sources/학교리눅스시스템10-10.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 59023,
+      "current_bytes": 59023
+    },
+    {
+      "original": "05_Sources/학교DB보안09-08.md",
+      "current": "05_Sources/학교DB보안09-08.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 26870,
+      "current_bytes": 26870
+    },
+    {
+      "original": "05_Sources/학교알고리즘11-06.md",
+      "current": "05_Sources/학교알고리즘11-06.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 10397,
+      "current_bytes": 10397
+    },
+    {
+      "original": "05_Sources/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+      "current": "05_Sources/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 15613,
+      "current_bytes": 15613
+    },
+    {
+      "original": "05_Sources/학교DB보안11-17.md",
+      "current": "05_Sources/학교DB보안11-17.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 21081,
+      "current_bytes": 21081
+    },
+    {
+      "original": "05_Sources/{S} 브랜치+커밋규약.md",
+      "current": "02_Inbox/{S} 브랜치+커밋규약.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 3146,
+      "current_bytes": 3146
+    },
+    {
+      "original": "05_Sources/학교알고리즘09-18.md",
+      "current": "05_Sources/학교알고리즘09-18.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 47543,
+      "current_bytes": 47543
+    },
+    {
+      "original": "05_Sources/{S} 김영한 응용1.md",
+      "current": "05_Sources/{S} 김영한 응용1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 11562,
+      "current_bytes": 11562
+    },
+    {
+      "original": "05_Sources/{S} 면접을 위한 cs 공부계획.md",
+      "current": "02_Inbox/{S} 면접을 위한 cs 공부계획.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 9647,
+      "current_bytes": 9647
+    },
+    {
+      "original": "05_Sources/{S}혼공컴 목차.md",
+      "current": "05_Sources/{S}혼공컴 목차.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1004,
+      "current_bytes": 1004
+    },
+    {
+      "original": "05_Sources/학교리눅스시스템09-05.md",
+      "current": "05_Sources/학교리눅스시스템09-05.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 42999,
+      "current_bytes": 42999
+    },
+    {
+      "original": "05_Sources/학교DB보안09-29.md",
+      "current": "05_Sources/학교DB보안09-29.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 34255,
+      "current_bytes": 34255
+    },
+    {
+      "original": "05_Sources/학교리눅스시스템10-31.md",
+      "current": "05_Sources/학교리눅스시스템10-31.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5193,
+      "current_bytes": 5193
+    },
+    {
+      "original": "05_Sources/학교알고리즘09-11(개선본).md",
+      "current": "05_Sources/학교알고리즘09-11(개선본).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 28625,
+      "current_bytes": 28625
+    },
+    {
+      "original": "05_Sources/학교DB보안09-22.md",
+      "current": "05_Sources/학교DB보안09-22.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 37708,
+      "current_bytes": 37708
+    },
+    {
+      "original": "05_Sources/{S} 학교_리눅스시스템(신호진).md",
+      "current": "05_Sources/{S} 학교_리눅스시스템(신호진).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 28245,
+      "current_bytes": 28245
+    },
+    {
+      "original": "05_Sources/학교데이터베이스10-17.md",
+      "current": "05_Sources/학교데이터베이스10-17.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 225,
+      "current_bytes": 225
+    },
+    {
+      "original": "05_Sources/학교DB보안10-13.md",
+      "current": "05_Sources/학교DB보안10-13.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 29102,
+      "current_bytes": 29102
+    },
+    {
+      "original": "05_Sources/학교DB보안10-27.md",
+      "current": "05_Sources/학교DB보안10-27.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 36234,
+      "current_bytes": 36234
+    },
+    {
+      "original": "05_Sources/학교알고리즘10-02.md",
+      "current": "05_Sources/학교알고리즘10-02.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 51274,
+      "current_bytes": 51274
+    },
+    {
+      "original": "05_Sources/{S} 학교_알고리즘(신호진)_정리본.md",
+      "current": "05_Sources/{S} 학교_알고리즘(신호진)_정리본.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 13394,
+      "current_bytes": 13394
+    },
+    {
+      "original": "05_Sources/학교DB보안11-3.md",
+      "current": "05_Sources/학교DB보안11-3.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 17206,
+      "current_bytes": 17206
+    },
+    {
+      "original": "05_Sources/{S}웹 개발자가 봐야할 단 한장의 지도_널널한개발자+ai.md",
+      "current": "05_Sources/{S}웹 개발자가 봐야할 단 한장의 지도_널널한개발자+ai.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 19186,
+      "current_bytes": 19186
+    },
+    {
+      "original": "05_Sources/학교데이터베이스09-12.md",
+      "current": "05_Sources/학교데이터베이스09-12.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 27983,
+      "current_bytes": 27983
+    },
+    {
+      "original": "05_Sources/학교데이터베이스09-26.md",
+      "current": "05_Sources/학교데이터베이스09-26.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 29916,
+      "current_bytes": 29916
+    },
+    {
+      "original": "05_Sources/{S} 입사하고 공부할것.md",
+      "current": "02_Inbox/{S} 입사하고 공부할것.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 680,
+      "current_bytes": 680
+    },
+    {
+      "original": "05_Sources/학교알고리즘10-16.md",
+      "current": "05_Sources/학교알고리즘10-16.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 41714,
+      "current_bytes": 41714
+    },
+    {
+      "original": "05_Sources/{S} 메모리(gemini).md",
+      "current": "02_Inbox/{S} 메모리(gemini).md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 17805,
+      "current_bytes": 17805
+    },
+    {
+      "original": "05_Sources/{정리본} 인프런_자바와 스프링 부트로 생애 최초 서버만들기.md",
+      "current": "05_Sources/{정리본} 인프런_자바와 스프링 부트로 생애 최초 서버만들기.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 93923,
+      "current_bytes": 93923
+    },
+    {
+      "original": "05_Sources/학교알고리즘09-11.md",
+      "current": "05_Sources/학교알고리즘09-11.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 50081,
+      "current_bytes": 50081
+    },
+    {
+      "original": "05_Sources/학교알고리즘09-04(개선프롬프트).md",
+      "current": "05_Sources/학교알고리즘09-04(개선프롬프트).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 31289,
+      "current_bytes": 31289
+    },
+    {
+      "original": "05_Sources/학교데이터베이스09-05.md",
+      "current": "05_Sources/학교데이터베이스09-05.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 27843,
+      "current_bytes": 27843
+    },
+    {
+      "original": "05_Sources/졸프_환경설정을 하며.md",
+      "current": "05_Sources/졸프_환경설정을 하며.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 8194,
+      "current_bytes": 8194
+    },
+    {
+      "original": "05_Sources/{S} 학교_보안DB.md",
+      "current": "05_Sources/{S} 학교_보안DB.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 34916,
+      "current_bytes": 34916
+    },
+    {
+      "original": "05_Sources/학교알고리즘10-30.md",
+      "current": "05_Sources/학교알고리즘10-30.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 28641,
+      "current_bytes": 28641
+    },
+    {
+      "original": "05_Sources/학교DB보안09-15.md",
+      "current": "05_Sources/학교DB보안09-15.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 33814,
+      "current_bytes": 33814
+    },
+    {
+      "original": "05_Sources/학교알고리즘09-04.md",
+      "current": "05_Sources/학교알고리즘09-04.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 44469,
+      "current_bytes": 44469
+    },
+    {
+      "original": "05_Sources/학교알고리즘12-4.md",
+      "current": "05_Sources/학교알고리즘12-4.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 23899,
+      "current_bytes": 23899
+    },
+    {
+      "original": "05_Sources/코테 필수 10 정리.md",
+      "current": "02_Inbox/코테 필수 10 정리.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 59569,
+      "current_bytes": 59569
+    },
+    {
+      "original": "05_Sources/학교알고리즘11-13(C언어 인접배열 리스트).md",
+      "current": "05_Sources/학교알고리즘11-13(C언어 인접배열 리스트).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6096,
+      "current_bytes": 6096
+    },
+    {
+      "original": "05_Sources/{S} 인프런_코딩테스트allinone.md",
+      "current": "05_Sources/{S} 인프런_코딩테스트allinone.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 16953,
+      "current_bytes": 16953
+    },
+    {
+      "original": "05_Sources/학교리눅스시스템09-19.md",
+      "current": "05_Sources/학교리눅스시스템09-19.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 42749,
+      "current_bytes": 42749
+    },
+    {
+      "original": "05_Sources/학교리눅스시스템09-26.md",
+      "current": "05_Sources/학교리눅스시스템09-26.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 49890,
+      "current_bytes": 49890
+    },
+    {
+      "original": "05_Sources/학교리눅스시스템09-12.md",
+      "current": "05_Sources/학교리눅스시스템09-12.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 36671,
+      "current_bytes": 36671
+    },
+    {
+      "original": "05_Sources/학교DB보안11-24.md",
+      "current": "05_Sources/학교DB보안11-24.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 16607,
+      "current_bytes": 16607
+    },
+    {
+      "original": "05_Sources/학교DB보안11-10.md",
+      "current": "05_Sources/학교DB보안11-10.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 13629,
+      "current_bytes": 13629
+    },
+    {
+      "original": "05_Sources/{S} 학교_알고리즘(신호진).md",
+      "current": "02_Inbox/{S} 학교_알고리즘(신호진).md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 40259,
+      "current_bytes": 40259
+    },
+    {
+      "original": "05_Sources/학교리눅스시스템10-17.md",
+      "current": "05_Sources/학교리눅스시스템10-17.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 9804,
+      "current_bytes": 9804
+    },
+    {
+      "original": "05_Sources/학교알고리즘10_02(개선본).md",
+      "current": "05_Sources/학교알고리즘10_02(개선본).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 29158,
+      "current_bytes": 29158
+    },
+    {
+      "original": "05_Sources/학교 DB 중간 문제 7.md",
+      "current": "02_Inbox/학교 DB 중간 문제 7.md",
+      "mapped": true,
+      "status": "byte_identical",
+      "original_bytes": 10476,
+      "current_bytes": 10476
+    },
+    {
+      "original": "05_Sources/{S} 학교_데이터베이스(고혁진).md",
+      "current": "05_Sources/{S} 학교_데이터베이스(고혁진).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 12194,
+      "current_bytes": 12194
+    },
+    {
+      "original": "05_Sources/학교알고리즘09-18(개선본).md",
+      "current": "05_Sources/학교알고리즘09-18(개선본).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 26681,
+      "current_bytes": 26681
+    },
+    {
+      "original": "05_Sources/정처기 기출+핵심요약 정리본.md",
+      "current": "05_Sources/정처기 기출+핵심요약 정리본.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 19365,
+      "current_bytes": 19365
+    },
+    {
+      "original": "05_Sources/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+      "current": "05_Sources/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 117993,
+      "current_bytes": 117993
+    },
+    {
+      "original": "05_Sources/학교알고리즘11-20.md",
+      "current": "05_Sources/학교알고리즘11-20.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 23164,
+      "current_bytes": 23164
+    },
+    {
+      "original": "99_System/read_me.md",
+      "current": "99_System/read_me.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 10329,
+      "current_bytes": 10329
+    },
+    {
+      "original": "99_System/Templates/소스노트.md",
+      "current": "99_System/Templates/소스노트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 296,
+      "current_bytes": 296
+    },
+    {
+      "original": "99_System/Templates/개념노트.md",
+      "current": "99_System/Templates/개념노트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 947,
+      "current_bytes": 947
+    },
+    {
+      "original": "99_System/Templates/moc노트.md",
+      "current": "99_System/Templates/moc노트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1213,
+      "current_bytes": 1213
+    },
+    {
+      "original": "99_System/Templates/fleeting idea.md",
+      "current": "99_System/Templates/fleeting idea.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 142,
+      "current_bytes": 142
+    },
+    {
+      "original": "99_System/Templates/{DAILY}.md",
+      "current": "99_System/Templates/{DAILY}.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 690,
+      "current_bytes": 690
+    },
+    {
+      "original": "99_System/Templates/생각조각.md",
+      "current": "99_System/Templates/생각조각.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 811,
+      "current_bytes": 811
+    },
+    {
+      "original": "99_System/Templates/web Quoto.md",
+      "current": "99_System/Templates/web Quoto.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 171,
+      "current_bytes": 171
+    },
+    {
+      "original": "99_System/Templates/Task.md",
+      "current": "99_System/Templates/Task.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 57,
+      "current_bytes": 57
+    },
+    {
+      "original": "99_System/Templates/프로젝트노트.md",
+      "current": "99_System/Templates/프로젝트노트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1458,
+      "current_bytes": 1458
+    },
+    {
+      "original": "99_System/Excalidraw/Drawing 2025-06-07 15.50.06.excalidraw.md",
+      "current": "99_System/Excalidraw/Drawing 2025-06-07 15.50.06.excalidraw.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 570,
+      "current_bytes": 570
+    },
+    {
+      "original": "99_System/images/2025_6/dormmate ai 프롬프트.md",
+      "current": "99_System/images/2025_6/dormmate ai 프롬프트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 9299,
+      "current_bytes": 9299
+    },
+    {
+      "original": "99_System/images/과거Templates/mos노트.md",
+      "current": "99_System/images/과거Templates/mos노트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 965,
+      "current_bytes": 965
+    },
+    {
+      "original": "99_System/images/과거Templates/T-웹소스노트.md",
+      "current": "99_System/images/과거Templates/T-웹소스노트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1178,
+      "current_bytes": 1178
+    },
+    {
+      "original": "99_System/images/과거Templates/T-개념노트.md",
+      "current": "99_System/images/과거Templates/T-개념노트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2401,
+      "current_bytes": 2401
+    },
+    {
+      "original": "99_System/images/과거Templates/Moc노트.md",
+      "current": "99_System/images/과거Templates/Moc노트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 786,
+      "current_bytes": 786
+    },
+    {
+      "original": "99_System/images/과거Templates/README.md",
+      "current": "99_System/images/과거Templates/README.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2012,
+      "current_bytes": 2012
+    },
+    {
+      "original": "99_System/images/과거Templates/개념노트(기본버전).md",
+      "current": "99_System/images/과거Templates/개념노트(기본버전).md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 250,
+      "current_bytes": 250
+    },
+    {
+      "original": "99_System/images/과거Templates/T-소스노트.md",
+      "current": "99_System/images/과거Templates/T-소스노트.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 349,
+      "current_bytes": 349
+    },
+    {
+      "original": "99_System/images/과거Templates/flow/flow_with_dropdown.md",
+      "current": "99_System/images/과거Templates/flow/flow_with_dropdown.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 940,
+      "current_bytes": 940
+    },
+    {
+      "original": "99_System/images/과거Templates/System/my_note_system_reference.md",
+      "current": "99_System/images/과거Templates/System/my_note_system_reference.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2771,
+      "current_bytes": 2771
+    },
+    {
+      "original": "99_System/images/과거Templates/System/obsidian_system_checklist.md",
+      "current": "99_System/images/과거Templates/System/obsidian_system_checklist.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3212,
+      "current_bytes": 3212
+    },
+    {
+      "original": "99_System/images/과거Templates/daily_Template/daily.md",
+      "current": "99_System/images/과거Templates/daily_Template/daily.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 403,
+      "current_bytes": 403
+    },
+    {
+      "original": "99_System/images/과거Templates/daily_Template/weekly.md",
+      "current": "99_System/images/과거Templates/daily_Template/weekly.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 469,
+      "current_bytes": 469
+    },
+    {
+      "original": "99_System/images/과거Templates/Zettel/zettel_with_dropdown.md",
+      "current": "99_System/images/과거Templates/Zettel/zettel_with_dropdown.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1192,
+      "current_bytes": 1192
+    },
+    {
+      "original": "99_System/images/과거Templates/Zettel/zettel_prompt_pdf.md",
+      "current": "99_System/images/과거Templates/Zettel/zettel_prompt_pdf.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1125,
+      "current_bytes": 1125
+    },
+    {
+      "original": "99_System/images/과거Templates/Zettel/Zettel_checklist.md",
+      "current": "99_System/images/과거Templates/Zettel/Zettel_checklist.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 1024,
+      "current_bytes": 1024
+    },
+    {
+      "original": "99_System/images/과거Templates/Zettel/zettel 목록.md",
+      "current": "99_System/images/과거Templates/Zettel/zettel 목록.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 483,
+      "current_bytes": 483
+    },
+    {
+      "original": "99_System/과거 설정/과거결정_노트생성과 이동의 모든 과정.md",
+      "current": "99_System/과거 설정/과거결정_노트생성과 이동의 모든 과정.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4756,
+      "current_bytes": 4756
+    },
+    {
+      "original": "99_System/과거 설정/과거 read_me.md",
+      "current": "99_System/과거 설정/과거 read_me.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 10193,
+      "current_bytes": 10193
+    },
+    {
+      "original": "99_System/과거 설정/세팅법.md",
+      "current": "99_System/과거 설정/세팅법.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 17704,
+      "current_bytes": 17704
+    },
+    {
+      "original": "99_System/과거 설정/PDF와 이미지의 명명 형식.md",
+      "current": "99_System/과거 설정/PDF와 이미지의 명명 형식.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5727,
+      "current_bytes": 5727
+    },
+    {
+      "original": "99_System/과거 설정/템플릿 설명.md",
+      "current": "99_System/과거 설정/템플릿 설명.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3133,
+      "current_bytes": 3133
+    },
+    {
+      "original": "99_System/과거 설정/내부폴더를 대체할 5가지 도구.md",
+      "current": "99_System/과거 설정/내부폴더를 대체할 5가지 도구.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4147,
+      "current_bytes": 4147
+    },
+    {
+      "original": "99_System/과거 설정/moc의 범위.md",
+      "current": "99_System/과거 설정/moc의 범위.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 2417,
+      "current_bytes": 2417
+    },
+    {
+      "original": "99_System/과거 설정/업뎃하래.md",
+      "current": "99_System/과거 설정/업뎃하래.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 48994,
+      "current_bytes": 48994
+    },
+    {
+      "original": "99_System/과거 설정/moc로 기술 블로그 포스트 완성하기.md",
+      "current": "99_System/과거 설정/moc로 기술 블로그 포스트 완성하기.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3818,
+      "current_bytes": 3818
+    },
+    {
+      "original": "99_System/과거 설정/옵시디언 조작 명령어  플러그인 만질때 참고할것.md",
+      "current": "99_System/과거 설정/옵시디언 조작 명령어  플러그인 만질때 참고할것.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 7291,
+      "current_bytes": 7291
+    },
+    {
+      "original": "99_System/과거 설정/각 종류가 다른 정보 소스를 어떻게 처리하고 통합하는지.md",
+      "current": "99_System/과거 설정/각 종류가 다른 정보 소스를 어떻게 처리하고 통합하는지.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6165,
+      "current_bytes": 6165
+    },
+    {
+      "original": "99_System/과거 설정/생각조각 1.md",
+      "current": "99_System/과거 설정/생각조각 1.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 314,
+      "current_bytes": 314
+    },
+    {
+      "original": "99_System/과거 설정/소스,노트,MOC 제목 형식.md",
+      "current": "99_System/과거 설정/소스,노트,MOC 제목 형식.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 4875,
+      "current_bytes": 4875
+    },
+    {
+      "original": "99_System/과거 설정/학습 끝난 후 따로 시간내서 가공(Process)시간 가지기.md",
+      "current": "99_System/과거 설정/학습 끝난 후 따로 시간내서 가공(Process)시간 가지기.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 6573,
+      "current_bytes": 6573
+    },
+    {
+      "original": "99_System/과거 설정/extractAndFootnote.md",
+      "current": "99_System/과거 설정/extractAndFootnote.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 39,
+      "current_bytes": 39
+    },
+    {
+      "original": "99_System/과거 설정/pdf 공부할때 최대한 흐름유지하기.md",
+      "current": "99_System/과거 설정/pdf 공부할때 최대한 흐름유지하기.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 3288,
+      "current_bytes": 3288
+    },
+    {
+      "original": "99_System/과거 설정/폴더에 아이디어가 너무 많이 쌓여서 오히려 압박감과 불안감을 느낄 때 대처.md",
+      "current": "99_System/과거 설정/폴더에 아이디어가 너무 많이 쌓여서 오히려 압박감과 불안감을 느낄 때 대처.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 5826,
+      "current_bytes": 5826
+    },
+    {
+      "original": "99_System/과거 설정/과거 옵시디언 구조와 질문.md",
+      "current": "99_System/과거 설정/과거 옵시디언 구조와 질문.md",
+      "mapped": false,
+      "status": "byte_identical",
+      "original_bytes": 7455,
+      "current_bytes": 7455
+    }
+  ]
+}

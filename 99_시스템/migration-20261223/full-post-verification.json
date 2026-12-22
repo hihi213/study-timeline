@@ -1,0 +1,12 @@
+{
+  "checked_markdown_bodies": 556,
+  "byte_identical_assets_and_scripts": 176,
+  "verified_original_resolved_links": 457,
+  "exact_duplicate_pairs": 13,
+  "intentional_operating_page_changes": [
+    "read_me.md",
+    "⭐ 시작.md"
+  ],
+  "operating_query_path_edits": 3,
+  "errors": []
+}

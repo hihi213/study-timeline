@@ -3,10 +3,16 @@ type: 생각조각
 status: inbox
 source: 
 creation_date: 2025-09-16
+original_title: "join(SQL, JPQL)"
+original_path: "02_Inbox/join(SQL, JPQL).md"
+moved_to: "20_지식/데이터베이스/join(SQL, JPQL).md"
+original_paths:
+  - "02_Inbox/join(SQL, JPQL) 1.md"
+  - "02_Inbox/join(SQL, JPQL).md"
 ---
 
 ## 📜 원본 맥락
-![](../../02_Inbox/JPQL.md#^vho6g4)
+![](../Java%C2%B7Spring/JPQL.md#^vho6g4)
 
 ---
 
@@ -190,7 +196,7 @@ WHERE t.name = 'Dev'
 
 > **요약**: LEFT JOIN 유지하고 싶으면 **ON**에서 필터,
 > WHERE에 조건 걸면 **NULL이 제거**되어 결과가 **내부 조인처럼** 줄어든다.
-[JOIN...ON vs WHERE 차이](JOIN...ON%20vs%20WHERE%20%E1%84%8E%E1%85%A1%E1%84%8B%E1%85%B5.md) ^srw7kc
+[JOIN...ON vs WHERE 차이](JOIN...ON%20vs%20WHERE%20%EC%B0%A8%EC%9D%B4.md) ^srw7kc
 
 ---
 

@@ -3,6 +3,12 @@ type: 생각조각
 status: inbox
 source: 
 creation_date: 2025-09-16
+original_title: "JPA cascade ,orphanRemoval"
+original_path: "02_Inbox/JPA cascade ,orphanRemoval.md"
+moved_to: "20_지식/Java·Spring/JPA cascade ,orphanRemoval.md"
+original_paths:
+  - "02_Inbox/JPA cascade ,orphanRemoval 1.md"
+  - "02_Inbox/JPA cascade ,orphanRemoval.md"
 ---
 
 ## **TL;DR**
@@ -12,8 +18,8 @@ creation_date: 2025-09-16
 - 적용 원칙: **애그리거트 내부**, **공유되지 않는 자식**에만.
 - **혼동 금지**: _JPA cascade_ ≠ _DB ON DELETE CASCADE_. 보통 **둘 중 하나만** 쓴다.
 
-> 개념 기초는 [JPA 연관관계 기초](../../02_Inbox/JPA%20%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%80%E1%85%AA%E1%86%AB%E1%84%80%E1%85%AA%E1%86%AB%E1%84%80%E1%85%A8%20%E1%84%80%E1%85%B5%E1%84%8E%E1%85%A9.md), 매핑 선택은 [JPA 연관관계 매핑 전략](../../02_Inbox/JPA%20%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%80%E1%85%AA%E1%86%AB%E1%84%80%E1%85%AA%E1%86%AB%E1%84%80%E1%85%A8%20%E1%84%86%E1%85%A2%E1%84%91%E1%85%B5%E1%86%BC%20%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A3%E1%86%A8.md) 참고.
-> 실무 성능/안티패턴은 [JPA 연관관계 실무 가이드 (성능, 안티패턴, 운영 팁)](../../02_Inbox/JPA%20%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%80%E1%85%AA%E1%86%AB%E1%84%80%E1%85%AA%E1%86%AB%E1%84%80%E1%85%A8%20%E1%84%89%E1%85%B5%E1%86%AF%E1%84%86%E1%85%AE%20%E1%84%80%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%83%E1%85%B3%20%28%E1%84%89%E1%85%A5%E1%86%BC%E1%84%82%E1%85%B3%E1%86%BC%2C%20%E1%84%8B%E1%85%A1%E1%86%AB%E1%84%90%E1%85%B5%E1%84%91%E1%85%A2%E1%84%90%E1%85%A5%E1%86%AB%2C%20%E1%84%8B%E1%85%AE%E1%86%AB%E1%84%8B%E1%85%A7%E1%86%BC%20%E1%84%90%E1%85%B5%E1%86%B8%29.md)에서 정리.
+> 개념 기초는 [JPA 연관관계 기초](JPA%20%EC%97%B0%EA%B4%80%EA%B4%80%EA%B3%84%20%EA%B8%B0%EC%B4%88.md), 매핑 선택은 [JPA 연관관계 매핑 전략](JPA%20%EC%97%B0%EA%B4%80%EA%B4%80%EA%B3%84%20%EB%A7%A4%ED%95%91%20%EC%A0%84%EB%9E%B5.md) 참고.
+> 실무 성능/안티패턴은 [JPA 연관관계 실무 가이드 (성능, 안티패턴, 운영 팁)](JPA%20%EC%97%B0%EA%B4%80%EA%B4%80%EA%B3%84%20%EC%8B%A4%EB%AC%B4%20%EA%B0%80%EC%9D%B4%EB%93%9C%20(%EC%84%B1%EB%8A%A5,%20%EC%95%88%ED%8B%B0%ED%8C%A8%ED%84%B4,%20%EC%9A%B4%EC%98%81%20%ED%8C%81).md)에서 정리.
 
 ---
 
@@ -198,7 +204,7 @@ em.remove(o);
 
 ## **함께 보기**
 
-- 개념 기초: [JPA 연관관계 기초](../../02_Inbox/JPA%20%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%80%E1%85%AA%E1%86%AB%E1%84%80%E1%85%AA%E1%86%AB%E1%84%80%E1%85%A8%20%E1%84%80%E1%85%B5%E1%84%8E%E1%85%A9.md)
-- 개념 심화: [[02_Inbox/JPA_업데이트·동기화_흐름(persist_remove_flush_commit).md|JPA_업데이트·동기화_흐름(persist_remove_flush_commit)]]
-- 매핑 선택: [JPA 연관관계 매핑 전략](../../02_Inbox/JPA%20%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%80%E1%85%AA%E1%86%AB%E1%84%80%E1%85%AA%E1%86%AB%E1%84%80%E1%85%A8%20%E1%84%86%E1%85%A2%E1%84%91%E1%85%B5%E1%86%BC%20%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A3%E1%86%A8.md)
-- 실무 가이드/성능: [JPA 연관관계 실무 가이드 (성능, 안티패턴, 운영 팁)](../../02_Inbox/JPA%20%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%80%E1%85%AA%E1%86%AB%E1%84%80%E1%85%AA%E1%86%AB%E1%84%80%E1%85%A8%20%E1%84%89%E1%85%B5%E1%86%AF%E1%84%86%E1%85%AE%20%E1%84%80%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%83%E1%85%B3%20%28%E1%84%89%E1%85%A5%E1%86%BC%E1%84%82%E1%85%B3%E1%86%BC%2C%20%E1%84%8B%E1%85%A1%E1%86%AB%E1%84%90%E1%85%B5%E1%84%91%E1%85%A2%E1%84%90%E1%85%A5%E1%86%AB%2C%20%E1%84%8B%E1%85%AE%E1%86%AB%E1%84%8B%E1%85%A7%E1%86%BC%20%E1%84%90%E1%85%B5%E1%86%B8%29.md)
+- 개념 기초: [JPA 연관관계 기초](JPA%20%EC%97%B0%EA%B4%80%EA%B4%80%EA%B3%84%20%EA%B8%B0%EC%B4%88.md)
+- 개념 심화: [[20_지식/Java·Spring/JPA_업데이트·동기화_흐름(persist_remove_flush_commit).md|JPA_업데이트·동기화_흐름(persist_remove_flush_commit)]]
+- 매핑 선택: [JPA 연관관계 매핑 전략](JPA%20%EC%97%B0%EA%B4%80%EA%B4%80%EA%B3%84%20%EB%A7%A4%ED%95%91%20%EC%A0%84%EB%9E%B5.md)
+- 실무 가이드/성능: [JPA 연관관계 실무 가이드 (성능, 안티패턴, 운영 팁)](JPA%20%EC%97%B0%EA%B4%80%EA%B4%80%EA%B3%84%20%EC%8B%A4%EB%AC%B4%20%EA%B0%80%EC%9D%B4%EB%93%9C%20(%EC%84%B1%EB%8A%A5,%20%EC%95%88%ED%8B%B0%ED%8C%A8%ED%84%B4,%20%EC%9A%B4%EC%98%81%20%ED%8C%81).md)

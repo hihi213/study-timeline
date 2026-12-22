@@ -1,0 +1,13 @@
+{
+  "baseline_surviving_resolved_links_checked": 515,
+  "remaining_exact_groups": 13,
+  "note_count": 569,
+  "link_states": {
+    "missing": 380,
+    "resolved": 520,
+    "external": 59
+  },
+  "obsidian_ui": "Connected via md.obsidian. Start page, study map, JOIN note and source block srw7kc verified after encoding fix.",
+  "anchor_validation": "anchor strings preserved; not all headings/blocks resolved by Obsidian",
+  "encoding_fix_destinations": 34
+}
