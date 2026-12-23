@@ -1,7 +1,7 @@
 ---
 original_title: "명령어 집합 구조, CISC와 RISC"
 original_path: "07_Archive/computer(youtube)/allnote/명령어 집합 구조, CISC와 RISC.md"
-moved_to: "90_보관/기존보관/computer(youtube)/allnote/명령어 집합 구조, CISC와 RISC.md"
+moved_to: "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/명령어 집합 구조, CISC와 RISC.md"
 ---
 ### 명령어가 어떻게 생겨야 명령어 파이프라이닝에 유리할까?
 - 명령어가 실행되여야하는 하나의 시간이 비교적 정형화 되어있어야 한다

@@ -1,7 +1,7 @@
 ---
 original_title: "빠른 CPU를 위한 설계 기법"
 original_path: "07_Archive/computer(youtube)/allnote/빠른 CPU를 위한 설계 기법.md"
-moved_to: "90_보관/기존보관/computer(youtube)/allnote/빠른 CPU를 위한 설계 기법.md"
+moved_to: "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/빠른 CPU를 위한 설계 기법.md"
 ---
 - ## cpu의 속도를 빨리 만드는 법
 	1. 클럭 신호를 빠르게 만든다
@@ -19,7 +19,7 @@ moved_to: "90_보관/기존보관/computer(youtube)/allnote/빠른 CPU�
 		- 명령어를 실행하는 부품
 			- 전통적 : CPU 하나 ->싱글코어 
 			- 오늘날 : CPU 안에는 여러개 존재 그것이 바로 코어.
-				![](../picture/Screenshot%201.png)
+				![](../../../90_%EB%B3%B4%EA%B4%80/%EA%B8%B0%EC%A1%B4%EB%B3%B4%EA%B4%80/computer(youtube)/picture/Screenshot%201.png)
 		- 그러나  속도는 코어 수에 비례하여 무조건 증가하지 않는다 (ex) 조별과제)
 			- 적절한 작업 분배이느냐에 따라 연산속도가 빨라진다
 	3. 스레드 수를 늘린다
@@ -67,11 +67,11 @@ moved_to: "90_보관/기존보관/computer(youtube)/allnote/빠른 CPU�
 					1)  사용자로부터 입력받은 내용을 화면에 보여주는 기능
 					2)  입력받은내용 맞춤법 검사
 					3)  입력받은 내용 수시로 저장
-				![](../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731570.png)
+				![](../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731570.png)
 				- 싱글 스레드
 					- 한 프로그램에서 하나의 실행 흐름이 순차적으로 실행된다
 				- 멀티 스레드
-					- 한 프로그램에서 동시에 두개 이상의 실행흐름이 순차적으로 실행된다.![](../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731797.png)
+					- 한 프로그램에서 동시에 두개 이상의 실행흐름이 순차적으로 실행된다.![](../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731797.png)
 		- ### 1코어 1스레드 cpu도 여러 소프트웨어적 스레드를 만들 수 있다.
 			- cpu는 내부적으로 엄청 빠르게 번갈아 실행하기때문에
 			- 하드웨어 스레드는 하나일지라도 소프트웨어 스레드는 여러개 만들수가 있다.

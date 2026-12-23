@@ -1,0 +1,345 @@
+{
+  "mapping": {
+    "90_보관/기존보관/computer(youtube)/allnote/명령어의 구조(챗 정리).md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/명령어의 구조(챗 정리).md",
+    "90_보관/기존보관/computer(youtube)/allnote/레지스터.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/레지스터.md",
+    "90_보관/기존보관/computer(youtube)/allnote/anw.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/anw.md",
+    "90_보관/기존보관/computer(youtube)/allnote/0과 1로 숫자를 표현하는 방법.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/0과 1로 숫자를 표현하는 방법.md",
+    "90_보관/기존보관/computer(youtube)/allnote/ALU와 제어장치.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/ALU와 제어장치.md",
+    "90_보관/기존보관/computer(youtube)/allnote/명령어의 구조.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/명령어의 구조.md",
+    "90_보관/기존보관/computer(youtube)/allnote/프로그램_실행과정(레지스터중점).md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/프로그램_실행과정(레지스터중점).md",
+    "90_보관/기존보관/computer(youtube)/allnote/빠른 CPU를 위한 설계 기법.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/빠른 CPU를 위한 설계 기법.md",
+    "90_보관/기존보관/computer(youtube)/allnote/메모리의 주소 공간.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/메모리의 주소 공간.md",
+    "90_보관/기존보관/computer(youtube)/allnote/0과 1로 문자를 표현하는 방법.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/0과 1로 문자를 표현하는 방법.md",
+    "90_보관/기존보관/computer(youtube)/allnote/명령어 사이클과 인터럽트.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/명령어 사이클과 인터럽트.md",
+    "90_보관/기존보관/computer(youtube)/allnote/소스코드와 명령어.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/소스코드와 명령어.md",
+    "90_보관/기존보관/computer(youtube)/allnote/레지스터(챗지피티)_강민철추가자료.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/레지스터(챗지피티)_강민철추가자료.md",
+    "90_보관/기존보관/computer(youtube)/allnote/자료구조.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/자료구조.md",
+    "90_보관/기존보관/computer(youtube)/allnote/저장장치계층구조와 캐시메모리.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/저장장치계층구조와 캐시메모리.md",
+    "90_보관/기존보관/computer(youtube)/allnote/0과 1로 문자를 표현하는 법(정리).md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/0과 1로 문자를 표현하는 법(정리).md",
+    "90_보관/기존보관/computer(youtube)/allnote/0과 1로 숫자를 표현하는 법(정리).md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/0과 1로 숫자를 표현하는 법(정리).md",
+    "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/컴퓨터 구조의 큰 그림.md",
+    "90_보관/기존보관/computer(youtube)/allnote/명령어 병렬 처리 기법.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/명령어 병렬 처리 기법.md",
+    "90_보관/기존보관/computer(youtube)/allnote/명령어 집합 구조, CISC와 RISC.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/명령어 집합 구조, CISC와 RISC.md",
+    "90_보관/기존보관/computer(youtube)/allnote/RAM의 특성과 종류.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/RAM의 특성과 종류.md",
+    "90_보관/기존보관/computer(youtube)/allnote/C언어의 컴파일 과정.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/C언어의 컴파일 과정.md",
+    "30_원문/강의/기존Sources/{S}혼공컴 목차.md": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/{S}혼공컴 목차.md"
+  },
+  "link_edits": [
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/레지스터.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/레지스터.md",
+      "before": "../%EB%B3%80%EC%9C%84%EC%A3%BC%EC%86%8C%EC%A7%80%EC%A0%95%EB%B0%A9%EC%8B%9D.md",
+      "after": "../../../90_%EB%B3%B4%EA%B4%80/%EA%B8%B0%EC%A1%B4%EB%B3%B4%EA%B4%80/computer(youtube)/%EB%B3%80%EC%9C%84%EC%A3%BC%EC%86%8C%EC%A7%80%EC%A0%95%EB%B0%A9%EC%8B%9D.md"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 숫자를 표현하는 방법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/0과 1로 숫자를 표현하는 방법.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731563.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731563.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 숫자를 표현하는 방법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/0과 1로 숫자를 표현하는 방법.md",
+      "before": "../../../../50_non_markdown/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250623164422486.png",
+      "after": "../../../50_non_markdown/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250623164422486.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 숫자를 표현하는 방법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/0과 1로 숫자를 표현하는 방법.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301883.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301883.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 숫자를 표현하는 방법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/0과 1로 숫자를 표현하는 방법.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301969.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301969.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/ALU와 제어장치.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/ALU와 제어장치.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731564.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731564.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/ALU와 제어장치.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/ALU와 제어장치.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731720.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731720.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/ALU와 제어장치.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/ALU와 제어장치.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301884.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301884.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어의 구조.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/명령어의 구조.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731569.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731569.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/빠른 CPU를 위한 설계 기법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/빠른 CPU를 위한 설계 기법.md",
+      "before": "../picture/Screenshot%201.png",
+      "after": "../../../90_%EB%B3%B4%EA%B4%80/%EA%B8%B0%EC%A1%B4%EB%B3%B4%EA%B4%80/computer(youtube)/picture/Screenshot%201.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/빠른 CPU를 위한 설계 기법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/빠른 CPU를 위한 설계 기법.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731570.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731570.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/빠른 CPU를 위한 설계 기법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/빠른 CPU를 위한 설계 기법.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731797.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731797.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/메모리의 주소 공간.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/메모리의 주소 공간.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731566.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731566.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/메모리의 주소 공간.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/메모리의 주소 공간.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731746.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731746.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 문자를 표현하는 방법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/0과 1로 문자를 표현하는 방법.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731562.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731562.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 문자를 표현하는 방법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/0과 1로 문자를 표현하는 방법.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731703.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731703.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 문자를 표현하는 방법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/0과 1로 문자를 표현하는 방법.md",
+      "before": "../../../../07_Archive/computer(youtube)/picture/9.01.24.png",
+      "after": "../../../07_Archive/computer(youtube)/picture/9.01.24.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 문자를 표현하는 방법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/0과 1로 문자를 표현하는 방법.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301882.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301882.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/0과 1로 문자를 표현하는 방법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/0과 1로 문자를 표현하는 방법.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301955.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301955.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 사이클과 인터럽트.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/명령어 사이클과 인터럽트.md",
+      "before": "../../../../99_%EC%8B%9C%EC%8A%A4%ED%85%9C/images/2025_6/allnote/IMG-$%7Bparent%7D/IMG-20260211170818374.png",
+      "after": "../../../99_%EC%8B%9C%EC%8A%A4%ED%85%9C/images/2025_6/allnote/IMG-$%7Bparent%7D/IMG-20260211170818374.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 사이클과 인터럽트.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/명령어 사이클과 인터럽트.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731767.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731767.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/소스코드와 명령어.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/소스코드와 명령어.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731571.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731571.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/소스코드와 명령어.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/소스코드와 명령어.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731814.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731814.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/소스코드와 명령어.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/소스코드와 명령어.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301886.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301886.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/소스코드와 명령어.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/소스코드와 명령어.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301920.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301920.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/레지스터(챗지피티)_강민철추가자료.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/레지스터(챗지피티)_강민철추가자료.md",
+      "before": "../../../../07_Archive/computer(youtube)/static/godbolt_arm.png",
+      "after": "../../../07_Archive/computer(youtube)/static/godbolt_arm.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/레지스터(챗지피티)_강민철추가자료.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/레지스터(챗지피티)_강민철추가자료.md",
+      "before": "../../../../07_Archive/computer(youtube)/static/x86.png",
+      "after": "../../../07_Archive/computer(youtube)/static/x86.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/레지스터(챗지피티)_강민철추가자료.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/레지스터(챗지피티)_강민철추가자료.md",
+      "before": "../../../../07_Archive/computer(youtube)/static/godbolt_x86.png",
+      "after": "../../../07_Archive/computer(youtube)/static/godbolt_x86.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/저장장치계층구조와 캐시메모리.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/저장장치계층구조와 캐시메모리.md",
+      "before": "../../../../../../10_Attachments/pic_2025/09_archive/IMG-$%7Bparent%7D/IMG-20250608173113304.png",
+      "after": "../../../../../10_Attachments/pic_2025/09_archive/IMG-$%7Bparent%7D/IMG-20250608173113304.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/저장장치계층구조와 캐시메모리.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/저장장치계층구조와 캐시메모리.md",
+      "before": "../Screenshot%201.png",
+      "after": "../../../90_%EB%B3%B4%EA%B4%80/%EA%B8%B0%EC%A1%B4%EB%B3%B4%EA%B4%80/computer(youtube)/Screenshot%201.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/컴퓨터 구조의 큰 그림.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731575.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731575.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/컴퓨터 구조의 큰 그림.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731851.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731851.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/컴퓨터 구조의 큰 그림.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301887.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301887.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/컴퓨터 구조의 큰 그림.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301921.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301921.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/컴퓨터 구조의 큰 그림.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302023.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302023.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/컴퓨터 구조의 큰 그림.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302032.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302032.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/컴퓨터 구조의 큰 그림.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302075.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302075.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/컴퓨터 구조의 큰 그림.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302099.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302099.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/컴퓨터 구조의 큰 그림.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302110.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302110.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/컴퓨터 구조의 큰 그림.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302129.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302129.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/컴퓨터 구조의 큰 그림.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302174.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302174.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/컴퓨터 구조의 큰 그림.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302186.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302186.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/명령어 병렬 처리 기법.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731567.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731567.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/명령어 병렬 처리 기법.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731752.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731752.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/명령어 병렬 처리 기법.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301885.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301885.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/명령어 병렬 처리 기법.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301918.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210301918.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/명령어 병렬 처리 기법.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302001.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302001.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/명령어 병렬 처리 기법.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302006.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302006.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/명령어 병렬 처리 기법.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/명령어 병렬 처리 기법.md",
+      "before": "../../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302064.png",
+      "after": "../../../../../01_daily_study/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608210302064.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/RAM의 특성과 종류.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/RAM의 특성과 종류.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731565.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731565.png"
+    },
+    {
+      "source": "90_보관/기존보관/computer(youtube)/allnote/RAM의 특성과 종류.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/RAM의 특성과 종류.md",
+      "before": "../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731735.png",
+      "after": "../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731735.png"
+    },
+    {
+      "source": "30_원문/강의/기존Sources/{S}혼공컴 목차.md",
+      "after_source": "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/{S}혼공컴 목차.md",
+      "before": "../../../90_%EB%B3%B4%EA%B4%80/%EA%B8%B0%EC%A1%B4%EB%B3%B4%EA%B4%80/computer(youtube)/allnote/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EA%B5%AC%EC%A1%B0%EC%9D%98%20%ED%81%B0%20%EA%B7%B8%EB%A6%BC.md",
+      "after": "%EC%BB%B4%ED%93%A8%ED%84%B0%20%EA%B5%AC%EC%A1%B0%EC%9D%98%20%ED%81%B0%20%EA%B7%B8%EB%A6%BC.md"
+    }
+  ],
+  "verified_links": 8,
+  "preserved_documents": 23,
+  "new_progress_note": "10_진행중/혼공컴 이어 공부하기.md",
+  "original_text_preserved": true
+}

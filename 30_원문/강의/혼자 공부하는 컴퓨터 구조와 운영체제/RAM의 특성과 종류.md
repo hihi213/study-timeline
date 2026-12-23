@@ -1,7 +1,7 @@
 ---
 original_title: "RAM의 특성과 종류"
 original_path: "07_Archive/computer(youtube)/allnote/RAM의 특성과 종류.md"
-moved_to: "90_보관/기존보관/computer(youtube)/allnote/RAM의 특성과 종류.md"
+moved_to: "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/RAM의 특성과 종류.md"
 ---
 - 주기억장치(Main Memory의 한글화)의 종류
 	- RAM
@@ -21,11 +21,11 @@ moved_to: "90_보관/기존보관/computer(youtube)/allnote/RAM의 특�
 		- RAM이 보조기억장치의 프로그램 A를 복사해 저장
 		- CPU가 RAM에 저장된 프로그램을 가져와 실행
 	- 즉 새로운 프로그램을 실행할때마다 새롭게 보조기억장치로부터 램에 복사해 cpu로 가지고 와야함
-	- ![](../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731565.png)
+	- ![](../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731565.png)
 	- 즉 cpu가 한번에 여러개의 프로그램을 동시해 실행하는 성능이 떨어지게 됨
 - 극단적으로 RAM이 크다면?
 	- 많은 프로그램들을 동시에 실행하는데 유리
-	- ![](../../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731735.png)
+	- ![](../../../../../10_Attachments/pic_2025/allnote/IMG-$%7Bparent%7D/IMG-20250608172731735.png)
 - 비유하자면 
 	- 책장에 있는 책들을 가져와 읽을때 책상이 클수록 유리하다
 	- 책장이 크다면 책장에 왔다갔다하며 책을 가져올 필요가 없다

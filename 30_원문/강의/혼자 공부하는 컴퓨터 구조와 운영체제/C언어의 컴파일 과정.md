@@ -1,7 +1,7 @@
 ---
 original_title: "C언어의 컴파일 과정"
 original_path: "07_Archive/computer(youtube)/allnote/C언어의 컴파일 과정.md"
-moved_to: "90_보관/기존보관/computer(youtube)/allnote/C언어의 컴파일 과정.md"
+moved_to: "30_원문/강의/혼자 공부하는 컴퓨터 구조와 운영체제/C언어의 컴파일 과정.md"
 ---
 
 - 보통 c언어에서 컴파일하면 1->4로 빠르게 되기에 내부과정을 모르는데 내부과정은 이렇다
