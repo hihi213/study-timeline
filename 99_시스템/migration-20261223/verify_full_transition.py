@@ -39,6 +39,10 @@ with tarfile.open(W/'before-full-transition.tar') as tar:
    st,targets,anchor=before.resolve(src,old[2],old[3])
    if st=='resolved':
     ns,nt,na=idx.resolve(dst,new[2],new[3]);expected=plan['mapping'][targets[0]]
+    recovery_file=R/'recovery-link-edits.json'
+    approvals=json.loads(recovery_file.read_text()) if recovery_file.exists() else []
+    approved=next((e for e in approvals if e['source']==dst and e['after']==new[2] and e['previous_resolved_targets']==[expected]),None)
+    if approved:expected=approved['target']
     if ns!='resolved' or nt!=[expected] or na!=anchor:errors.append({'kind':'link-target','file':dst,'target':new[2]})
     linkchecked+=1
 result={'checked_markdown_bodies':checked,'byte_identical_assets_and_scripts':assets,'verified_original_resolved_links':linkchecked,'exact_duplicate_pairs':len(plan['dedup']),'intentional_operating_page_changes':special,'operating_query_path_edits':len(queries),'errors':errors}

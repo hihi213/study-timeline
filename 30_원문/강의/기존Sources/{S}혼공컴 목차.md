@@ -4,7 +4,7 @@ original_path: "05_Sources/{S}혼공컴 목차.md"
 moved_to: "30_원문/강의/기존Sources/{S}혼공컴 목차.md"
 ---
 
-- [컴퓨터 구조의 큰 그림](../../../05_Sources/allnote/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EA%B5%AC%EC%A1%B0%EC%9D%98%20%ED%81%B0%20%EA%B7%B8%EB%A6%BC.md)
+- [컴퓨터 구조의 큰 그림](../../../90_%EB%B3%B4%EA%B4%80/%EA%B8%B0%EC%A1%B4%EB%B3%B4%EA%B4%80/computer(youtube)/allnote/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EA%B5%AC%EC%A1%B0%EC%9D%98%20%ED%81%B0%20%EA%B7%B8%EB%A6%BC.md)
 - 컴퓨터의 4가지 핵심 부품 직접 보기
 - 0과 1로 숫자를 표현하는 방법
 - 01-1 컴퓨터구조를 알아야 하는 이유

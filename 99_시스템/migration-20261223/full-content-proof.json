@@ -164,7 +164,7 @@
     "origin_paths": [
       "05_Sources/{S}혼공컴 목차.md"
     ],
-    "verified_current_sha256": "c1a6a6604dfd154a1f0ab156489fca69401e1fcbb531d5332594dde2743b99a6"
+    "verified_current_sha256": "ed09b23531e2495e09394dd3081913d42a4613ab5d7a53fa06507b5664ecb9fc"
   },
   {
     "before": "05_Sources/학교리눅스시스템09-05.md",
@@ -176,7 +176,7 @@
     "origin_paths": [
       "05_Sources/학교리눅스시스템09-05.md"
     ],
-    "verified_current_sha256": "afc3c058ac859aed33c86d7eb2058191987aaee597fb83a8d19392e86cf60b10"
+    "verified_current_sha256": "bb188a44e7dec3dede9a8e00201cb6ab3a3ee2905f6ad73fc417b7f491733fb6"
   },
   {
     "before": "05_Sources/학교DB보안09-29.md",
@@ -368,7 +368,7 @@
     "origin_paths": [
       "05_Sources/학교데이터베이스09-05.md"
     ],
-    "verified_current_sha256": "e7d725fe6984ae3eb521672b65cdf19b722c61165822b9f880df68a47ad294f5"
+    "verified_current_sha256": "5a82cedf0bd03fe50ad432cc098b5960fa211381aee82e2cf73fad3a237da375"
   },
   {
     "before": "05_Sources/학교알고리즘10-30.md",
@@ -440,7 +440,7 @@
     "origin_paths": [
       "05_Sources/{S} 인프런_코딩테스트allinone.md"
     ],
-    "verified_current_sha256": "71f19c45703256c4f04f34feba2a13821ce19afc36f92f202c40b05b036f3b71"
+    "verified_current_sha256": "fe11591d3468703e73243c74c5ef287f2376c1ea9ac47068ec7e06ccb15fb6f0"
   },
   {
     "before": "05_Sources/학교리눅스시스템09-19.md",
@@ -1249,7 +1249,7 @@
       "02_Inbox/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다.md",
       "02_Inbox/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다 1.md"
     ],
-    "verified_current_sha256": "ce3062fcfe7918f38a6a6eaa8d097dbc929c162d9fba238b421015f73f605961"
+    "verified_current_sha256": "1e00f7f9826443a6c6d481a55fe6e98b385ebb8fe231165594bae98edbcc0da6"
   },
   {
     "before": "02_Inbox/임베디드 값타입과 ENUM의 차이.md",
@@ -1262,7 +1262,7 @@
       "02_Inbox/임베디드 값타입과 ENUM의 차이.md",
       "02_Inbox/임베디드 값타입과 ENUM의 차이 1.md"
     ],
-    "verified_current_sha256": "ff75ca249832f539a3f250a4bdccb99932cca510cb45539961ab6bd54b675374"
+    "verified_current_sha256": "c0d40ee1cbe04fc8aa0f4fca898bc6d92749cc81d83c8a84ccf61ef39460ee5d"
   },
   {
     "before": "02_Inbox/누가 Promise를받나 (메서드체이닝).md",
@@ -1416,7 +1416,7 @@
     "origin_paths": [
       "02_Inbox/시스템 프로그래밍 2026.03.12.md"
     ],
-    "verified_current_sha256": "ee78bc2a958a53fce122f6db28b10e8fbd07db57c7146421f87440b617c998f9"
+    "verified_current_sha256": "024ef31a2cb999ad9ed5799bee8c0f501aa25f113aa98276f184558b93cb1943"
   },
   {
     "before": "02_Inbox/Hashmap은 왜 해시라는 중간절차를 둘까_.md",
@@ -1479,7 +1479,7 @@
       "02_Inbox/다대다매핑구현(JoinTable).md",
       "02_Inbox/다대다매핑구현(JoinTable) 1.md"
     ],
-    "verified_current_sha256": "37503c51756b6e11d58c4fe948b706a31dad92ac2a7cb8e0f264dac0c8ad7b51"
+    "verified_current_sha256": "113e5bc24c66ebc06a4c00144175deff03ffbd0f542dcbe3012b86a1193fcb1f"
   },
   {
     "before": "02_Inbox/배열의 효율적탐색_투포인터.md",
@@ -1680,7 +1680,7 @@
       "05_Sources/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
       "02_Inbox/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md"
     ],
-    "verified_current_sha256": "3cb4227b9702c1d817b9430fbd1e3997177982e44c579763c502c7666dc94440"
+    "verified_current_sha256": "ba4b9a9dec125d4bbbd4088957721b1390e2b0af7fac4815307be55e364ac653"
   },
   {
     "before": "02_Inbox/JPA와 PostgreSQL의 역할 분담.md",
@@ -1693,7 +1693,7 @@
       "02_Inbox/JPA와 PostgreSQL의 역할 분담.md",
       "02_Inbox/JPA와 PostgreSQL의 역할 분담 1.md"
     ],
-    "verified_current_sha256": "739aefa195e56dbc35c1be8132ace705e244b7dc6ec41f2139576bfa33a45cdf"
+    "verified_current_sha256": "488bc277a1d3aa7ef13d0d9f26a6fbe38d774eb40415be371e8294f3c6905cf7"
   },
   {
     "before": "02_Inbox/{S} 브랜치+커밋규약.md",
@@ -1719,7 +1719,7 @@
       "02_Inbox/핸들러매핑.md",
       "02_Inbox/핸들러매핑 1.md"
     ],
-    "verified_current_sha256": "9cfd33f46dc044f61379e49dc204f0f700c090c34756dd4ce7ac307950ab52e4"
+    "verified_current_sha256": "4159aa1c3519687e7e24ee1ad2bd5f27f151cea3449e6524deba80ced16e0261"
   },
   {
     "before": "02_Inbox/숫자단위를 암기하자.md",
@@ -1758,7 +1758,7 @@
       "05_Sources/{S} 김영한 응용1.md",
       "02_Inbox/{S} 김영한 응용1.md"
     ],
-    "verified_current_sha256": "005ca4a6cbdefe16acbcd51a5748e02cc0736efcfdcb9a64833f67df023054f4"
+    "verified_current_sha256": "1346b12647a740bf7340aa80df02ee837aa0033a293d54afc45f8eed483649a3"
   },
   {
     "before": "02_Inbox/{S} 면접을 위한 cs 공부계획.md",
@@ -1784,7 +1784,7 @@
       "02_Inbox/함수와 메서드의 차이.md",
       "02_Inbox/[Seed] 함수와 메서드의 차이.md"
     ],
-    "verified_current_sha256": "680e52edd6e7d3573f03011c6a521df104389256746dbbb7521d810e4a54512e"
+    "verified_current_sha256": "4f4d4a0c4ef6f3a379938c1575c3b2fe155f072ad9a2e93f2c461dafd4572a7f"
   },
   {
     "before": "02_Inbox/인증.md",
@@ -1858,7 +1858,7 @@
       "02_Inbox/객체를 생성할때 생성시점을 메서드화해서 생성시점을 단일화 하자 1.md",
       "02_Inbox/객체를 생성할때 생성시점을 메서드화해서 생성시점을 단일화 하자.md"
     ],
-    "verified_current_sha256": "fd3b27ccc51378ae8b8ad6591162300d9f5b8f25df214d27761972dcfe248191"
+    "verified_current_sha256": "4d2fcd1e116bdaa7b4d8abb856ce6679bd106e7fccd2e7f9b54688d1279cf6bb"
   },
   {
     "before": "02_Inbox/코딩테스트 유용한 패턴.md",
@@ -1910,7 +1910,7 @@
       "02_Inbox/스프링빈생명주기와 유효성검증.md",
       "02_Inbox/스프링빈생명주기와 유효성검증 1.md"
     ],
-    "verified_current_sha256": "f4282496b3acc1625d4a3a0541dc514d4408bdc4108ac531b8b660c3f709fffa"
+    "verified_current_sha256": "245fffd7d5cce98fd9f2518451ae8cc7a3e5c8e4812ed20ea9cbc9d590fdd22d"
   },
   {
     "before": "02_Inbox/SQL 논리적 실행 순서.md",
@@ -1986,7 +1986,7 @@
       "02_Inbox/매서드에 배열로 받되 몇개 받을지 지정안해도 되는 문법_가변인자.md",
       "02_Inbox/매서드에 배열로 받되 몇개 받을지 지정안해도 되는 문법_가변인자 1.md"
     ],
-    "verified_current_sha256": "ec8c7a5d949e8b15139f9b689c6844687fe0a9e8b7b689360cc9e86a4695d478"
+    "verified_current_sha256": "48cf835693918b819015b79023aa7d9ddcd4f8b007e0e82bc1b5c7649196b3b6"
   },
   {
     "before": "02_Inbox/ip vs mac 1.md",
@@ -2339,7 +2339,7 @@
       "02_Inbox/모든건 빈에 등록해 스프링부트가 관리하게 하는게 아니였다.md",
       "02_Inbox/모든건 빈에 등록해 스프링부트가 관리하게 하는게 아니였다 1.md"
     ],
-    "verified_current_sha256": "a375df142f273c55fc947b908ba5604706463356e18613688296b92fa39fc321"
+    "verified_current_sha256": "a1981256b8f4d523338566e08eb376a9b8b33a5b6299592d86fe8d3b04803c3e"
   },
   {
     "before": "02_Inbox/파이썬의 sort()는 삽입정렬+ 합병정렬의 결합이다..md",
@@ -2388,7 +2388,7 @@
     "origin_paths": [
       "02_Inbox/인터프리터 유무는 실행파일 생성유무와 관련되어지나_ 1.md"
     ],
-    "verified_current_sha256": "cf989460aa2b5ec9382a35badc50448dc1f7ffb992fe38fe7f89c38d69088756"
+    "verified_current_sha256": "795c40d2f4de03ff05da0228fae310dc6d3ce718b17e865882aa6933c95c61ee"
   },
   {
     "before": "02_Inbox/스택과 큐을 언제쓰냐, 쓰는 공통적 이유와 그 차이.md",
@@ -2413,7 +2413,7 @@
     "origin_paths": [
       "02_Inbox/어노테이션 헷갈림 정리 1.md"
     ],
-    "verified_current_sha256": "eff1029cf13c8d6f52dcf56d489458f5d3827b81a35b3070d8094ef8c2da4350"
+    "verified_current_sha256": "e5d87945f8eabbec62777ac1f7f888a438578e5be4a58e25ede8e08cf92fd374"
   },
   {
     "before": "02_Inbox/AI 활용 MOEL Korea Coursera.md",
@@ -2638,7 +2638,7 @@
     "origin_paths": [
       "02_Inbox/헤더파일안의 extern 변수의 의미.md"
     ],
-    "verified_current_sha256": "53d9db49cab38dec79c7e848e26e09555d76a7e2ffbca8e6c5b478d7a30fccb4"
+    "verified_current_sha256": "be266690658910ceb13a00a51ad392d5b1aaede0f90b1a2b8cde17f6ef3c4bde"
   },
   {
     "before": "02_Inbox/자바스크립트의 NULL NAN undefined 1.md",
@@ -2768,7 +2768,7 @@
       "02_Inbox/동적쿼리개발 1.md",
       "02_Inbox/동적쿼리개발.md"
     ],
-    "verified_current_sha256": "03d2b82836526bd8f1d1de912979c866c4bbf3ba18f3b98bae12ae30ba76f4dc"
+    "verified_current_sha256": "e28e606b9834717e3df81570a5430df8dc8a4434d51b50f9c6ca38a2225bd0a1"
   },
   {
     "before": "02_Inbox/자바에선 프록시와 aspect으로 파이썬의 데코레이터_함수에 기능추가을 구현한다..md",
@@ -2845,7 +2845,7 @@
       "02_Inbox/@Inheritance(strategy = …).md",
       "02_Inbox/@Inheritance(strategy = …) 1.md"
     ],
-    "verified_current_sha256": "ad9dbc2a0e1e231443a81b96d4b74abddee107d2f4933fe317bbf7becc9e88d4"
+    "verified_current_sha256": "7cb1c58f5cbba8c2a0b816f91bf610764a34ada18af5a8bbff69a3598ef0b42f"
   },
   {
     "before": "02_Inbox/c언어에서 printf와 scanf가 요구하는것과 작동방식.md",
@@ -3028,7 +3028,7 @@
     "origin_paths": [
       "02_Inbox/어노테이션 헷갈림 정리.md"
     ],
-    "verified_current_sha256": "e53d989a2897abfc41b72d1ccc1fcca9448c3f3b01fe7137bc4879530832891d"
+    "verified_current_sha256": "ec1de7af48117a282b318ebf91c24afb50ac6fe0dd53620c926f9278bb589056"
   },
   {
     "before": "02_Inbox/JSON메소드모두정리.md",
@@ -3195,7 +3195,7 @@
       "02_Inbox/람다정리 1.md",
       "02_Inbox/람다정리.md"
     ],
-    "verified_current_sha256": "d59380acffeda34fe3cd2b0acd3cdb6fa856c6e1fcb4d5c2fb58da3336ce312b"
+    "verified_current_sha256": "f06d2a3c5a859e896c6b30502e2054d7a94232b5d5b8ac540a173d77b5c9e3b4"
   },
   {
     "before": "02_Inbox/전가산기는 반가산기 2개를 합친것이다..md",
@@ -3322,7 +3322,7 @@
       "02_Inbox/JPQL.md",
       "02_Inbox/JPQL 1.md"
     ],
-    "verified_current_sha256": "44aa5fe5b1940c71a7ebb455da84665a2c2b84aca6ec850cf08285611a98fa56"
+    "verified_current_sha256": "5fb36753fedf1dc7c6a37b7ea47502a95c2a3ed484b44b46048a3cd65e5a8c3a"
   },
   {
     "before": "02_Inbox/향상된 for문(for-each)루프.md",
@@ -3335,7 +3335,7 @@
       "02_Inbox/향상된 for문(for-each)루프 1.md",
       "02_Inbox/향상된 for문(for-each)루프.md"
     ],
-    "verified_current_sha256": "ce9f34c5441b20b94368cb486d08b5ba911941c9d06e08471efaffae62d1bc56"
+    "verified_current_sha256": "0dfdb7390f1f899330fa5faf4dd6e3ae29e549f7113b38fbd4087be1a5e079cb"
   },
   {
     "before": "02_Inbox/JPA vs 자바에서의 동일성 차이와 극복(영속성컨텍스트).md",
@@ -3361,7 +3361,7 @@
       "02_Inbox/김영한 활용1에서의 흐름 1.md",
       "02_Inbox/김영한 활용1에서의 흐름.md"
     ],
-    "verified_current_sha256": "9eea66eec20ef3270cbd829e7be48a8d9567e8f2053f6d21843b5aed8a081a01"
+    "verified_current_sha256": "e866faa514f100d211ee229e5cc2d5c0eb19483a48417fa6fb2cc60efe4da82c"
   },
   {
     "before": "02_Inbox/이름을 얻으려면 커널이 관리하는 숫자를 키(Key)로 사용하여 시스템 파일에서 매핑된 문자열을 찾아와야 한다..md",
@@ -3472,7 +3472,7 @@
     "origin_paths": [
       "02_Inbox/{S} 인프런_코딩테스트allinone.md"
     ],
-    "verified_current_sha256": "c4847364a988e8b31baa8d8e5fe4a1d5e6a26703fe72774afc1f0673514bc5c1"
+    "verified_current_sha256": "91a4c41114f12c903388935b5f67bea8e9e87cdcb01c29aeaff63bd6949674ef"
   },
   {
     "before": "02_Inbox/다익스트라vs벨만포드.md",
@@ -3497,7 +3497,7 @@
     "origin_paths": [
       "02_Inbox/인터프리터 유무는 실행파일 생성유무와 관련되어지나_.md"
     ],
-    "verified_current_sha256": "a5a239f5e395f2c5fef5c7b0931c0d0cb39b0861b6cdf4572ffbd5bb2a4b45b2"
+    "verified_current_sha256": "3f04c5be174d7fadc289e9970805aaf409fe817a768efebce1f17f4991f048b0"
   },
   {
     "before": "02_Inbox/자바와 파이썬의 동작본질차이.md",
@@ -3675,7 +3675,7 @@
       "02_Inbox/@Transactional(readOnly)를 키면 일어나는일 1.md",
       "02_Inbox/@Transactional(readOnly)를 키면 일어나는일.md"
     ],
-    "verified_current_sha256": "6d20782bda3466b8d123fe3d1d7630c31d298ab616d5ecd0bf2b1ee402bd8802"
+    "verified_current_sha256": "e7779920c7c956278937f0984d875945f0bfb3351b6aa8a9146703bbf687fd65"
   },
   {
     "before": "02_Inbox/리눅스 기말시험정리(학교에서볼것).md",
@@ -3700,7 +3700,7 @@
     "origin_paths": [
       "02_Inbox/보수와 1과 0으로 수를 표현하는법.md"
     ],
-    "verified_current_sha256": "4d4dad6fb7dff87116a9f7618de2e2844e61d9dc63dc6f93dd5a020a305c2c52"
+    "verified_current_sha256": "4d2cc85408fa68879c3e64be01847b4b708677c3279944a9d2dc42fa79816c59"
   },
   {
     "before": "02_Inbox/리눅스명령어와 개념정리.md",
@@ -3763,7 +3763,7 @@
     "origin_paths": [
       "02_Inbox/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_ 1.md"
     ],
-    "verified_current_sha256": "bcaede15afab1fdc442c2563009e1cc393da9b60c0516dee110a6fe2b117966f"
+    "verified_current_sha256": "c63031c6c272e65268ab935018cd1b20a59054e7f5d8844a075e0cdcfb864893"
   },
   {
     "before": "02_Inbox/JPA EntityManager 치트시트.md",
@@ -3965,7 +3965,7 @@
       "02_Inbox/DB테이블의 index 1.md",
       "02_Inbox/DB테이블의 index.md"
     ],
-    "verified_current_sha256": "d35160c2e414caa4b5793184a6edd578397315054136f412930af2cab5d75ded"
+    "verified_current_sha256": "338c12f46d48a853c5ace5111318d84196eb971115ce4ddd4ca5d7b04bbd527d"
   },
   {
     "before": "02_Inbox/db보안 최종기말 문법만 콜아웃.md",
@@ -4017,7 +4017,7 @@
       "02_Inbox/빌드와 실행하는 방법들 1.md",
       "02_Inbox/빌드와 실행하는 방법들.md"
     ],
-    "verified_current_sha256": "5aa5839718667a7d1cca7ea811f1e2b45606c58569f438497028a47e0e1ffd03"
+    "verified_current_sha256": "15429406912f53e9ce80c653d958974d1a297124ff0e02b8a3e25454fb3d4323"
   },
   {
     "before": "02_Inbox/무제 7.md",
@@ -4090,7 +4090,7 @@
     "origin_paths": [
       "02_Inbox/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_.md"
     ],
-    "verified_current_sha256": "6501c78f520af2f8cc5ae8a3aa3228ae458c63ea52c581dc66c9dfae26b4ae69"
+    "verified_current_sha256": "579061276c8d4a25364df606be4531b4e5e041980aeb75730e607035b82666f7"
   },
   {
     "before": "02_Inbox/큐 구현.md",
@@ -4229,7 +4229,7 @@
       "02_Inbox/데이터베이스에서의 표현vs 객체에서의 표현 1.md",
       "02_Inbox/데이터베이스에서의 표현vs 객체에서의 표현.md"
     ],
-    "verified_current_sha256": "4976c48f96d474aef59db4ceddb2e9fb5116424103a66a6f4fbf886ea2311fcc"
+    "verified_current_sha256": "0eec3f77ae421403862096bf802bcba9b47478c319efbd7a5a4837f968e5d411"
   },
   {
     "before": "02_Inbox/{S} 학교_데이터베이스(고혁진).md",
@@ -4356,7 +4356,7 @@
       "05_Sources/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
       "02_Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md"
     ],
-    "verified_current_sha256": "8cb7057900ab8956c6ec960e75ff4195761635e526526efea3ab24282576a3e1"
+    "verified_current_sha256": "9fb415fc934d6e6eae06707931bd5c88bbf9d6b6f9a188884b3456f9487a3a10"
   },
   {
     "before": "02_Inbox/중간정리_리눅스시스템(학교).md",

@@ -8,5 +8,12 @@
     "pdf",
     "existing-file"
   ],
-  "gui_creation_test": false
+  "gui_creation_test": true,
+  "gui_cases": [
+    "new-note",
+    "daily-note",
+    "quickadd-derived-note"
+  ],
+  "test_artifacts": ".migration-backups/20261223/link-recovery/creation-tests",
+  "template_duplicate_fields": false
 }

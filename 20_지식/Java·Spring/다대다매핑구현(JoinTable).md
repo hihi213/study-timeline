@@ -12,7 +12,7 @@ original_paths:
 ---
 
 ## 📜 원본 맥락
-![](%EC%96%B4%EB%85%B8%ED%85%8C%EC%9D%B4%EC%85%98%20%EC%B4%9D%EC%A0%95%EB%A6%AC(GPT).md#^lcdriv)
+![](../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/62f5cd4f59/%EC%96%B4%EB%85%B8%ED%85%8C%EC%9D%B4%EC%85%98%20%EC%B4%9D%EC%A0%95%EB%A6%AC(GPT).md#^lcdriv)
 
 ---
 ## 정리

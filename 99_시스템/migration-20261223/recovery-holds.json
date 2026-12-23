@@ -1,0 +1,232 @@
+[
+  {
+    "source": "30_원문/강의/기존Inbox/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+    "target": "../../../02_Inbox/02_Notes/%EB%84%88%EB%8A%94%20%EC%9B%B9%EC%84%9C%EB%B2%84%EB%A5%BC%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EA%B2%8C%20%EC%95%84%EB%8B%88%EB%9D%BC,%20%EC%9B%B9%EC%84%9C%EB%B2%84%20%EC%9C%84%EC%97%90%EC%84%9C%20%EB%8F%8C%EC%95%84%EA%B0%80%EB%8A%94%20%EC%9B%B9%EC%95%B1%EC%9D%84%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EA%B2%83%EC%9D%B4%EC%95%BC.%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8%EA%B0%80%20%EB%8F%84%EC%99%80%EC%A4%98%EC%84%9C,%20%EC%9B%B9%EC%84%9C%EB%B2%84%EB%9E%91%20%EC%95%B1%EC%9D%84%20%ED%95%A8%EA%BB%98%20%EC%8B%A4%ED%96%89%ED%95%A0%20%EC%88%98%20%EC%9E%88%EC%9D%84%20%EB%BF%90%EC%9D%B4%EA%B3%A0",
+    "kind": "markdown",
+    "decoded": "../../../02_Inbox/02_Notes/너는 웹서버를 만드는 게 아니라, 웹서버 위에서 돌아가는 웹앱을 만드는 것이야.스프링부트가 도와줘서, 웹서버랑 앱을 함께 실행할 수 있을 뿐이고",
+    "name_candidates": [],
+    "block_candidates": [],
+    "reason": "no exact source or block definition found in current vault, initial backup and reachable Git history"
+  },
+  {
+    "source": "30_원문/강의/기존Inbox/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+    "target": "../../../02_Inbox/02_Notes/Docker",
+    "kind": "markdown",
+    "decoded": "../../../02_Inbox/02_Notes/Docker",
+    "name_candidates": [],
+    "block_candidates": [],
+    "reason": "no exact source or block definition found in current vault, initial backup and reachable Git history"
+  },
+  {
+    "source": "30_원문/강의/기존Inbox/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+    "target": "../../../02_Inbox/02_Notes/%EC%95%B1%EC%9B%B9%EC%9A%A9%EC%96%B4%EC%A0%95%EB%A6%AC",
+    "kind": "markdown",
+    "decoded": "../../../02_Inbox/02_Notes/앱웹용어정리",
+    "name_candidates": [],
+    "block_candidates": [],
+    "reason": "no exact source or block definition found in current vault, initial backup and reachable Git history"
+  },
+  {
+    "source": "20_지식/학습·커리어/노트쓰는법_정리한 노트에 대한 이 내용을 왜 중요하다고 생각했는지 내 생각을 제목으로 설정한다.md",
+    "target": "링크",
+    "kind": "wiki",
+    "decoded": "링크",
+    "name_candidates": [],
+    "block_candidates": [],
+    "reason": "example link syntax; not a missing study document"
+  },
+  {
+    "source": "20_지식/학습·커리어/노트쓰는법_정리한 노트에 대한 이 내용을 왜 중요하다고 생각했는지 내 생각을 제목으로 설정한다.md",
+    "target": "쌍대괄호",
+    "kind": "wiki",
+    "decoded": "쌍대괄호",
+    "name_candidates": [],
+    "block_candidates": [],
+    "reason": "example link syntax; not a missing study document"
+  },
+  {
+    "source": "20_지식/Java·Spring/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다.md",
+    "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^ar2qgy",
+    "kind": "markdown",
+    "decoded": "../../01_Sources/{S} 김영한 응용수정전.md#^ar2qgy",
+    "name_candidates": [],
+    "block_candidates": [],
+    "reason": "historical ID found but points to an empty list item; not counted as a useful restored source"
+  },
+  {
+    "source": "20_지식/Java·Spring/야매로 이해한 주인의 개념.md",
+    "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^ar2qgy",
+    "kind": "markdown",
+    "decoded": "../../01_Sources/{S} 김영한 응용수정전.md#^ar2qgy",
+    "name_candidates": [],
+    "block_candidates": [],
+    "reason": "historical ID found but points to an empty list item; not counted as a useful restored source"
+  },
+  {
+    "source": "20_지식/Java·Spring/입력검증.md",
+    "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^ffsoex",
+    "kind": "markdown",
+    "decoded": "../../01_Sources/{S} 김영한 응용수정전.md#^ffsoex",
+    "name_candidates": [],
+    "block_candidates": [],
+    "reason": "no exact source or block definition found in current vault, initial backup and reachable Git history"
+  },
+  {
+    "source": "20_지식/Java·Spring/JPA 쓰기,테스트시 =트랜잭션 필수.md",
+    "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^ar2qgy",
+    "kind": "markdown",
+    "decoded": "../../01_Sources/{S} 김영한 응용수정전.md#^ar2qgy",
+    "name_candidates": [],
+    "block_candidates": [],
+    "reason": "historical ID found but points to an empty list item; not counted as a useful restored source"
+  },
+  {
+    "source": "20_지식/Java·Spring/assertThat(actual).isEqualTo(expected)란.md",
+    "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^ar2qgy",
+    "kind": "markdown",
+    "decoded": "../../01_Sources/{S} 김영한 응용수정전.md#^ar2qgy",
+    "name_candidates": [],
+    "block_candidates": [],
+    "reason": "historical ID found but points to an empty list item; not counted as a useful restored source"
+  },
+  {
+    "source": "20_지식/Java·Spring/의존성주입방식비교.md",
+    "target": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^uf5eur",
+    "kind": "markdown",
+    "decoded": "../../01_Sources/{S} 김영한 응용수정전.md#^uf5eur",
+    "name_candidates": [],
+    "block_candidates": [],
+    "reason": "no exact source or block definition found in current vault, initial backup and reachable Git history"
+  },
+  {
+    "source": "20_지식/웹·JavaScript/localStorage.md",
+    "target": "../../30_%EC%9B%90%EB%AC%B8/%EA%B0%95%EC%9D%98/%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%EC%9D%B8%ED%94%84%EB%9F%B0%20%EA%B7%B8%EB%A6%B0%EC%BD%94%EB%94%A9%2052%EC%8B%9C%EA%B0%84%20%ED%92%80%EC%8A%A4%ED%83%9D+%20Gemini.md#^2h279a",
+    "resolved": "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+    "already_absent_before_full_move": true,
+    "matching_block_definition_candidates": [],
+    "decoded": "../../30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md#^2h279a",
+    "name_candidates": [
+      "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md"
+    ],
+    "block_candidates": [],
+    "reason": "historical ID found on a backend heading; insufficient match to localStorage source context"
+  },
+  {
+    "source": "20_지식/웹·JavaScript/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_ 1.md",
+    "target": "../../30_%EC%9B%90%EB%AC%B8/%EA%B0%95%EC%9D%98/%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%EC%9D%B8%ED%94%84%EB%9F%B0%20%EA%B7%B8%EB%A6%B0%EC%BD%94%EB%94%A9%2052%EC%8B%9C%EA%B0%84%20%ED%92%80%EC%8A%A4%ED%83%9D+%20Gemini.md#^sflg2x",
+    "resolved": "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+    "already_absent_before_full_move": true,
+    "matching_block_definition_candidates": [],
+    "decoded": "../../30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md#^sflg2x",
+    "name_candidates": [
+      "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md"
+    ],
+    "block_candidates": [],
+    "reason": "historical ID found but points to an empty list item; not counted as a useful restored source"
+  },
+  {
+    "source": "20_지식/웹·JavaScript/Node.js공부하기전.md",
+    "target": "../../30_%EC%9B%90%EB%AC%B8/%EA%B0%95%EC%9D%98/%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%EC%9D%B8%ED%94%84%EB%9F%B0%20%EA%B7%B8%EB%A6%B0%EC%BD%94%EB%94%A9%2052%EC%8B%9C%EA%B0%84%20%ED%92%80%EC%8A%A4%ED%83%9D+%20Gemini.md#^t99hd6",
+    "resolved": "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+    "already_absent_before_full_move": true,
+    "matching_block_definition_candidates": [],
+    "decoded": "../../30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md#^t99hd6",
+    "name_candidates": [
+      "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md"
+    ],
+    "block_candidates": [],
+    "reason": "no exact source or block definition found in current vault, initial backup and reachable Git history"
+  },
+  {
+    "source": "20_지식/웹·JavaScript/소비하는일반패턴과,소비하지 않는 전방탐색.md",
+    "target": "%EC%A0%95%EA%B7%9C%EC%8B%9D.md#^kpwt5e",
+    "resolved": "20_지식/웹·JavaScript/정규식.md",
+    "already_absent_before_full_move": true,
+    "matching_block_definition_candidates": [],
+    "decoded": "정규식.md#^kpwt5e",
+    "name_candidates": [
+      "20_지식/웹·JavaScript/정규식.md"
+    ],
+    "block_candidates": [],
+    "reason": "no exact source or block definition found in current vault, initial backup and reachable Git history"
+  },
+  {
+    "source": "20_지식/웹·JavaScript/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_.md",
+    "target": "../../30_%EC%9B%90%EB%AC%B8/%EA%B0%95%EC%9D%98/%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%EC%9D%B8%ED%94%84%EB%9F%B0%20%EA%B7%B8%EB%A6%B0%EC%BD%94%EB%94%A9%2052%EC%8B%9C%EA%B0%84%20%ED%92%80%EC%8A%A4%ED%83%9D+%20Gemini.md#^sflg2x",
+    "resolved": "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+    "already_absent_before_full_move": true,
+    "matching_block_definition_candidates": [],
+    "decoded": "../../30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md#^sflg2x",
+    "name_candidates": [
+      "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md"
+    ],
+    "block_candidates": [],
+    "reason": "historical ID found but points to an empty list item; not counted as a useful restored source"
+  },
+  {
+    "source": "20_지식/Python/파이썬 코딩용 문법정리.md",
+    "target": "30_원문/강의/기존Inbox/{S} 인프런_코딩테스트allinone.md#^k5gnws",
+    "resolved": "30_원문/강의/기존Inbox/{S} 인프런_코딩테스트allinone.md",
+    "already_absent_before_full_move": true,
+    "matching_block_definition_candidates": [],
+    "decoded": "30_원문/강의/기존Inbox/{S} 인프런_코딩테스트allinone.md#^k5gnws",
+    "name_candidates": [
+      "30_원문/강의/기존Sources/{S} 인프런_코딩테스트allinone.md",
+      "30_원문/강의/기존Inbox/{S} 인프런_코딩테스트allinone.md"
+    ],
+    "block_candidates": [],
+    "reason": "no exact source or block definition found in current vault, initial backup and reachable Git history"
+  },
+  {
+    "source": "20_지식/Java·Spring/JPA EntityManager 치트시트.md",
+    "target": "JPQL.md#^dp9w89",
+    "resolved": "20_지식/Java·Spring/JPQL.md",
+    "already_absent_before_full_move": true,
+    "matching_block_definition_candidates": [],
+    "decoded": "JPQL.md#^dp9w89",
+    "name_candidates": [
+      "20_지식/Java·Spring/JPQL.md"
+    ],
+    "block_candidates": [],
+    "reason": "historical ID found but points to an empty list item; not counted as a useful restored source"
+  },
+  {
+    "source": "20_지식/CS·운영체제/람다식이 뭐길래 함수처럼 동작하지_.md",
+    "target": "../../30_%EC%9B%90%EB%AC%B8/%EA%B0%95%EC%9D%98/%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%EC%9D%B8%ED%94%84%EB%9F%B0%20%EA%B7%B8%EB%A6%B0%EC%BD%94%EB%94%A9%2052%EC%8B%9C%EA%B0%84%20%ED%92%80%EC%8A%A4%ED%83%9D+%20Gemini.md#^h34lit",
+    "resolved": "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+    "already_absent_before_full_move": true,
+    "matching_block_definition_candidates": [],
+    "decoded": "../../30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md#^h34lit",
+    "name_candidates": [
+      "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md"
+    ],
+    "block_candidates": [],
+    "reason": "historical ID found but points to an empty list item; not counted as a useful restored source"
+  },
+  {
+    "source": "20_지식/CS·운영체제/컴퓨터 시스템(32비트,64비트)을 구분하는 기준 1.md",
+    "target": "20_지식/CS·운영체제/엔디언(Endianness)과 PC의 채택 이유 1.md#^7g8smw",
+    "resolved": "20_지식/CS·운영체제/엔디언(Endianness)과 PC의 채택 이유 1.md",
+    "already_absent_before_full_move": true,
+    "matching_block_definition_candidates": [],
+    "decoded": "20_지식/CS·운영체제/엔디언(Endianness)과 PC의 채택 이유 1.md#^7g8smw",
+    "name_candidates": [
+      "20_지식/CS·운영체제/엔디언(Endianness)과 PC의 채택 이유 1.md"
+    ],
+    "block_candidates": [],
+    "reason": "no exact source or block definition found in current vault, initial backup and reachable Git history"
+  },
+  {
+    "source": "20_지식/CS·운영체제/컴퓨터 시스템(32비트,64비트)을 구분하는 기준.md",
+    "target": "20_지식/CS·운영체제/엔디언(Endianness)과 PC의 채택 이유.md#^7g8smw",
+    "resolved": "20_지식/CS·운영체제/엔디언(Endianness)과 PC의 채택 이유.md",
+    "already_absent_before_full_move": true,
+    "matching_block_definition_candidates": [],
+    "decoded": "20_지식/CS·운영체제/엔디언(Endianness)과 PC의 채택 이유.md#^7g8smw",
+    "name_candidates": [
+      "20_지식/CS·운영체제/엔디언(Endianness)과 PC의 채택 이유.md"
+    ],
+    "block_candidates": [],
+    "reason": "no exact source or block definition found in current vault, initial backup and reachable Git history"
+  }
+]

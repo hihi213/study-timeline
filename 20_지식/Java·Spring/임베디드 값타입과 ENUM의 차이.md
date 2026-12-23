@@ -12,7 +12,7 @@ original_paths:
 ---
 
 ## 📜 원본 맥락
-![](../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^25yu6q)
+![](../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/774a53105e/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9.md#^25yu6q)
 
 ---
 ## 정리

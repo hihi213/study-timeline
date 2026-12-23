@@ -1,0 +1,202 @@
+[
+  {
+    "oid": "e86c46f0fa8cdd5a1dd6b009d403965d1a9fc5cb",
+    "path": "01_Sources/{S} 김영한 응용.md",
+    "ids": [
+      "gseyqr",
+      "h0d1r6",
+      "v8jsql"
+    ],
+    "bytes": 17841,
+    "destination": "90_보관/복원원본/e86c46f0fa/{S} 김영한 응용.md",
+    "commit": "a3260a85b01261725ce8b8bb9c5c2657c94ebef8",
+    "commit_date": "2025-09-28T14:02:57+09:00",
+    "original_sha256": "81fdfe4404e666bebf540db869a6c87caf71c6d73c08b91d8b1b466602b5622e",
+    "restored_sha256": "2bb985561e84e3dffe022e6c5ff35d32276b473c1f7844f6f047a52850aae321"
+  },
+  {
+    "oid": "17a663288f4997dd7988f5705d1a638a2328bd66",
+    "path": "02_Inbox/시스템 프로그래밍 2026.03.12.md",
+    "ids": [
+      "4063da"
+    ],
+    "bytes": 19269,
+    "destination": "90_보관/복원원본/17a663288f/시스템 프로그래밍 2026.03.12.md",
+    "commit": "b92bf650b43257fcd14b0d0ae321bd0981df2c04",
+    "commit_date": "2026-03-15T16:57:51+09:00",
+    "original_sha256": "f6fa4135ebe1a9fbb08566928c66c20d2ede37d75b909a681db11eef173fd88c",
+    "restored_sha256": "936075085aaf0d1217dd1b5f471d66b9036686c863724dd06ffebbf69367af36"
+  },
+  {
+    "oid": "ef55671988c23f11ad846c723f3cfb0e13099baf",
+    "path": "01_Sources/{S} 김영한 응용.md",
+    "ids": [
+      "4h4frx",
+      "h0d1r6"
+    ],
+    "bytes": 10214,
+    "destination": "90_보관/복원원본/ef55671988/{S} 김영한 응용.md",
+    "commit": "8431be1cafa992cdf9395ace9ff889c186fa81c5",
+    "commit_date": "2025-09-23T15:23:33+09:00",
+    "original_sha256": "3dfe7641c132ea8573159502d9e1ca5aec8eef6505687272e9738ad226a68a4b",
+    "restored_sha256": "27f4ab43b44846d3e54ae2c69dfc4d3c683ee62f17d30b67d0da9e5983df179a"
+  },
+  {
+    "oid": "d4e427084a6948b38d1fe4f6df80c99aed30a881",
+    "path": "01_Sources/{S} 김영한 응용.md",
+    "ids": [
+      "n7wzoy"
+    ],
+    "bytes": 1858,
+    "destination": "90_보관/복원원본/d4e427084a/{S} 김영한 응용.md",
+    "commit": "cf6c901e617362daea02a3f987d20529d5d24790",
+    "commit_date": "2025-09-16T13:40:57+09:00",
+    "original_sha256": "36876f277c763cd67d1f14e3f46372b4639a8e3a22874b23423faf9b7554450f",
+    "restored_sha256": "eb45a5a22f8aa5f6beebb83f6e328eb9ce9c79fa367e6c5c106cda3e627f3258"
+  },
+  {
+    "oid": "62f5cd4f593447b965336918a6364d28373f4c2d",
+    "path": "00_Inbox/어노테이션 총정리(GPT).md",
+    "ids": [
+      "lcdriv"
+    ],
+    "bytes": 7574,
+    "destination": "90_보관/복원원본/62f5cd4f59/어노테이션 총정리(GPT).md",
+    "commit": "ecca95c58315f97d3427ec50784bd9d637137586",
+    "commit_date": "2025-09-14T18:43:05+09:00",
+    "original_sha256": "aac3e201b42436d92d01d34a6534768cd1f977bc7dcaeb53f6a118b56282fe13",
+    "restored_sha256": "b73fb6dd0b1d561e41a484b25ae1132c20f3b58e2e8a4eb320a1e51361f3f7e8"
+  },
+  {
+    "oid": "122c75fe0a0fb7e3f4ea45f269625b0ce11a33c3",
+    "path": "00_Inbox/어노테이션 총정리.md",
+    "ids": [
+      "8308g9"
+    ],
+    "bytes": 6961,
+    "destination": "90_보관/복원원본/122c75fe0a/어노테이션 총정리.md",
+    "commit": "125d36e8802dbc666debf590bb4985ddec5e7c84",
+    "commit_date": "2025-09-14T15:43:05+09:00",
+    "original_sha256": "ef1e6a9a37c8cae9fe95c8bba3da940c1c0cd8be95cfe2caee3ba4fd66471bf9",
+    "restored_sha256": "70a7b2636aa46e8e6ec69618621e0eac97274d31aa5456a2aaac2c8cfaf95efd"
+  },
+  {
+    "oid": "d59ad01a457bbc1bb97659b0c1982cc31b3c5b84",
+    "path": "01_Sources/{S} 학교_데이터베이스(고혁진).md",
+    "ids": [
+      "exlohg"
+    ],
+    "bytes": 7163,
+    "destination": "90_보관/복원원본/d59ad01a45/{S} 학교_데이터베이스(고혁진).md",
+    "commit": "2228b475744dbac14d3a3e942c851a60fb7b9441",
+    "commit_date": "2025-09-11T19:50:13+09:00",
+    "original_sha256": "5fcede48dbe105264d9c12227b263307ca86537d3f2f7a5912066bd7f74eb818",
+    "restored_sha256": "9dfc7629f6ff19b895496c5df767102d7027927f52f36fef041df2bc1f700c53"
+  },
+  {
+    "oid": "d3b03fdc7058477adc8d2e2dceb9ff21f4e934b7",
+    "path": "01_Sources/{S} 학교_리눅스시스템(신호진).md",
+    "ids": [
+      "nn4fdb"
+    ],
+    "bytes": 8766,
+    "destination": "90_보관/복원원본/d3b03fdc70/{S} 학교_리눅스시스템(신호진).md",
+    "commit": "2228b475744dbac14d3a3e942c851a60fb7b9441",
+    "commit_date": "2025-09-11T19:50:13+09:00",
+    "original_sha256": "940b808fc64b48c927d25e00cc7b7f41cdd16486dd8e09289d1bdab2526b471b",
+    "restored_sha256": "52346375b1dd3d71430d12e6cad3a78fd49a447650ba556d678351a6db34b97e"
+  },
+  {
+    "oid": "774a53105e11c3b65e8ebf60b428a9d0e8531d27",
+    "path": "01_Sources/{S} 김영한 응용.md",
+    "ids": [
+      "25yu6q",
+      "ar2qgy"
+    ],
+    "bytes": 1094,
+    "destination": "90_보관/복원원본/774a53105e/{S} 김영한 응용.md",
+    "commit": "1e9cc0a4ef3826059f7f35d9557532a499075378",
+    "commit_date": "2025-09-10T18:23:05+09:00",
+    "original_sha256": "143798e15db34b278880a0dd341a733edc43abc6197ce73c909352b4cc15e087",
+    "restored_sha256": "1067920e324b67f360e4458250b34841302232bd854bc9d2149dfc0afda9057c"
+  },
+  {
+    "oid": "67c54b450ca48b728b10257169d21122fd01bd89",
+    "path": "01_Sources/{S} 0주차 상세.md",
+    "ids": [
+      "0s7iwp"
+    ],
+    "bytes": 6760,
+    "destination": "90_보관/복원원본/67c54b450c/{S} 0주차 상세.md",
+    "commit": "78854d6abfeb58279bcc5582cf38ae2fd14d23c8",
+    "commit_date": "2025-09-03T22:05:31+09:00",
+    "original_sha256": "a0ee7e19ddbc5735cafb262033fbf1b920d571714bf6758c1b82f74eda1dc82d",
+    "restored_sha256": "de4d66824500da3ff013f0e59a9c9b666e4722323c04cf313ce0f347b46ece0c"
+  },
+  {
+    "oid": "515d68a81177867429bbe89e7535dc91d8e185e2",
+    "path": "01_Sources/{S} 졸프 MVP1_ver2(유저 냉장고) DB 분석.md",
+    "ids": [
+      "qwwkv7"
+    ],
+    "bytes": 69549,
+    "destination": "90_보관/복원원본/515d68a811/{S} 졸프 MVP1_ver2(유저 냉장고) DB 분석.md",
+    "commit": "6dfb147b6c793513f16b521b9dab4c7861bd9509",
+    "commit_date": "2025-08-26T17:34:15+09:00",
+    "original_sha256": "e7d28a2455b4d01454ca3cde51f90f6fe11fcfa6cda702fe4097bdd7251ae987",
+    "restored_sha256": "e394c9989a72d6fb3a0cbbeed916e8520489ae72890683ef9e8e1f1668820fe2"
+  },
+  {
+    "oid": "8c4583fb0e4a0c85d638ecb8a9e0b44cb9a74bbd",
+    "path": "01_Sources/{S}졸업 프로젝트을 진행하며 MVP1.md",
+    "ids": [
+      "e2xutc"
+    ],
+    "bytes": 5810,
+    "destination": "90_보관/복원원본/8c4583fb0e/{S}졸업 프로젝트을 진행하며 MVP1.md",
+    "commit": "8b32e47df481d03d5534009657343c410ebd5a11",
+    "commit_date": "2025-08-28T16:53:18+09:00",
+    "original_sha256": "12bab17364a3d6b66fbdad2df9a70ad46fe7fd7e71e40d14bd7f6ba01abe22f0",
+    "restored_sha256": "c6936e9f11171b08cf1812c233b1a8000adbe5c7bf4163fca4d95cd6f598ca5f"
+  },
+  {
+    "oid": "b63acd8f2635b0f4e58bcd5ba4fd09500e6f023c",
+    "path": "01_Sources/스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+    "ids": [
+      "10-070391823"
+    ],
+    "bytes": 11973,
+    "destination": "90_보관/복원원본/b63acd8f26/스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+    "commit": "275bc4a76ebf976d1ba09ee49ca258657ebfda75",
+    "commit_date": "2025-07-04T09:23:43+09:00",
+    "original_sha256": "cbfb87092fdcd5570d76823775e0faed06aa1cbcea1c12b38b551e5ca89d5d2b",
+    "restored_sha256": "1a4bdd4c8c5b6e2d3d3dc517a9b257c411737b44fcad03ec702588d183ec5162"
+  },
+  {
+    "oid": "d5ee20aa81fe4729b26997da19963d4b8777a345",
+    "path": "00_Inbox/엔티티와 Bean의 차이(+DTO vs 값).md",
+    "destination": "90_보관/복원원본/d5ee20aa81/엔티티와 Bean의 차이(+DTO vs 값).md",
+    "commit": "de52c9c2eb80c7f3bf4624689fb4a9aa928242f3",
+    "commit_date": "2025-10-01T13:44:23+09:00",
+    "original_sha256": "08cbb825a2af454e34051c6c874907e62ed6362135bae9774c16a5c7b6fd9655",
+    "restored_sha256": "53d77214bf63cf00f649b61f29135cc3f902ded3b4acc1705a0f82688754bc7e"
+  },
+  {
+    "oid": "28980c1d1de288f44bf416f1a81623d14212eab6",
+    "path": "10_Attachments/pic_2025/09_archive/IMG-${parent}/IMG-20250608173113304.png",
+    "destination": "99_시스템/첨부파일/복원원본/28980c1d1d/IMG-20250608173113304.png",
+    "commit": "3ece1aae91750e91a021b68b95c56267b4de0cd1",
+    "commit_date": "2025-06-08T18:50:59+09:00",
+    "original_sha256": "a8198c9600ffb177a459c9f47eefa6e8a5bb3e1b3430891c35b0bcfd091b5d71",
+    "restored_sha256": "a8198c9600ffb177a459c9f47eefa6e8a5bb3e1b3430891c35b0bcfd091b5d71"
+  },
+  {
+    "oid": "12278ad1c4148537ac917db0a1cd6f04d0f0e570",
+    "path": "10_Attachments/pic_2025/디지털논리설계(학교)/IMG-${parent}/IMG-20250608172731557.png",
+    "destination": "99_시스템/첨부파일/복원원본/12278ad1c4/IMG-20250608172731557.png",
+    "commit": "3ece1aae91750e91a021b68b95c56267b4de0cd1",
+    "commit_date": "2025-06-08T18:50:59+09:00",
+    "original_sha256": "7e3d5823b79e8c7b99a885521fbbe655fd4895fd20ac5185cb96acdd55eb21a3",
+    "restored_sha256": "7e3d5823b79e8c7b99a885521fbbe655fd4895fd20ac5185cb96acdd55eb21a3"
+  }
+]

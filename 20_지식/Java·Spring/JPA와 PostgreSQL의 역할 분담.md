@@ -13,7 +13,7 @@ original_paths:
 
 
 ## 📜 원본 맥락
-![](../../01_Sources/%7BS%7D%20%EC%A1%B8%ED%94%84-%2010%EC%A3%BC%EA%B3%84%ED%9A%8D%20%EC%83%81%EC%84%B8#^e2xutc)
+![](../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/8c4583fb0e/%7BS%7D%EC%A1%B8%EC%97%85%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%9D%84%20%EC%A7%84%ED%96%89%ED%95%98%EB%A9%B0%20MVP1.md#^e2xutc)
 
 ---
 ## 정리

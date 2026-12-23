@@ -1,0 +1,320 @@
+[
+  {
+    "source": "30_원문/강의/기존Sources/{S}혼공컴 목차.md",
+    "before": "../../../05_Sources/allnote/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EA%B5%AC%EC%A1%B0%EC%9D%98%20%ED%81%B0%20%EA%B7%B8%EB%A6%BC.md",
+    "after": "../../../90_%EB%B3%B4%EA%B4%80/%EA%B8%B0%EC%A1%B4%EB%B3%B4%EA%B4%80/computer(youtube)/allnote/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EA%B5%AC%EC%A1%B0%EC%9D%98%20%ED%81%B0%20%EA%B7%B8%EB%A6%BC.md",
+    "target": "90_보관/기존보관/computer(youtube)/allnote/컴퓨터 구조의 큰 그림.md",
+    "previous_resolved_targets": [],
+    "reason": "reviewed exact filename or filename punctuation replacement, with matching document context"
+  },
+  {
+    "source": "30_원문/강의/기존Sources/{S} 인프런_코딩테스트allinone.md",
+    "before": "../../../../02_Inbox/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EC%8B%9C%EC%8A%A4%ED%85%9C(32%EB%B9%84%ED%8A%B8,64%EB%B9%84%ED%8A%B8)%EC%9D%84%20%EA%B5%AC%EB%B6%84%ED%95%98%EB%8A%94%20%EA%B8%B0%EC%A4%80.md#🔑%20핵심%20주소는%201바이트%20단위,%20처리는%20워드(Word)%20단위",
+    "after": "../../../20_%EC%A7%80%EC%8B%9D/CS%C2%B7%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EC%8B%9C%EC%8A%A4%ED%85%9C(32%EB%B9%84%ED%8A%B8,64%EB%B9%84%ED%8A%B8)%EC%9D%84%20%EA%B5%AC%EB%B6%84%ED%95%98%EB%8A%94%20%EA%B8%B0%EC%A4%80.md#%F0%9F%94%91%20%ED%95%B5%EC%8B%AC%3A%20%EC%A3%BC%EC%86%8C%EB%8A%94%201%EB%B0%94%EC%9D%B4%ED%8A%B8%20%EB%8B%A8%EC%9C%84%2C%20%EC%B2%98%EB%A6%AC%EB%8A%94%20%EC%9B%8C%EB%93%9C%28Word%29%20%EB%8B%A8%EC%9C%84",
+    "target": "20_지식/CS·운영체제/컴퓨터 시스템(32비트,64비트)을 구분하는 기준.md",
+    "previous_resolved_targets": [],
+    "reason": "reviewed exact filename or filename punctuation replacement, with matching document context"
+  },
+  {
+    "source": "30_원문/강의/기존Inbox/시스템 프로그래밍 2026.03.12.md",
+    "before": "부모의%20설정은%20자식에게%20어떻게%20전달되고,%20왜%20거꾸로는%20안%20될까?_cd가%20별도의%20프로그램이%20아닌,%20쉘의%20내장명령어인%20이유.md#📝%20나의언어",
+    "after": "../../../20_%EC%A7%80%EC%8B%9D/CS%C2%B7%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C/%EB%B6%80%EB%AA%A8%EC%9D%98%20%EC%84%A4%EC%A0%95%EC%9D%80%20%EC%9E%90%EC%8B%9D%EC%97%90%EA%B2%8C%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EC%A0%84%EB%8B%AC%EB%90%98%EA%B3%A0,%20%EC%99%9C%20%EA%B1%B0%EA%BE%B8%EB%A1%9C%EB%8A%94%20%EC%95%88%20%EB%90%A0%EA%B9%8C__cd%EA%B0%80%20%EB%B3%84%EB%8F%84%EC%9D%98%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EC%9D%B4%20%EC%95%84%EB%8B%8C,%20%EC%89%98%EC%9D%98%20%EB%82%B4%EC%9E%A5%EB%AA%85%EB%A0%B9%EC%96%B4%EC%9D%B8%20%EC%9D%B4%EC%9C%A0.md#📝%20나의언어",
+    "target": "20_지식/CS·운영체제/부모의 설정은 자식에게 어떻게 전달되고, 왜 거꾸로는 안 될까__cd가 별도의 프로그램이 아닌, 쉘의 내장명령어인 이유.md",
+    "previous_resolved_targets": [],
+    "reason": "reviewed exact filename or filename punctuation replacement, with matching document context"
+  },
+  {
+    "source": "30_원문/강의/기존Inbox/{S} 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+    "before": "../../../../02_Inbox/@RequestParam(%22%E3%85%87%E3%85%87%22)%20String%20%E3%85%87%E3%85%87%20%EC%97%90%EC%84%9C%20%E3%85%87%E3%85%87%EC%9D%80%20%ED%95%AD%EC%83%81%20%EA%B0%99%EC%95%84%EC%95%BC%ED%95%98%EB%82%98%3F%20%EB%91%98%20%EC%B0%A8%EC%9D%B4%EA%B0%80%20%EB%AD%90%EC%A7%80%3F.md",
+    "after": "../../../20_%EC%A7%80%EC%8B%9D/Java%C2%B7Spring/@RequestParam(_%E3%85%87%E3%85%87_)%20String%20%E3%85%87%E3%85%87%20%EC%97%90%EC%84%9C%20%E3%85%87%E3%85%87%EC%9D%80%20%ED%95%AD%EC%83%81%20%EA%B0%99%EC%95%84%EC%95%BC%ED%95%98%EB%82%98_%20%EB%91%98%20%EC%B0%A8%EC%9D%B4%EA%B0%80%20%EB%AD%90%EC%A7%80_.md",
+    "target": "20_지식/Java·Spring/@RequestParam(_ㅇㅇ_) String ㅇㅇ 에서 ㅇㅇ은 항상 같아야하나_ 둘 차이가 뭐지_.md",
+    "previous_resolved_targets": [],
+    "reason": "reviewed exact filename or filename punctuation replacement, with matching document context"
+  },
+  {
+    "source": "30_원문/강의/기존Inbox/{S} 김영한 응용1.md",
+    "before": "../../../../02_Inbox/%EC%9E%85%EB%A0%A5%EA%B2%80%EC%A6%9D.md#12-9",
+    "after": "../../../20_%EC%A7%80%EC%8B%9D/Java%C2%B7Spring/%EC%9E%85%EB%A0%A5%EA%B2%80%EC%A6%9D.md#12-9%29%20%EC%9D%B4%EA%B1%B8%20%EC%96%B8%EC%A0%9C%20%EC%93%B0%EB%82%98%3F-%3E%ED%98%84%EC%97%85%20%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4",
+    "target": "20_지식/Java·Spring/입력검증.md",
+    "previous_resolved_targets": [],
+    "reason": "reviewed exact filename or filename punctuation replacement, with matching document context"
+  },
+  {
+    "source": "30_원문/강의/기존Inbox/{S} 인프런_코딩테스트allinone.md",
+    "before": "../../../../02_Inbox/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EC%8B%9C%EC%8A%A4%ED%85%9C(32%EB%B9%84%ED%8A%B8,64%EB%B9%84%ED%8A%B8)%EC%9D%84%20%EA%B5%AC%EB%B6%84%ED%95%98%EB%8A%94%20%EA%B8%B0%EC%A4%80.md#🔑%20핵심%20주소는%201바이트%20단위,%20처리는%20워드(Word)%20단위",
+    "after": "../../../20_%EC%A7%80%EC%8B%9D/CS%C2%B7%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EC%8B%9C%EC%8A%A4%ED%85%9C(32%EB%B9%84%ED%8A%B8,64%EB%B9%84%ED%8A%B8)%EC%9D%84%20%EA%B5%AC%EB%B6%84%ED%95%98%EB%8A%94%20%EA%B8%B0%EC%A4%80.md#%F0%9F%94%91%20%ED%95%B5%EC%8B%AC%3A%20%EC%A3%BC%EC%86%8C%EB%8A%94%201%EB%B0%94%EC%9D%B4%ED%8A%B8%20%EB%8B%A8%EC%9C%84%2C%20%EC%B2%98%EB%A6%AC%EB%8A%94%20%EC%9B%8C%EB%93%9C%28Word%29%20%EB%8B%A8%EC%9C%84",
+    "target": "20_지식/CS·운영체제/컴퓨터 시스템(32비트,64비트)을 구분하는 기준.md",
+    "previous_resolved_targets": [],
+    "reason": "reviewed exact filename or filename punctuation replacement, with matching document context"
+  },
+  {
+    "source": "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+    "before": "../../../../02_Inbox/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EB%8A%94%20%ED%95%9C%EC%A4%84%EC%94%A9%20%EB%B2%88%EC%97%AD,%EC%8B%A4%ED%96%89%ED%95%98%EB%8A%94%20%EC%9D%B8%ED%84%B0%ED%94%84%EB%A6%AC%ED%84%B0%20%EB%B0%A9%EC%8B%9D%EC%9D%B8%EB%8D%B0%20%EC%99%9C%20%EC%A0%84%EC%B2%B4%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EA%B7%B8%EC%A0%84%EC%97%90%20%ED%95%9C%EB%B2%88%20%EC%93%B1%20%ED%9D%9D%EC%96%B4%EB%B4%90%EC%84%9C%20%ED%98%B8%EC%9D%B4%EC%8A%A4%ED%8C%85%EC%9D%B4%20%EB%B0%9C%EC%83%9D%ED%95%B4%3F.md",
+    "after": "../../../20_%EC%A7%80%EC%8B%9D/%EC%9B%B9%C2%B7JavaScript/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EB%8A%94%20%ED%95%9C%EC%A4%84%EC%94%A9%20%EB%B2%88%EC%97%AD,%EC%8B%A4%ED%96%89%ED%95%98%EB%8A%94%20%EC%9D%B8%ED%84%B0%ED%94%84%EB%A6%AC%ED%84%B0%20%EB%B0%A9%EC%8B%9D%EC%9D%B8%EB%8D%B0%20%EC%99%9C%20%EC%A0%84%EC%B2%B4%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EA%B7%B8%EC%A0%84%EC%97%90%20%ED%95%9C%EB%B2%88%20%EC%93%B1%20%ED%9D%9D%EC%96%B4%EB%B4%90%EC%84%9C%20%ED%98%B8%EC%9D%B4%EC%8A%A4%ED%8C%85%EC%9D%B4%20%EB%B0%9C%EC%83%9D%ED%95%B4_.md",
+    "target": "20_지식/웹·JavaScript/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_.md",
+    "previous_resolved_targets": [],
+    "reason": "reviewed exact filename or filename punctuation replacement, with matching document context"
+  },
+  {
+    "source": "30_원문/강의/기존Inbox/{S} 인프런 그린코딩 52시간 풀스택+ Gemini.md",
+    "before": "../../../../02_Inbox/%EB%9E%8C%EB%8B%A4%EC%8B%9D%EC%9D%B4%20%EB%AD%90%EA%B8%B8%EB%9E%98%20%ED%95%A8%EC%88%98%EC%B2%98%EB%9F%BC%20%EB%8F%99%EC%9E%91%ED%95%98%EC%A7%80%3F.md",
+    "after": "../../../20_%EC%A7%80%EC%8B%9D/CS%C2%B7%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C/%EB%9E%8C%EB%8B%A4%EC%8B%9D%EC%9D%B4%20%EB%AD%90%EA%B8%B8%EB%9E%98%20%ED%95%A8%EC%88%98%EC%B2%98%EB%9F%BC%20%EB%8F%99%EC%9E%91%ED%95%98%EC%A7%80_.md",
+    "target": "20_지식/CS·운영체제/람다식이 뭐길래 함수처럼 동작하지_.md",
+    "previous_resolved_targets": [],
+    "reason": "reviewed exact filename or filename punctuation replacement, with matching document context"
+  },
+  {
+    "source": "20_지식/웹·JavaScript/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_ 1.md",
+    "before": "인터프리터%20유무는%20실행파일%20생성유무와%20관련되어지나?%201.md",
+    "after": "../CS%C2%B7%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C/%EC%9D%B8%ED%84%B0%ED%94%84%EB%A6%AC%ED%84%B0%20%EC%9C%A0%EB%AC%B4%EB%8A%94%20%EC%8B%A4%ED%96%89%ED%8C%8C%EC%9D%BC%20%EC%83%9D%EC%84%B1%EC%9C%A0%EB%AC%B4%EC%99%80%20%EA%B4%80%EB%A0%A8%EB%90%98%EC%96%B4%EC%A7%80%EB%82%98_%201.md",
+    "target": "20_지식/CS·운영체제/인터프리터 유무는 실행파일 생성유무와 관련되어지나_ 1.md",
+    "previous_resolved_targets": [],
+    "reason": "reviewed exact filename or filename punctuation replacement, with matching document context"
+  },
+  {
+    "source": "20_지식/웹·JavaScript/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_.md",
+    "before": "인터프리터%20유무는%20실행파일%20생성유무와%20관련되어지나?.md",
+    "after": "../CS%C2%B7%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C/%EC%9D%B8%ED%84%B0%ED%94%84%EB%A6%AC%ED%84%B0%20%EC%9C%A0%EB%AC%B4%EB%8A%94%20%EC%8B%A4%ED%96%89%ED%8C%8C%EC%9D%BC%20%EC%83%9D%EC%84%B1%EC%9C%A0%EB%AC%B4%EC%99%80%20%EA%B4%80%EB%A0%A8%EB%90%98%EC%96%B4%EC%A7%80%EB%82%98_.md",
+    "target": "20_지식/CS·운영체제/인터프리터 유무는 실행파일 생성유무와 관련되어지나_.md",
+    "previous_resolved_targets": [],
+    "reason": "reviewed exact filename or filename punctuation replacement, with matching document context"
+  },
+  {
+    "source": "20_지식/개발도구/빌드와 실행하는 방법들.md",
+    "before": "../../01_Sources/%7B%7D%EC%8A%A4%ED%94%84%EB%A7%81%20%EC%9E%85%EB%AC%B8%20-%20%EC%BD%94%EB%93%9C%EB%A1%9C%20%EB%B0%B0%EC%9A%B0%EB%8A%94%20%EC%8A%A4%ED%94%84%EB%A7%81%20%EB%B6%80%ED%8A%B8,%20%EC%9B%B9%20MVC,%20DB%20%EC%A0%91%EA%B7%BC%20%EA%B8%B0%EC%88%A0#^10-070391823",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/b63acd8f26/%EC%8A%A4%ED%94%84%EB%A7%81%20%EC%9E%85%EB%AC%B8%20-%20%EC%BD%94%EB%93%9C%EB%A1%9C%20%EB%B0%B0%EC%9A%B0%EB%8A%94%20%EC%8A%A4%ED%94%84%EB%A7%81%20%EB%B6%80%ED%8A%B8,%20%EC%9B%B9%20MVC,%20DB%20%EC%A0%91%EA%B7%BC%20%EA%B8%B0%EC%88%A0.md#^10-070391823",
+    "target": "90_보관/복원원본/b63acd8f26/스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술.md",
+    "previous_resolved_targets": [],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/Java·Spring/영속성 컨텍스트에서 식별자가 같으면 같은 엔티티로 인식한다.md",
+    "before": "엔티티와%20Bean의%20차이(+DTO%20vs%20값).md",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/d5ee20aa81/%EC%97%94%ED%8B%B0%ED%8B%B0%EC%99%80%20Bean%EC%9D%98%20%EC%B0%A8%EC%9D%B4(+DTO%20vs%20%EA%B0%92).md",
+    "target": "90_보관/복원원본/d5ee20aa81/엔티티와 Bean의 차이(+DTO vs 값).md",
+    "previous_resolved_targets": [
+      "90_보관/복원원본/d5ee20aa81/엔티티와 Bean의 차이(+DTO vs 값).md"
+    ],
+    "reason": "exact historical document title restored from Git"
+  },
+  {
+    "source": "20_지식/Java·Spring/임베디드 값타입과 ENUM의 차이.md",
+    "before": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^25yu6q",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/774a53105e/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9.md#^25yu6q",
+    "target": "90_보관/복원원본/774a53105e/{S} 김영한 응용.md",
+    "previous_resolved_targets": [],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/Java·Spring/JPA와 PostgreSQL의 역할 분담.md",
+    "before": "../../01_Sources/%7BS%7D%20%EC%A1%B8%ED%94%84-%2010%EC%A3%BC%EA%B3%84%ED%9A%8D%20%EC%83%81%EC%84%B8#^e2xutc",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/8c4583fb0e/%7BS%7D%EC%A1%B8%EC%97%85%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%9D%84%20%EC%A7%84%ED%96%89%ED%95%98%EB%A9%B0%20MVP1.md#^e2xutc",
+    "target": "90_보관/복원원본/8c4583fb0e/{S}졸업 프로젝트을 진행하며 MVP1.md",
+    "previous_resolved_targets": [],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/Java·Spring/스프링빈생명주기와 유효성검증.md",
+    "before": "../../02_Inbox/01_Sources/%7BS%7D%200%EC%A3%BC%EC%B0%A8%20%EC%83%81%EC%84%B8.md#^0s7iwp",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/67c54b450c/%7BS%7D%200%EC%A3%BC%EC%B0%A8%20%EC%83%81%EC%84%B8.md#^0s7iwp",
+    "target": "90_보관/복원원본/67c54b450c/{S} 0주차 상세.md",
+    "previous_resolved_targets": [],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/Java·Spring/매서드에 배열로 받되 몇개 받을지 지정안해도 되는 문법_가변인자.md",
+    "before": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^4h4frx",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/ef55671988/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9.md#^4h4frx",
+    "target": "90_보관/복원원본/ef55671988/{S} 김영한 응용.md",
+    "previous_resolved_targets": [],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/Java·Spring/모든건 빈에 등록해 스프링부트가 관리하게 하는게 아니였다.md",
+    "before": "엔티티와%20Bean의%20차이(+DTO%20vs%20값).md",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/d5ee20aa81/%EC%97%94%ED%8B%B0%ED%8B%B0%EC%99%80%20Bean%EC%9D%98%20%EC%B0%A8%EC%9D%B4(+DTO%20vs%20%EA%B0%92).md",
+    "target": "90_보관/복원원본/d5ee20aa81/엔티티와 Bean의 차이(+DTO vs 값).md",
+    "previous_resolved_targets": [
+      "90_보관/복원원본/d5ee20aa81/엔티티와 Bean의 차이(+DTO vs 값).md"
+    ],
+    "reason": "exact historical document title restored from Git"
+  },
+  {
+    "source": "20_지식/Java·Spring/어노테이션 헷갈림 정리 1.md",
+    "before": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^v8jsql",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/e86c46f0fa/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9.md#^v8jsql",
+    "target": "90_보관/복원원본/e86c46f0fa/{S} 김영한 응용.md",
+    "previous_resolved_targets": [],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/Java·Spring/@Inheritance(strategy = …).md",
+    "before": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^25yu6q",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/774a53105e/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9.md#^25yu6q",
+    "target": "90_보관/복원원본/774a53105e/{S} 김영한 응용.md",
+    "previous_resolved_targets": [],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/Java·Spring/어노테이션 헷갈림 정리.md",
+    "before": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^v8jsql",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/e86c46f0fa/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9.md#^v8jsql",
+    "target": "90_보관/복원원본/e86c46f0fa/{S} 김영한 응용.md",
+    "previous_resolved_targets": [],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/Java·Spring/람다정리.md",
+    "before": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^gseyqr",
+    "after": "../../30_%EC%9B%90%EB%AC%B8/%EA%B0%95%EC%9D%98/%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A91.md#^gseyqr",
+    "target": "30_원문/강의/기존Inbox/{S} 김영한 응용1.md",
+    "previous_resolved_targets": [],
+    "reason": "existing same-course document contains exact original block ID and linked notes"
+  },
+  {
+    "source": "20_지식/Java·Spring/JPQL.md",
+    "before": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^4h4frx",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/ef55671988/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9.md#^4h4frx",
+    "target": "90_보관/복원원본/ef55671988/{S} 김영한 응용.md",
+    "previous_resolved_targets": [],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/Java·Spring/향상된 for문(for-each)루프.md",
+    "before": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^4h4frx",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/ef55671988/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9.md#^4h4frx",
+    "target": "90_보관/복원원본/ef55671988/{S} 김영한 응용.md",
+    "previous_resolved_targets": [],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/Java·Spring/김영한 활용1에서의 흐름.md",
+    "before": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^gseyqr",
+    "after": "../../30_%EC%9B%90%EB%AC%B8/%EA%B0%95%EC%9D%98/%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A91.md#^gseyqr",
+    "target": "30_원문/강의/기존Inbox/{S} 김영한 응용1.md",
+    "previous_resolved_targets": [],
+    "reason": "existing same-course document contains exact original block ID and linked notes"
+  },
+  {
+    "source": "20_지식/Java·Spring/@Transactional(readOnly)를 키면 일어나는일.md",
+    "before": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^h0d1r6",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/e86c46f0fa/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9.md#^h0d1r6",
+    "target": "90_보관/복원원본/e86c46f0fa/{S} 김영한 응용.md",
+    "previous_resolved_targets": [],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/데이터베이스/동적쿼리개발.md",
+    "before": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^gseyqr",
+    "after": "../../30_%EC%9B%90%EB%AC%B8/%EA%B0%95%EC%9D%98/%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A91.md#^gseyqr",
+    "target": "30_원문/강의/기존Inbox/{S} 김영한 응용1.md",
+    "previous_resolved_targets": [],
+    "reason": "existing same-course document contains exact original block ID and linked notes"
+  },
+  {
+    "source": "20_지식/데이터베이스/DB테이블의 index.md",
+    "before": "../../02_Inbox/01_Sources/%7BS%7D%20%EC%A1%B8%ED%94%84%20MVP1_ver2(%EC%9C%A0%EC%A0%80%20%EB%83%89%EC%9E%A5%EA%B3%A0)%20DB%20%EB%B6%84%EC%84%9D.md#^qwwkv7",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/515d68a811/%7BS%7D%20%EC%A1%B8%ED%94%84%20MVP1_ver2(%EC%9C%A0%EC%A0%80%20%EB%83%89%EC%9E%A5%EA%B3%A0)%20DB%20%EB%B6%84%EC%84%9D.md#^qwwkv7",
+    "target": "90_보관/복원원본/515d68a811/{S} 졸프 MVP1_ver2(유저 냉장고) DB 분석.md",
+    "previous_resolved_targets": [],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/데이터베이스/데이터베이스에서의 표현vs 객체에서의 표현.md",
+    "before": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^n7wzoy",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/d4e427084a/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9.md#^n7wzoy",
+    "target": "90_보관/복원원본/d4e427084a/{S} 김영한 응용.md",
+    "previous_resolved_targets": [],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/CS·운영체제/함수와 메서드의 차이.md",
+    "before": "../../10_Attachments/pic_2025/09_archive/IMG-$%7Bparent%7D/IMG-20250608173113304.png",
+    "after": "../../99_%EC%8B%9C%EC%8A%A4%ED%85%9C/%EC%B2%A8%EB%B6%80%ED%8C%8C%EC%9D%BC/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/28980c1d1d/IMG-20250608173113304.png",
+    "target": "99_시스템/첨부파일/복원원본/28980c1d1d/IMG-20250608173113304.png",
+    "previous_resolved_targets": [],
+    "reason": "exact image filename and historical original path restored from Git"
+  },
+  {
+    "source": "20_지식/CS·운영체제/객체를 생성할때 생성시점을 메서드화해서 생성시점을 단일화 하자.md",
+    "before": "../../01_Sources/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9%EC%88%98%EC%A0%95%EC%A0%84.md#^4h4frx",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/ef55671988/%7BS%7D%20%EA%B9%80%EC%98%81%ED%95%9C%20%EC%9D%91%EC%9A%A9.md#^4h4frx",
+    "target": "90_보관/복원원본/ef55671988/{S} 김영한 응용.md",
+    "previous_resolved_targets": [],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/CS·운영체제/인터프리터 유무는 실행파일 생성유무와 관련되어지나_ 1.md",
+    "before": "자바스크립트는%20한줄씩%20번역,실행하는%20인터프리터%20방식인데%20왜%20전체%20코드를%20그전에%20한번%20쓱%20흝어봐서%20호이스팅이%20발생해?%201.md#^6ps97s",
+    "after": "../%EC%9B%B9%C2%B7JavaScript/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EB%8A%94%20%ED%95%9C%EC%A4%84%EC%94%A9%20%EB%B2%88%EC%97%AD,%EC%8B%A4%ED%96%89%ED%95%98%EB%8A%94%20%EC%9D%B8%ED%84%B0%ED%94%84%EB%A6%AC%ED%84%B0%20%EB%B0%A9%EC%8B%9D%EC%9D%B8%EB%8D%B0%20%EC%99%9C%20%EC%A0%84%EC%B2%B4%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EA%B7%B8%EC%A0%84%EC%97%90%20%ED%95%9C%EB%B2%88%20%EC%93%B1%20%ED%9D%9D%EC%96%B4%EB%B4%90%EC%84%9C%20%ED%98%B8%EC%9D%B4%EC%8A%A4%ED%8C%85%EC%9D%B4%20%EB%B0%9C%EC%83%9D%ED%95%B4_%201.md#^6ps97s",
+    "target": "20_지식/웹·JavaScript/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_ 1.md",
+    "previous_resolved_targets": [],
+    "reason": "reviewed exact filename or filename punctuation replacement, with matching document context"
+  },
+  {
+    "source": "20_지식/CS·운영체제/인터프리터 유무는 실행파일 생성유무와 관련되어지나_.md",
+    "before": "자바스크립트는%20한줄씩%20번역,실행하는%20인터프리터%20방식인데%20왜%20전체%20코드를%20그전에%20한번%20쓱%20흝어봐서%20호이스팅이%20발생해?.md#^6ps97s",
+    "after": "../%EC%9B%B9%C2%B7JavaScript/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EB%8A%94%20%ED%95%9C%EC%A4%84%EC%94%A9%20%EB%B2%88%EC%97%AD,%EC%8B%A4%ED%96%89%ED%95%98%EB%8A%94%20%EC%9D%B8%ED%84%B0%ED%94%84%EB%A6%AC%ED%84%B0%20%EB%B0%A9%EC%8B%9D%EC%9D%B8%EB%8D%B0%20%EC%99%9C%20%EC%A0%84%EC%B2%B4%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EA%B7%B8%EC%A0%84%EC%97%90%20%ED%95%9C%EB%B2%88%20%EC%93%B1%20%ED%9D%9D%EC%96%B4%EB%B4%90%EC%84%9C%20%ED%98%B8%EC%9D%B4%EC%8A%A4%ED%8C%85%EC%9D%B4%20%EB%B0%9C%EC%83%9D%ED%95%B4_.md#^6ps97s",
+    "target": "20_지식/웹·JavaScript/자바스크립트는 한줄씩 번역,실행하는 인터프리터 방식인데 왜 전체 코드를 그전에 한번 쓱 흝어봐서 호이스팅이 발생해_.md",
+    "previous_resolved_targets": [],
+    "reason": "reviewed exact filename or filename punctuation replacement, with matching document context"
+  },
+  {
+    "source": "20_지식/CS·운영체제/보수와 1과 0으로 수를 표현하는법.md",
+    "before": "../../../../../10_Attachments/pic_2025/%EB%94%94%EC%A7%80%ED%84%B8%EB%85%BC%EB%A6%AC%EC%84%A4%EA%B3%84(%ED%95%99%EA%B5%90)/IMG-$%7Bparent%7D/IMG-20250608172731557.png",
+    "after": "../../99_%EC%8B%9C%EC%8A%A4%ED%85%9C/%EC%B2%A8%EB%B6%80%ED%8C%8C%EC%9D%BC/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/12278ad1c4/IMG-20250608172731557.png",
+    "target": "99_시스템/첨부파일/복원원본/12278ad1c4/IMG-20250608172731557.png",
+    "previous_resolved_targets": [],
+    "reason": "exact image filename and historical original path restored from Git"
+  },
+  {
+    "source": "30_원문/강의/기존Sources/학교리눅스시스템09-05.md",
+    "before": "../%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%ED%95%99%EA%B5%90_%EB%A6%AC%EB%88%85%EC%8A%A4%EC%8B%9C%EC%8A%A4%ED%85%9C(%EC%8B%A0%ED%98%B8%EC%A7%84).md#^nn4fdb",
+    "after": "../../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/d3b03fdc70/%7BS%7D%20%ED%95%99%EA%B5%90_%EB%A6%AC%EB%88%85%EC%8A%A4%EC%8B%9C%EC%8A%A4%ED%85%9C(%EC%8B%A0%ED%98%B8%EC%A7%84).md#^nn4fdb",
+    "target": "90_보관/복원원본/d3b03fdc70/{S} 학교_리눅스시스템(신호진).md",
+    "previous_resolved_targets": [
+      "30_원문/강의/기존Inbox/{S} 학교_리눅스시스템(신호진).md"
+    ],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "30_원문/강의/기존Sources/학교데이터베이스09-05.md",
+    "before": "../%EA%B8%B0%EC%A1%B4Inbox/%7BS%7D%20%ED%95%99%EA%B5%90_%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4(%EA%B3%A0%ED%98%81%EC%A7%84).md#^exlohg",
+    "after": "../../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/d59ad01a45/%7BS%7D%20%ED%95%99%EA%B5%90_%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4(%EA%B3%A0%ED%98%81%EC%A7%84).md#^exlohg",
+    "target": "90_보관/복원원본/d59ad01a45/{S} 학교_데이터베이스(고혁진).md",
+    "previous_resolved_targets": [
+      "30_원문/강의/기존Inbox/{S} 학교_데이터베이스(고혁진).md"
+    ],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/Java·Spring/다대다매핑구현(JoinTable).md",
+    "before": "%EC%96%B4%EB%85%B8%ED%85%8C%EC%9D%B4%EC%85%98%20%EC%B4%9D%EC%A0%95%EB%A6%AC(GPT).md#^lcdriv",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/62f5cd4f59/%EC%96%B4%EB%85%B8%ED%85%8C%EC%9D%B4%EC%85%98%20%EC%B4%9D%EC%A0%95%EB%A6%AC(GPT).md#^lcdriv",
+    "target": "90_보관/복원원본/62f5cd4f59/어노테이션 총정리(GPT).md",
+    "previous_resolved_targets": [
+      "20_지식/Java·Spring/어노테이션 총정리(GPT).md"
+    ],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/Java·Spring/핸들러매핑.md",
+    "before": "%EC%96%B4%EB%85%B8%ED%85%8C%EC%9D%B4%EC%85%98%20%EC%B4%9D%EC%A0%95%EB%A6%AC(GPT).md#^8308g9",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/122c75fe0a/%EC%96%B4%EB%85%B8%ED%85%8C%EC%9D%B4%EC%85%98%20%EC%B4%9D%EC%A0%95%EB%A6%AC.md#^8308g9",
+    "target": "90_보관/복원원본/122c75fe0a/어노테이션 총정리.md",
+    "previous_resolved_targets": [
+      "20_지식/Java·Spring/어노테이션 총정리(GPT).md"
+    ],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  },
+  {
+    "source": "20_지식/CS·운영체제/헤더파일안의 extern 변수의 의미.md",
+    "before": "../../30_%EC%9B%90%EB%AC%B8/%EA%B0%95%EC%9D%98/%EA%B8%B0%EC%A1%B4Inbox/%EC%8B%9C%EC%8A%A4%ED%85%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%202026.03.12.md#^4063da",
+    "after": "../../90_%EB%B3%B4%EA%B4%80/%EB%B3%B5%EC%9B%90%EC%9B%90%EB%B3%B8/17a663288f/%EC%8B%9C%EC%8A%A4%ED%85%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%202026.03.12.md#^4063da",
+    "target": "90_보관/복원원본/17a663288f/시스템 프로그래밍 2026.03.12.md",
+    "previous_resolved_targets": [
+      "30_원문/강의/기존Inbox/시스템 프로그래밍 2026.03.12.md"
+    ],
+    "reason": "exact block ID in verified Git snapshot; original bytes preserved separately"
+  }
+]
