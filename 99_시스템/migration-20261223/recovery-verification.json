@@ -6,5 +6,6 @@
   "remaining_review_items": 21,
   "original_bytes_preserved": true,
   "only_link_destinations_changed": true,
-  "all_repaired_file_targets_resolve": true
+  "all_repaired_file_targets_resolve": true,
+  "obsidian_recovered_embed_and_block_navigation": true
 }
